@@ -1,0 +1,23 @@
+[
+  {
+    "reference": 50,
+    "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?cv=5&isprofile=0&lo=1&taxonid=283036",
+    "status": "failed",
+    "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>"
+  },
+  {
+    "reference": 63,
+    "url": "https://collections.rhs.org.uk/view/92492/cirsium-vulgare?limit=12&offset=39&q=must%2Cmetadata.Genus.en.keyword%2Cterm%2CCirsium",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "reference": 77,
+    "url": "https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-10/tc2_3.pdf",
+    "http_status": 200,
+    "sha256": "404052fa97b902cb72189f320de6a383bc7fff1450fd1394a347c29626239360",
+    "pages": 8,
+    "status": "downloaded",
+    "text_preview": "7\nTạp chí Khoa học và Công nghệ Nông nghiệp Việt Nam - Số 05(126)/2021\nSelection of VN08-259 sugarcane variety in Phu Y en province\nLe \u0000i \u0000uong, Cao Anh Duong, \n \nVo Manh Hung, Nguyen Cuong Quyet, Hoang \u0000i Hanh\nAbstract\nSelection\n of VN08-259 sugarcane variety in Phu Y en province was carried out fr"
+  }
+]

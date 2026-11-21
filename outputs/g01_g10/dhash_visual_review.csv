@@ -1,0 +1,7 @@
+split_left,split_right,image_id_left,image_id_right,class_left,class_right,hamming,visual_decision,review_basis
+train,test,1695,1676,35,35,1,confirmed_near_duplicate,pair montage viewed 2026-11-20; same flower and surrounding scene with small crop/color variation
+train,test,5174,5191,78,78,0,confirmed_near_duplicate,pair montage viewed 2026-11-20; same flower and surrounding scene with small crop/color variation
+train,validation,5116,5156,78,78,0,confirmed_near_duplicate,pair montage viewed 2026-11-20; same flower and surrounding scene with small crop/color variation
+train,validation,5239,5213,78,78,1,confirmed_near_duplicate,pair montage viewed 2026-11-20; same flower and surrounding scene with small crop/color variation
+train,validation,5759,5775,84,84,2,confirmed_near_duplicate,pair montage viewed 2026-11-20; same flower and surrounding scene with small crop/color variation
+validation,test,4752,4737,75,75,4,confirmed_near_duplicate,pair montage viewed 2026-11-20; same flower and surrounding scene with small crop/color variation

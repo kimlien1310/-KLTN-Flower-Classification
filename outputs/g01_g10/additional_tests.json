@@ -1,0 +1,17 @@
+{
+  "webp_http_status": 200,
+  "webp_top5_count": 5,
+  "unsupported_extension_status": 400,
+  "empty_file_status": 400,
+  "health": {
+    "classes": 102,
+    "model_id": "M2_A1_FT3_seed42",
+    "status": "ready"
+  },
+  "compiled_serving_predictor_full_102": {
+    "images": 30,
+    "top5_order_matches": 30,
+    "max_softmax_delta": 2.86102294921875e-06,
+    "scope": "local Predictor.infer using the same tf.function as the server; not a full-vector HTTP response"
+  }
+}

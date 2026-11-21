@@ -1,0 +1,8 @@
+{
+  "version": "50",
+  "source": "Microsoft Word Ctrl+A/F9 full update on checking copy",
+  "REF_preserved": 51,
+  "PAGEREF": 214,
+  "changed_caches": [],
+  "method": "Copy only numeric PAGEREF results with target text validation; retain original fields, bookmarks, OMML and formatting"
+}

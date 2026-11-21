@@ -1,0 +1,248 @@
+{
+  "date": "2026-11-21",
+  "levels": {
+    "content": "Đã đọc và đối chiếu đoạn/bảng sử dụng trong nguồn toàn văn; không phải thẩm định toàn bộ nghiên cứu của nguồn",
+    "metadata_indexed": "Đã xác minh định danh/thông tin thư mục qua nội dung lập chỉ mục của chính nguồn; chưa xác nhận trực tiếp toàn văn",
+    "content_mirror": "Đọc được nội dung bản lưu ngoài miền cơ quan; xuất xứ bản công bố chính thức còn cần xác minh",
+    "inherited": "Kế thừa bằng chứng P1 ở phạm vi đã ghi; không giả định mọi hồ sơ thuộc cùng cơ sở dữ liệu đều đã kiểm chứng"
+  },
+  "decisions": [
+    {
+      "ref": 17,
+      "level": "content",
+      "finding": "Danh mục TFDS đúng Oxford Flowers102; dùng đối chiếu dữ liệu, không dùng làm thứ tự checkpoint Hugging Face."
+    },
+    {
+      "ref": 49,
+      "level": "content",
+      "finding": "Mã nguồn TFDS có _NAMES, pink primrose, garden phlox ở vị trí mã Oxford; không thay ClassLabel Hugging Face."
+    },
+    {
+      "ref": 50,
+      "level": "metadata_indexed",
+      "finding": "Đúng taxonid283036, tiêu đề Oenothera speciosa – Plant Finder, mô tả common names pink evening primrose/pink ladies; trực tiếp502/timeout. Không đủ để định danh mọi ảnh Oxford1, giữ Chưa xác định trong Phụ lục A.",
+      "action": "Sửa tiêu đề thư mục thành tên hồ sơ cụ thể; giữ URL cũ đúng đích, ngày đối chiếu21/11."
+    },
+    {
+      "ref": 51,
+      "level": "inherited",
+      "finding": "RHS Oenothera speciosa đã đối chiếu P1; các hồ sơ khác kiểm kê URL riêng, không suy rộng một ví dụ sang mọi taxon."
+    },
+    {
+      "ref": 52,
+      "level": "inherited",
+      "finding": "P1 đã đọc nội dung nguồn lập chỉ mục Paphiopedilum micranthum / hard-leaved pocket orchid."
+    },
+    {
+      "ref": 53,
+      "level": "content",
+      "finding": "Đã đọc đoạn Lan hài lá cứng/Paphiopedilum micranthum trong bài Viet Nam Creatures; hỗ trợ cặp tên, không định danh ảnh Oxford."
+    },
+    {
+      "ref": 54,
+      "level": "content",
+      "finding": "PDF PPD Đan Mạch: Campanula medium/Hoa Chuông p2; Rosa/Hoa hồng, Euphorbia pulcherrima/Trạng nguyên p4; Adenium obesum/Hoa sứ p3. Không dùng mục Thanh trúc Phlox drummondi ở đây thay cho Phlox paniculata của nguồn Nhật."
+    },
+    {
+      "ref": 55,
+      "level": "content",
+      "finding": "PDF 2018,16(4),291–300, Nguyễn Đức Huy/Nguyễn Thị Thanh Hồng/Bùi Phương Anh; Bảng5 trang298 có Đậu thơm/Lathyrus odoratus. Tiêu đề về rau diếp không có nghĩa không có cặp tên hoa này."
+    },
+    {
+      "ref": 56,
+      "level": "content",
+      "finding": "Đối chiếu từng hồ sơ lập chỉ mục của BotanyVN: Calendula, Lilium lancifolium, Alpinia purpurata, Papaver rhoeas, Datura stramonium, Nelumbo nucifera, Anthurium, Aquilegia, Magnoliales có giải thích chi Magnolia, Bougainvillea, Camellia. Giữ đúng mức chi/bộ/loài và không xác nhận mọi taxon ảnh. Bổ sung: các trang BotanyVN đã tải trực tiếp trong kiểm kê URL; đã đọc trường tên Việt của các hồ sơ dùng, lưu text theo mã URL."
+    },
+    {
+      "ref": 57,
+      "level": "content",
+      "finding": "Hồ sơ NParks Phalaenopsis amabilis đọc được; các liên kết NParks khác thuộc kiểm kê Phụ lục, chưa coi một hồ sơ đại diện cho tất cả."
+    },
+    {
+      "ref": 58,
+      "level": "content",
+      "finding": "Danh mục công bố AGI2009 mục14 ghi Lan Hồ điệp HL3 (Phalaenopsis amabilis Stockhon); đây là danh mục công trình, không phải toàn văn bài gốc."
+    },
+    {
+      "ref": 59,
+      "level": "content",
+      "finding": "PDF PPD Nhật: Phlox paniculata/Thanh trúc p6; Cosmos bipinnatus/Sao nhái p6; Strelitzia reginae/Thiên điểu p6; Viola tricolor/Hoa Bướm p3; Rudbeckia hirta/Cúc kim quang p4."
+    },
+    {
+      "ref": 60,
+      "level": "inherited",
+      "finding": "P1 đối chiếu trang UMP Aconitum/Ô đầu qua nội dung nguồn chính được lập chỉ mục; không sử dụng thông tin điều trị."
+    },
+    {
+      "ref": 61,
+      "level": "content",
+      "finding": "PDF PPD Hàn Quốc p3 ghi Mõm sói/Antirrhinum majus."
+    },
+    {
+      "ref": 62,
+      "level": "content",
+      "finding": "Đã đọc năm hồ sơ cụ thể: Tussilago farfara/Khoản đông hoa; Taraxacum officinale/Bồ công anh thấp; Nasturtium officinale/Cải xoong; Digitalis purpurea/Dương địa hoàng; Belamcanda chinensis/Rẻ quạt-Xạ can. Không tiếp nhận các khẳng định y học."
+    },
+    {
+      "ref": 63,
+      "level": "content",
+      "finding": "RHS Digital Collections cũ không đọc được (cache miss/403). Hồ sơ chính thức RHS Plants3847 đọc được, đúng Cirsium vulgare/spear thistle.",
+      "action": "Thay bằng hồ sơ RHS tương đương đúng đối tượng, giữ số63; sửa hyperlink nguồn trong dòng Oxford14, không sửa taxon."
+    },
+    {
+      "ref": 64,
+      "level": "content",
+      "finding": "iFlora Trollius europaeus L., Globeflower; giữ Phụ lục ở cấp Trollius spp., không suy rộng một loài cho cả lớp."
+    },
+    {
+      "ref": 65,
+      "level": "content",
+      "finding": "Đã tải PDF gốc8trang, xác minh tác giả Phạm Thị Thanh Mai,230(01),404–411; bảng danh lục mục11 p406 ghi Echinacea purpurea/Cúc tím. PDF ghi online18/12/2024 trong số230(01); giữ năm số2025 của bản nền, ghi khác biệt ngày online, không tự sửa lịch sử."
+    },
+    {
+      "ref": 66,
+      "level": "content",
+      "finding": "PDF PPD Hà Lan: Atiso/Cynara scolymus p1; Dianthus barbatus và D.caryophyllus/Cẩm chướng p2; Petunia/Dạ yến thảo p2; Alstroemeria hybrids/Thủy tiên p4. Giữ phân biệt Thủy tiên (Alstroemeria) với Narcissus."
+    },
+    {
+      "ref": 67,
+      "level": "content",
+      "finding": "PDF VNUA22(10),1323–1336,2024; Đỗ Văn Hải/Hoàng Văn Hùng/Đàm Thị Hạnh; Cát cánh/Platycodon grandiflorus ở tóm tắt p1323."
+    },
+    {
+      "ref": 68,
+      "level": "content",
+      "finding": "Garden Explorer taxon21493 là Zantedeschia aethiopica, Giant White Arum Lily; đúng đối tượng tra tên Anh."
+    },
+    {
+      "ref": 69,
+      "level": "content_mirror",
+      "finding": "Bản PDF lưu tại hocxuatnhapkhau.com đọc được, p5 có Vân môn trắng/Zantedeschia aethiopica. Chưa xác nhận bản gốc trên miền PPD; không tự thay URL bằng địa chỉ đoán không mở được.",
+      "open": "Xác minh xuất xứ/phiên bản chính thức hoặc có bản lưu cơ quan ban hành."
+    },
+    {
+      "ref": 70,
+      "level": "metadata_indexed",
+      "finding": "Kew Fire lily chỉ Cyrtanthus ventricosus; tên thông dụng có thể đa nghĩa, giữ Oxford21 chưa chốt, không tự gán theo Kew."
+    },
+    {
+      "ref": 71,
+      "level": "content",
+      "finding": "NC State Celosia argentea có Prince of Wales Feather; các hồ sơ khác phải kiểm riêng, không dùng thay cho bằng chứng định danh ảnh Oxford."
+    },
+    {
+      "ref": 72,
+      "level": "metadata_indexed",
+      "finding": "Kew MPNS prince of wales feathers dẫn Amaranthus hybridus, khác Celosia ở NC State. Giữ trạng thái Chưa xác định của Oxford27, ghi nhận bất đồng nguồn."
+    },
+    {
+      "ref": 73,
+      "level": "content",
+      "finding": "KPU/eral ghi Eryngium alpinum và alpine sea holly, phù hợp hồ sơ dùng."
+    },
+    {
+      "ref": 74,
+      "level": "content",
+      "finding": "PDF VAFS2015 số2,3769–3774, Võ Minh Sơn/Phạm Hồng Ban/Lê Thị Hương. Danh lục mục20 p3771: Curcuma alismatifolia/Nghệ lá từ cô. Tiêu đề metadata của PDF không khớp trang đầu nhưng nội dung trang đầu xác định đúng bài."
+    },
+    {
+      "ref": 75,
+      "level": "content",
+      "finding": "PDF PPD Úc p3 có Đồng tiền/Gerbera jamesonii."
+    },
+    {
+      "ref": 76,
+      "level": "metadata_indexed",
+      "finding": "Trang Đỗ Tất Lợi được lập chỉ mục ghi Thủy tiên/Narcissus tazetta; giữ bảng ở cấp Narcissus spp., không bổ sung tên Việt cho toàn lớp khi chưa chốt."
+    },
+    {
+      "ref": 77,
+      "level": "content",
+      "finding": "Trang bài VAAS xác nhận bốn tác giả, số05(126)2021. Tệp cũ tc1_3.pdf chỉ chứa phần đầu bài lay ơn trên trang cuối. Liên kết Tải về dẫn tc2_3.pdf; bài nằm ở trang in7–13, trang14 đã mở bài đậu nành; metadata trang bài ghi7–14.",
+      "action": "Dùng URL toàn văn do trang tạp chí cung cấp, ghi pp7–13 theo PDF, nêu bất đồng mốc cuối ở nhật ký; sửa hyperlink Phụ lục cùng nguồn."
+    },
+    {
+      "ref": 78,
+      "level": "content",
+      "finding": "Đã tải PDF Floricode248trang (29-10-2024); p102 có code17897 Eustoma russellianum 'Bolero Deep Blue'. Đây là danh mục sản phẩm/giống, không phải bài báo hoặc bằng chứng định danh tất cả ảnh."
+    },
+    {
+      "ref": 79,
+      "level": "content",
+      "finding": "POWO283703-1 là Erysimum × cheiri (L.) Crantz, hybrid accepted; các hồ sơ chi khác được kiểm kê riêng trong Phụ lục."
+    },
+    {
+      "ref": 80,
+      "level": "metadata_indexed",
+      "finding": "Hồ sơ2723 của Kiểm lâm AG ghi Cúc Vạn thọ/Tagetes erecta L., dẫn Võ Văn Chi1991p178, người sưu tầm Bành Thanh Hùng. Không tự đổi Tagetes spp. thành một loài.",
+      "action": "Làm rõ tiêu đề hồ sơ trong danh mục, giữ cơ quan và URL hiện có."
+    },
+    {
+      "ref": 81,
+      "level": "metadata_indexed",
+      "finding": "Đúng hồ sơ DLU1301 Primula cardioeides W.W.Sm.&H.R.Fletcher1942, tên Anh thảo; giữ Primula spp. chưa xác minh tên Việt cho cả lớp."
+    },
+    {
+      "ref": 82,
+      "level": "inherited",
+      "finding": "Kế thừa P1: PDF VNUA22(2),158–167,2024, Đinh Thái Hoàng/Nguyễn Thị Thanh Hải, Hướng dương/Helianthus annuus."
+    },
+    {
+      "ref": 83,
+      "level": "inherited",
+      "finding": "Kế thừa P1: bản tóm tắt khóa luận Phùng Thị Thanh Mai2017, dùng đối chiếu Phong lữ thảo/Pelargonium."
+    },
+    {
+      "ref": 84,
+      "level": "content",
+      "finding": "Trang UC Berkeley ghi Sophia Warsh,30/05/2025, Shrubby Poppies in California; đoạn đầu nêu Eschscholzia californica. Không suy rộng bài này để chốt tree poppy.",
+      "action": "Bổ sung tác giả và ngày/năm có trên trang; giữ URL và đối tượng."
+    },
+    {
+      "ref": 85,
+      "level": "inherited",
+      "finding": "P1 đã xác minh PDF tạp chí no2,3334–3342,2014, Nông Văn Duy và cs.; Rhododendron/Đỗ quyên ở cấp chi.",
+      "action": "Đồng bộ hyperlink trong Phụ lục A sang URL tạp chí đã xác minh, không thay tên hoa."
+    },
+    {
+      "ref": 86,
+      "level": "inherited",
+      "finding": "P1 đã đối chiếu PDF/bảng4: Nymphaea/chi Súng; giữ DOI/năm/tác giả đã kiểm."
+    },
+    {
+      "ref": 87,
+      "level": "content",
+      "finding": "VNUA20(4),425–435,2022; p425 ghi trực tiếp Chi Lạc tiên Passiflora thuộc họ Lạc tiên Passifloraceae. Bản văn PDF bị mã hóa dấu tiếng Việt, đã đối chiếu đúng đoạn, không đổi taxon hoặc tên."
+    },
+    {
+      "ref": 88,
+      "level": "inherited",
+      "finding": "P1 đã đọc nguồn Khoa Dược TDTU: Đại/Sứ và Plumeria rubra."
+    },
+    {
+      "ref": 89,
+      "level": "inherited",
+      "finding": "P1 xác minh Trần Thị Ngọc Hải,no18,44–57,2022; tiêu đề nói chi Dâm bụt Hibiscus."
+    },
+    {
+      "ref": 90,
+      "level": "inherited",
+      "finding": "P1 xác minh bốn tác giả,no33,21–28,2014; dùng Canna/Dong riềng ở đúng phạm vi."
+    },
+    {
+      "ref": 91,
+      "level": "inherited",
+      "finding": "P1 đọc hồ sơ đề tài VNUA4923, chi lan huệ/Hippeastrum; không lấy2011–2014 của đề tài thành năm xuất bản."
+    },
+    {
+      "ref": 92,
+      "level": "inherited",
+      "finding": "P1 đọc hồ sơ chính DLU1330 qua nội dung lập chỉ mục: Ruellia simplex/Chiều tím."
+    },
+    {
+      "ref": 93,
+      "level": "inherited",
+      "finding": "P1 đọc bản quét sách2005, Nguyễn Văn Đàn/Vũ Xuân Quang/Ngô Ngọc Khuyến; mục p172 có Mỹ châu Lăng tiêu/Campsis radicans. Không sử dụng nội dung điều trị."
+    }
+  ]
+}

@@ -1,0 +1,634 @@
+{
+  "base_sha256": "43393a7857a6ff0de20ce97264eb8b82215977712bb6275d80abcf15f50ee019",
+  "changes": [
+    {
+      "type": "bibliography_layout",
+      "entry": "[1]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[2]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[3]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[4]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[5]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[6]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[7]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[8]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[9]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[10]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[11]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[12]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[13]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[14]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[15]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[16]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[17]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[18]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[19]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[20]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[21]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[22]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[23]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[24]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[25]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[26]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[27]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[28]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[29]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[30]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[31]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[32]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[33]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[34]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[35]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[36]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[37]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[38]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[39]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[40]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[41]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[42]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[43]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[44]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[45]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[46]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[47]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[48]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[49]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[50]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[51]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[52]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[53]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[54]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[55]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[56]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[57]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[58]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[59]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[60]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[61]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[62]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[63]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[64]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[65]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[66]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[67]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[68]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[69]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[70]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[71]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[72]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[73]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[74]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[75]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[76]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[77]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[78]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[79]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[80]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[81]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[82]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[83]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[84]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[85]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[86]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[87]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[88]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[89]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[90]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[91]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[92]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "bibliography_layout",
+      "entry": "[93]",
+      "action": "Căn trái để URL không giãn chữ; giữ các dòng mỗi mục cùng trang; giữ thụt treo 567 twip và font/giãn dòng nền."
+    },
+    {
+      "type": "figure_layout",
+      "media": "word/media/image19.png",
+      "source": "41_BaoCaoKLTN_XuLy_G01_G10.docx",
+      "old_pixels": [
+        1080,
+        992
+      ],
+      "source_pixels": [
+        1385,
+        1273
+      ],
+      "before_emu": [
+        4488180,
+        4123690
+      ],
+      "after_emu": [
+        5328000,
+        4897144
+      ],
+      "action": "Khôi phục ảnh gốc đã có, không tính lại; rộng14.8cm, tỷ lệ theo ảnh gốc",
+      "source_sha256": "6270e216662c6923c45f25370ba3e30aeba199e4d0efbe22354d45ee3bb8a795"
+    },
+    {
+      "type": "figure_layout",
+      "media": "word/media/image20.png",
+      "source": "41_BaoCaoKLTN_XuLy_G01_G10.docx",
+      "old_pixels": [
+        1176,
+        878
+      ],
+      "source_pixels": [
+        1423,
+        1063
+      ],
+      "before_emu": [
+        4886325,
+        3648710
+      ],
+      "after_emu": [
+        5328000,
+        3980087
+      ],
+      "action": "Khôi phục ảnh gốc đã có, không tính lại; rộng14.8cm, tỷ lệ theo ảnh gốc",
+      "source_sha256": "23be9896fa795cf81bf4331f630ec049e1daeb2aa9664193e59f3f79afa34d0d"
+    },
+    {
+      "type": "figure_layout",
+      "media": "word/media/image21.png",
+      "source": "41_BaoCaoKLTN_XuLy_G01_G10.docx",
+      "old_pixels": [
+        1176,
+        836
+      ],
+      "source_pixels": [
+        1530,
+        1088
+      ],
+      "before_emu": [
+        4886325,
+        3474085
+      ],
+      "after_emu": [
+        5328000,
+        3788800
+      ],
+      "action": "Khôi phục ảnh gốc đã có, không tính lại; rộng14.8cm, tỷ lệ theo ảnh gốc",
+      "source_sha256": "8a78fc89468716477fd22c66ba0a9420366a890801e9946f2b69439baf7b772b"
+    },
+    {
+      "type": "figure_layout",
+      "media": "word/media/image22.png",
+      "source": "41_BaoCaoKLTN_XuLy_G01_G10.docx",
+      "old_pixels": [
+        1176,
+        815
+      ],
+      "source_pixels": [
+        1490,
+        1033
+      ],
+      "before_emu": [
+        4886325,
+        3387090
+      ],
+      "after_emu": [
+        5328000,
+        3693842
+      ],
+      "action": "Khôi phục ảnh gốc đã có, không tính lại; rộng14.8cm, tỷ lệ theo ảnh gốc",
+      "source_sha256": "7d2ba10f291a4e3fe8adb1d74d0ba41e8084bde101e890fe9084f01b74e17666"
+    },
+    {
+      "type": "figure_layout",
+      "media": "word/media/image23.png",
+      "source": "41_BaoCaoKLTN_XuLy_G01_G10.docx",
+      "old_pixels": [
+        1126,
+        842
+      ],
+      "source_pixels": [
+        1422,
+        1063
+      ],
+      "before_emu": [
+        4680585,
+        3497580
+      ],
+      "after_emu": [
+        5328000,
+        3982886
+      ],
+      "action": "Khôi phục ảnh gốc đã có, không tính lại; rộng14.8cm, tỷ lệ theo ảnh gốc",
+      "source_sha256": "8e14b37fedf5b5b975fc2a11b04858017f6c871abda7668f8cb3aa988835fa28"
+    },
+    {
+      "type": "figure_layout",
+      "media": "word/media/image24.png",
+      "source": "41_BaoCaoKLTN_XuLy_G01_G10.docx",
+      "old_pixels": [
+        1176,
+        836
+      ],
+      "source_pixels": [
+        1528,
+        1087
+      ],
+      "before_emu": [
+        4886325,
+        3475355
+      ],
+      "after_emu": [
+        5328000,
+        3790272
+      ],
+      "action": "Khôi phục ảnh gốc đã có, không tính lại; rộng14.8cm, tỷ lệ theo ảnh gốc",
+      "source_sha256": "756016ff57c3bff0a1aca8e37a836654ff0ef3f0eb25c7a487b5d39d5e28b54a"
+    },
+    {
+      "type": "figure_layout",
+      "media": "word/media/image25.png",
+      "source": "41_BaoCaoKLTN_XuLy_G01_G10.docx",
+      "old_pixels": [
+        1176,
+        816
+      ],
+      "source_pixels": [
+        1491,
+        1034
+      ],
+      "before_emu": [
+        4886325,
+        3389630
+      ],
+      "after_emu": [
+        5328000,
+        3694938
+      ],
+      "action": "Khôi phục ảnh gốc đã có, không tính lại; rộng14.8cm, tỷ lệ theo ảnh gốc",
+      "source_sha256": "b7a07a26c64f400d51d2e22ac856c780b74aa63c59b849da36be60d6c7189a31"
+    }
+  ],
+  "body_text_changes": 0,
+  "section_changes": 0,
+  "colors_changed": 0
+}

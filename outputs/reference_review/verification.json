@@ -1,0 +1,2986 @@
+{
+  "physical_pages": 168,
+  "missing_bookmark_occurrences": 0,
+  "ref_pageref_total": 284,
+  "custom_ref_total": 73,
+  "verified_live_custom": 51,
+  "pending_locked_custom": 22,
+  "pdf_error_pages": [],
+  "pagecheck_verified": 211,
+  "pagecheck_total": 211,
+  "pagechecks": [
+    {
+      "target": "_Toc246113304",
+      "label": "CHƯƠNG 1 TỔNG QUAN VÀ ĐẶT VẤN ĐỀ",
+      "cached_page": "5",
+      "physical_pages": [
+        29
+      ],
+      "printed_pages": [
+        "5"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113305",
+      "label": "1.1 Bối cảnh và lý do chọn đề tài",
+      "cached_page": "5",
+      "physical_pages": [
+        29
+      ],
+      "printed_pages": [
+        "5"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113306",
+      "label": "1.2 Phát biểu bài toán và những thách thức",
+      "cached_page": "6",
+      "physical_pages": [
+        30
+      ],
+      "printed_pages": [
+        "6"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113307",
+      "label": "1.2.1 Đầu vào, đầu ra và giả định",
+      "cached_page": "6",
+      "physical_pages": [
+        30
+      ],
+      "printed_pages": [
+        "6"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113308",
+      "label": "1.2.2 Đặc điểm làm tăng độ khó",
+      "cached_page": "7",
+      "physical_pages": [
+        31
+      ],
+      "printed_pages": [
+        "7"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113309",
+      "label": "1.3 Mục tiêu và câu hỏi nghiên cứu",
+      "cached_page": "8",
+      "physical_pages": [
+        32
+      ],
+      "printed_pages": [
+        "8"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113310",
+      "label": "1.3.1 Mục tiêu nghiên cứu",
+      "cached_page": "8",
+      "physical_pages": [
+        32
+      ],
+      "printed_pages": [
+        "8"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113311",
+      "label": "1.3.2 Câu hỏi nghiên cứu và tiêu chí xem xét",
+      "cached_page": "9",
+      "physical_pages": [
+        33
+      ],
+      "printed_pages": [
+        "9"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113312",
+      "label": "1.4 Đối tượng và phạm vi nghiên cứu",
+      "cached_page": "10",
+      "physical_pages": [
+        34
+      ],
+      "printed_pages": [
+        "10"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113313",
+      "label": "1.4.1 Đối tượng nghiên cứu",
+      "cached_page": "10",
+      "physical_pages": [
+        34
+      ],
+      "printed_pages": [
+        "10"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113314",
+      "label": "1.4.2 Phạm vi nghiên cứu",
+      "cached_page": "11",
+      "physical_pages": [
+        35
+      ],
+      "printed_pages": [
+        "11"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113315",
+      "label": "1.5 Tổng quan các nghiên cứu liên quan",
+      "cached_page": "12",
+      "physical_pages": [
+        36
+      ],
+      "printed_pages": [
+        "12"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113316",
+      "label": "1.5.1 Cơ sở dữ liệu và lựa chọn hai công trình đối chiếu",
+      "cached_page": "12",
+      "physical_pages": [
+        36
+      ],
+      "printed_pages": [
+        "12"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113317",
+      "label": "1.5.2 Phương pháp của Jia và Firdaus",
+      "cached_page": "12",
+      "physical_pages": [
+        36
+      ],
+      "printed_pages": [
+        "12"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113318",
+      "label": "1.5.3 Đối chiếu mô hình, dữ liệu và cách đánh giá",
+      "cached_page": "13",
+      "physical_pages": [
+        37
+      ],
+      "printed_pages": [
+        "13"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113319",
+      "label": "1.5.4 Khoảng trống nghiên cứu và đóng góp của đề tài",
+      "cached_page": "15",
+      "physical_pages": [
+        39
+      ],
+      "printed_pages": [
+        "15"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113320",
+      "label": "1.6 Phương pháp nghiên cứu và định hướng thực nghiệm",
+      "cached_page": "17",
+      "physical_pages": [
+        41
+      ],
+      "printed_pages": [
+        "17"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113321",
+      "label": "1.6.1 Nghiên cứu tài liệu và tổ chức dữ liệu",
+      "cached_page": "17",
+      "physical_pages": [
+        41
+      ],
+      "printed_pages": [
+        "17"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113322",
+      "label": "1.6.2 So sánh mô hình và thí nghiệm ablation",
+      "cached_page": "17",
+      "physical_pages": [
+        41
+      ],
+      "printed_pages": [
+        "17"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113323",
+      "label": "1.6.3 Phân tích lỗi và kiểm thử ứng dụng",
+      "cached_page": "18",
+      "physical_pages": [
+        42
+      ],
+      "printed_pages": [
+        "18"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113324",
+      "label": "1.7 Ý nghĩa và bố cục khóa luận",
+      "cached_page": "19",
+      "physical_pages": [
+        43
+      ],
+      "printed_pages": [
+        "19"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113325",
+      "label": "1.7.1 Ý nghĩa khoa học và thực tiễn",
+      "cached_page": "19",
+      "physical_pages": [
+        43
+      ],
+      "printed_pages": [
+        "19"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113326",
+      "label": "1.7.2 Bố cục khóa luận",
+      "cached_page": "19",
+      "physical_pages": [
+        43
+      ],
+      "printed_pages": [
+        "19"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113327",
+      "label": "1.8 Tổng kết chương",
+      "cached_page": "20",
+      "physical_pages": [
+        44
+      ],
+      "printed_pages": [
+        "20"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113328",
+      "label": "CHƯƠNG 2 CƠ SỞ LÝ THUYẾT",
+      "cached_page": "21",
+      "physical_pages": [
+        45
+      ],
+      "printed_pages": [
+        "21"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113329",
+      "label": "2.1 Phân loại ảnh và học có giám sát",
+      "cached_page": "21",
+      "physical_pages": [
+        45
+      ],
+      "printed_pages": [
+        "21"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113330",
+      "label": "2.1.1 Biểu diễn ảnh và nhãn lớp",
+      "cached_page": "21",
+      "physical_pages": [
+        45
+      ],
+      "printed_pages": [
+        "21"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113331",
+      "label": "2.1.2 Phân loại tập đóng và dữ liệu ngoài phạm vi",
+      "cached_page": "21",
+      "physical_pages": [
+        45
+      ],
+      "printed_pages": [
+        "21"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113332",
+      "label": "2.2 Mạng nơ-ron tích chập",
+      "cached_page": "21",
+      "physical_pages": [
+        45
+      ],
+      "printed_pages": [
+        "21"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113333",
+      "label": "2.2.1 Phép tích chập và bản đồ đặc trưng",
+      "cached_page": "21",
+      "physical_pages": [
+        45
+      ],
+      "printed_pages": [
+        "21"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113334",
+      "label": "2.2.2 Hàm kích hoạt và lớp gộp",
+      "cached_page": "22",
+      "physical_pages": [
+        46
+      ],
+      "printed_pages": [
+        "22"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113335",
+      "label": "2.2.3 Chuẩn hóa theo lô và Dropout",
+      "cached_page": "23",
+      "physical_pages": [
+        47
+      ],
+      "printed_pages": [
+        "23"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113336",
+      "label": "2.2.4 Lớp phân loại và Softmax",
+      "cached_page": "23",
+      "physical_pages": [
+        47
+      ],
+      "printed_pages": [
+        "23"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113337",
+      "label": "2.3 Huấn luyện và kiểm soát quá khớp",
+      "cached_page": "24",
+      "physical_pages": [
+        48
+      ],
+      "printed_pages": [
+        "24"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113338",
+      "label": "2.3.1 Hàm mất mát và lan truyền ngược",
+      "cached_page": "24",
+      "physical_pages": [
+        48
+      ],
+      "printed_pages": [
+        "24"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113339",
+      "label": "2.3.2 Bộ tối ưu và tốc độ học",
+      "cached_page": "24",
+      "physical_pages": [
+        48
+      ],
+      "printed_pages": [
+        "24"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113340",
+      "label": "2.3.3 Quá khớp, dừng sớm và lưu checkpoint",
+      "cached_page": "25",
+      "physical_pages": [
+        49
+      ],
+      "printed_pages": [
+        "25"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113341",
+      "label": "2.4 Tiền xử lý và tăng cường dữ liệu",
+      "cached_page": "25",
+      "physical_pages": [
+        49
+      ],
+      "printed_pages": [
+        "25"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113342",
+      "label": "2.4.1 Biến đổi ảnh đầu vào",
+      "cached_page": "25",
+      "physical_pages": [
+        49
+      ],
+      "printed_pages": [
+        "25"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113343",
+      "label": "2.4.2 Tăng cường dữ liệu và bảo toàn nhãn",
+      "cached_page": "26",
+      "physical_pages": [
+        50
+      ],
+      "printed_pages": [
+        "26"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113344",
+      "label": "2.5 Học chuyển giao và EfficientNet-B0",
+      "cached_page": "27",
+      "physical_pages": [
+        51
+      ],
+      "printed_pages": [
+        "27"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113345",
+      "label": "2.5.1 Nguyên lý học chuyển giao",
+      "cached_page": "27",
+      "physical_pages": [
+        51
+      ],
+      "printed_pages": [
+        "27"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113346",
+      "label": "2.5.2 Cấu trúc và lựa chọn EfficientNet-B0",
+      "cached_page": "27",
+      "physical_pages": [
+        51
+      ],
+      "printed_pages": [
+        "27"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113347",
+      "label": "2.5.3 Điều chỉnh mô hình cho 102 lớp",
+      "cached_page": "30",
+      "physical_pages": [
+        54
+      ],
+      "printed_pages": [
+        "30"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113348",
+      "label": "2.6 Cơ sở đánh giá mô hình phân loại",
+      "cached_page": "31",
+      "physical_pages": [
+        55
+      ],
+      "printed_pages": [
+        "31"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113349",
+      "label": "2.6.1 Ma trận nhầm lẫn và Accuracy",
+      "cached_page": "31",
+      "physical_pages": [
+        55
+      ],
+      "printed_pages": [
+        "31"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113350",
+      "label": "2.6.2 Precision, Recall và F1-score",
+      "cached_page": "32",
+      "physical_pages": [
+        56
+      ],
+      "printed_pages": [
+        "32"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113351",
+      "label": "2.6.3 Top-5 Accuracy và tổng hợp nhiều seed",
+      "cached_page": "33",
+      "physical_pages": [
+        57
+      ],
+      "printed_pages": [
+        "33"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113352",
+      "label": "2.6.4 Chi phí suy luận và dung lượng triển khai",
+      "cached_page": "33",
+      "physical_pages": [
+        57
+      ],
+      "printed_pages": [
+        "33"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113353",
+      "label": "2.7 Giải thích dự đoán bằng Grad-CAM",
+      "cached_page": "33",
+      "physical_pages": [
+        57
+      ],
+      "printed_pages": [
+        "33"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113354",
+      "label": "2.7.1 Nguyên lý tạo bản đồ nhiệt",
+      "cached_page": "33",
+      "physical_pages": [
+        57
+      ],
+      "printed_pages": [
+        "33"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113355",
+      "label": "2.7.2 Tỷ lệ năng lượng trong vùng hoa và giới hạn",
+      "cached_page": "34",
+      "physical_pages": [
+        58
+      ],
+      "printed_pages": [
+        "34"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113356",
+      "label": "2.8 Độ tin cậy và cảnh báo đầu vào ngoài phạm vi",
+      "cached_page": "35",
+      "physical_pages": [
+        59
+      ],
+      "printed_pages": [
+        "35"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113357",
+      "label": "2.8.1 Điểm Softmax và ngưỡng cảnh báo",
+      "cached_page": "35",
+      "physical_pages": [
+        59
+      ],
+      "printed_pages": [
+        "35"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113358",
+      "label": "2.8.2 Lựa chọn ngưỡng và chỉ số cảnh báo",
+      "cached_page": "35",
+      "physical_pages": [
+        59
+      ],
+      "printed_pages": [
+        "35"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113359",
+      "label": "2.9 Tổng kết chương",
+      "cached_page": "36",
+      "physical_pages": [
+        60
+      ],
+      "printed_pages": [
+        "36"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113360",
+      "label": "CHƯƠNG 3 DỮ LIỆU VÀ PHƯƠNG PHÁP NGHIÊN CỨU",
+      "cached_page": "37",
+      "physical_pages": [
+        61
+      ],
+      "printed_pages": [
+        "37"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113361",
+      "label": "3.1 Quy trình nghiên cứu tổng thể",
+      "cached_page": "37",
+      "physical_pages": [
+        61
+      ],
+      "printed_pages": [
+        "37"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113362",
+      "label": "3.2 Bộ dữ liệu và phương pháp tổ chức dữ liệu",
+      "cached_page": "38",
+      "physical_pages": [
+        62
+      ],
+      "printed_pages": [
+        "38"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113363",
+      "label": "3.2.1 Bộ dữ liệu Oxford 102 Flowers",
+      "cached_page": "38",
+      "physical_pages": [
+        62
+      ],
+      "printed_pages": [
+        "38"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113364",
+      "label": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "cached_page": "38",
+      "physical_pages": [
+        62
+      ],
+      "printed_pages": [
+        "38"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113365",
+      "label": "3.2.3 Phương pháp phân chia dữ liệu",
+      "cached_page": "41",
+      "physical_pages": [
+        65
+      ],
+      "printed_pages": [
+        "41"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113366",
+      "label": "3.2.4 Vai trò của Train, Validation và Test",
+      "cached_page": "41",
+      "physical_pages": [
+        65
+      ],
+      "printed_pages": [
+        "41"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113367",
+      "label": "3.3 Tiền xử lý và tăng cường dữ liệu",
+      "cached_page": "42",
+      "physical_pages": [
+        66
+      ],
+      "printed_pages": [
+        "42"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113368",
+      "label": "3.3.1 Tiền xử lý ảnh",
+      "cached_page": "42",
+      "physical_pages": [
+        66
+      ],
+      "printed_pages": [
+        "42"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113369",
+      "label": "3.3.2 Chuẩn hóa đầu vào theo mô hình",
+      "cached_page": "42",
+      "physical_pages": [
+        66
+      ],
+      "printed_pages": [
+        "42"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113370",
+      "label": "3.3.3 Online Data Augmentation",
+      "cached_page": "43",
+      "physical_pages": [
+        67
+      ],
+      "printed_pages": [
+        "43"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113371",
+      "label": "3.3.4 Pipeline nạp dữ liệu",
+      "cached_page": "44",
+      "physical_pages": [
+        68
+      ],
+      "printed_pages": [
+        "44"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113372",
+      "label": "3.4 Xây dựng các mô hình",
+      "cached_page": "44",
+      "physical_pages": [
+        68
+      ],
+      "printed_pages": [
+        "44"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113373",
+      "label": "3.4.1 CNN tự xây dựng – M0",
+      "cached_page": "44",
+      "physical_pages": [
+        68
+      ],
+      "printed_pages": [
+        "44"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113374",
+      "label": "3.4.2 EfficientNet-B0 khởi tạo ngẫu nhiên – M1",
+      "cached_page": "45",
+      "physical_pages": [
+        69
+      ],
+      "printed_pages": [
+        "45"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113375",
+      "label": "3.4.3 EfficientNet-B0 pretrained ImageNet – M2",
+      "cached_page": "45",
+      "physical_pages": [
+        69
+      ],
+      "printed_pages": [
+        "45"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113376",
+      "label": "3.4.4 MobileNetV2 pretrained ImageNet – M3",
+      "cached_page": "46",
+      "physical_pages": [
+        70
+      ],
+      "printed_pages": [
+        "46"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113377",
+      "label": "3.4.5 Tổng hợp cấu hình mô hình",
+      "cached_page": "46",
+      "physical_pages": [
+        70
+      ],
+      "printed_pages": [
+        "46"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113378",
+      "label": "3.5 Quy trình huấn luyện và lựa chọn cấu hình",
+      "cached_page": "47",
+      "physical_pages": [
+        71
+      ],
+      "printed_pages": [
+        "47"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113379",
+      "label": "3.5.1 Thiết lập huấn luyện chung",
+      "cached_page": "47",
+      "physical_pages": [
+        71
+      ],
+      "printed_pages": [
+        "47"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113380",
+      "label": "3.5.2 Giai đoạn Feature Extraction",
+      "cached_page": "48",
+      "physical_pages": [
+        72
+      ],
+      "printed_pages": [
+        "48"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113381",
+      "label": "3.5.3 Giai đoạn Fine-tuning",
+      "cached_page": "48",
+      "physical_pages": [
+        72
+      ],
+      "printed_pages": [
+        "48"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113382",
+      "label": "3.5.4 Huấn luyện các mô hình khởi tạo ngẫu nhiên",
+      "cached_page": "51",
+      "physical_pages": [
+        75
+      ],
+      "printed_pages": [
+        "51"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113383",
+      "label": "3.5.5 Lựa chọn siêu tham số và checkpoint",
+      "cached_page": "51",
+      "physical_pages": [
+        75
+      ],
+      "printed_pages": [
+        "51"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113384",
+      "label": "3.5.6 Tính tái lập thực nghiệm",
+      "cached_page": "51",
+      "physical_pages": [
+        75
+      ],
+      "printed_pages": [
+        "51"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113385",
+      "label": "3.6 Thiết kế thực nghiệm và đánh giá phân loại",
+      "cached_page": "52",
+      "physical_pages": [
+        76
+      ],
+      "printed_pages": [
+        "52"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113386",
+      "label": "3.6.1 Tổng hợp các thí nghiệm",
+      "cached_page": "52",
+      "physical_pages": [
+        76
+      ],
+      "printed_pages": [
+        "52"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113387",
+      "label": "3.6.2 TN1 – So sánh mô hình và độ ổn định qua seed",
+      "cached_page": "52",
+      "physical_pages": [
+        76
+      ],
+      "printed_pages": [
+        "52"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113388",
+      "label": "3.6.3 TN2 – Ảnh hưởng của Online Data Augmentation",
+      "cached_page": "53",
+      "physical_pages": [
+        77
+      ],
+      "printed_pages": [
+        "53"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113389",
+      "label": "3.6.4 TN3 – Ảnh hưởng của phạm vi mở khóa backbone",
+      "cached_page": "53",
+      "physical_pages": [
+        77
+      ],
+      "printed_pages": [
+        "53"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113390",
+      "label": "3.6.5 Phân tích kết quả theo lớp và sai số",
+      "cached_page": "54",
+      "physical_pages": [
+        78
+      ],
+      "printed_pages": [
+        "54"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113391",
+      "label": "3.6.6 Chỉ số và nguyên tắc tổng hợp",
+      "cached_page": "55",
+      "physical_pages": [
+        79
+      ],
+      "printed_pages": [
+        "55"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113392",
+      "label": "3.7 Phân tích Grad-CAM và đánh giá cảnh báo ngoài danh mục",
+      "cached_page": "55",
+      "physical_pages": [
+        79
+      ],
+      "printed_pages": [
+        "55"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113393",
+      "label": "3.7.1 Thiết lập Grad-CAM",
+      "cached_page": "55",
+      "physical_pages": [
+        79
+      ],
+      "printed_pages": [
+        "55"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113394",
+      "label": "3.7.2 Đối chiếu với mặt nạ vùng hoa",
+      "cached_page": "55",
+      "physical_pages": [
+        79
+      ],
+      "printed_pages": [
+        "55"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113395",
+      "label": "3.7.3 Dữ liệu kiểm thử cảnh báo",
+      "cached_page": "56",
+      "physical_pages": [
+        80
+      ],
+      "printed_pages": [
+        "56"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113396",
+      "label": "3.7.4 So sánh MSP và energy",
+      "cached_page": "56",
+      "physical_pages": [
+        80
+      ],
+      "printed_pages": [
+        "56"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113397",
+      "label": "3.7.5 Chỉ số đánh giá cảnh báo",
+      "cached_page": "57",
+      "physical_pages": [
+        81
+      ],
+      "printed_pages": [
+        "57"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113398",
+      "label": "3.7.6 Luật cảnh báo tại ngưỡng cố định cho ứng dụng",
+      "cached_page": "57",
+      "physical_pages": [
+        81
+      ],
+      "printed_pages": [
+        "57"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113399",
+      "label": "3.8 Đóng gói mô hình và phương pháp đo hiệu năng",
+      "cached_page": "58",
+      "physical_pages": [
+        82
+      ],
+      "printed_pages": [
+        "58"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113400",
+      "label": "3.9 Tổng kết chương",
+      "cached_page": "60",
+      "physical_pages": [
+        84
+      ],
+      "printed_pages": [
+        "60"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113401",
+      "label": "CHƯƠNG 4 THỰC NGHIỆM VÀ PHÂN TÍCH KẾT QUẢ",
+      "cached_page": "61",
+      "physical_pages": [
+        85
+      ],
+      "printed_pages": [
+        "61"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113402",
+      "label": "4.1 Môi trường và cấu hình thực nghiệm",
+      "cached_page": "61",
+      "physical_pages": [
+        85
+      ],
+      "printed_pages": [
+        "61"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113403",
+      "label": "4.1.1 Môi trường thực nghiệm",
+      "cached_page": "61",
+      "physical_pages": [
+        85
+      ],
+      "printed_pages": [
+        "61"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113404",
+      "label": "4.1.2 Cấu hình huấn luyện",
+      "cached_page": "61",
+      "physical_pages": [
+        85
+      ],
+      "printed_pages": [
+        "61"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113405",
+      "label": "4.2 Kết quả trên Oxford 102 Flowers theo giao thức đánh giá của đề tài (RQ1)",
+      "cached_page": "64",
+      "physical_pages": [
+        88
+      ],
+      "printed_pages": [
+        "64"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113406",
+      "label": "4.2.1 Kết quả đánh giá các mô hình trên tập kiểm thử",
+      "cached_page": "64",
+      "physical_pages": [
+        88
+      ],
+      "printed_pages": [
+        "64"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113407",
+      "label": "4.2.2 Đánh giá mức độ ổn định qua các seed",
+      "cached_page": "65",
+      "physical_pages": [
+        89
+      ],
+      "printed_pages": [
+        "65"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113408",
+      "label": "4.2.3 Số tham số và thời gian suy luận",
+      "cached_page": "71",
+      "physical_pages": [
+        95
+      ],
+      "printed_pages": [
+        "71"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113409",
+      "label": "4.3 Thí nghiệm ablation (RQ2)",
+      "cached_page": "72",
+      "physical_pages": [
+        96
+      ],
+      "printed_pages": [
+        "72"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113410",
+      "label": "4.3.1 Ảnh hưởng của Data Augmentation",
+      "cached_page": "72",
+      "physical_pages": [
+        96
+      ],
+      "printed_pages": [
+        "72"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113411",
+      "label": "4.3.2 Ảnh hưởng của phạm vi Fine-tuning",
+      "cached_page": "73",
+      "physical_pages": [
+        97
+      ],
+      "printed_pages": [
+        "73"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113412",
+      "label": "4.3.3 Lựa chọn cấu hình huấn luyện",
+      "cached_page": "75",
+      "physical_pages": [
+        99
+      ],
+      "printed_pages": [
+        "75"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113413",
+      "label": "4.4 Phân tích kết quả theo lớp trên Oxford 102 Flowers (RQ3)",
+      "cached_page": "75",
+      "physical_pages": [
+        99
+      ],
+      "printed_pages": [
+        "75"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113414",
+      "label": "4.4.1 Kết quả Precision, Recall và F1-score theo lớp",
+      "cached_page": "75",
+      "physical_pages": [
+        99
+      ],
+      "printed_pages": [
+        "75"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113415",
+      "label": "4.4.2 Phân tích ma trận nhầm lẫn",
+      "cached_page": "78",
+      "physical_pages": [
+        102
+      ],
+      "printed_pages": [
+        "78"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113416",
+      "label": "4.4.3 Phân tích các trường hợp dự đoán sai",
+      "cached_page": "80",
+      "physical_pages": [
+        104
+      ],
+      "printed_pages": [
+        "80"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113417",
+      "label": "4.5 Grad-CAM và cảnh báo ảnh ngoài danh mục (RQ4)",
+      "cached_page": "81",
+      "physical_pages": [
+        105
+      ],
+      "printed_pages": [
+        "81"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113418",
+      "label": "4.5.1 Phân tích kết quả Grad-CAM",
+      "cached_page": "81",
+      "physical_pages": [
+        105
+      ],
+      "printed_pages": [
+        "81"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113419",
+      "label": "4.5.2 Kết quả đánh giá ảnh ngoài danh mục",
+      "cached_page": "85",
+      "physical_pages": [
+        109
+      ],
+      "printed_pages": [
+        "85"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113420",
+      "label": "4.5.3 Khả năng phân biệt theo AUROC và FPR95",
+      "cached_page": "85",
+      "physical_pages": [
+        109
+      ],
+      "printed_pages": [
+        "85"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113421",
+      "label": "4.5.4 Đánh giá cảnh báo tại ngưỡng cố định",
+      "cached_page": "89",
+      "physical_pages": [
+        113
+      ],
+      "printed_pages": [
+        "89"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113422",
+      "label": "4.5.5 Hạn chế trong phát hiện ảnh ngoài danh mục",
+      "cached_page": "90",
+      "physical_pages": [
+        114
+      ],
+      "printed_pages": [
+        "90"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113423",
+      "label": "4.6 Thảo luận",
+      "cached_page": "91",
+      "physical_pages": [
+        115
+      ],
+      "printed_pages": [
+        "91"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113424",
+      "label": "4.6.1 Hiệu năng và mức độ ổn định của EfficientNet-B0 (RQ1)",
+      "cached_page": "91",
+      "physical_pages": [
+        115
+      ],
+      "printed_pages": [
+        "91"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113425",
+      "label": "4.6.2 Ảnh hưởng của Data Augmentation và Fine-tuning (RQ2)",
+      "cached_page": "91",
+      "physical_pages": [
+        115
+      ],
+      "printed_pages": [
+        "91"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113426",
+      "label": "4.6.3 Các trường hợp nhầm lẫn giữa những lớp hoa (RQ3)",
+      "cached_page": "92",
+      "physical_pages": [
+        116
+      ],
+      "printed_pages": [
+        "92"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113427",
+      "label": "4.6.4 Khả năng giải thích dự đoán và phát hiện ảnh ngoài danh mục (RQ4)",
+      "cached_page": "92",
+      "physical_pages": [
+        116
+      ],
+      "printed_pages": [
+        "92"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113428",
+      "label": "4.6.5 Hạn chế của nghiên cứu",
+      "cached_page": "93",
+      "physical_pages": [
+        117
+      ],
+      "printed_pages": [
+        "93"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113429",
+      "label": "4.7 Tổng kết chương",
+      "cached_page": "93",
+      "physical_pages": [
+        117
+      ],
+      "printed_pages": [
+        "93"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113430",
+      "label": "CHƯƠNG 5 XÂY DỰNG VÀ KIỂM THỬ ỨNG DỤNG WEB",
+      "cached_page": "95",
+      "physical_pages": [
+        119
+      ],
+      "printed_pages": [
+        "95"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113431",
+      "label": "5.1 Phân tích yêu cầu",
+      "cached_page": "95",
+      "physical_pages": [
+        119
+      ],
+      "printed_pages": [
+        "95"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113432",
+      "label": "5.2 Kiến trúc hệ thống",
+      "cached_page": "96",
+      "physical_pages": [
+        120
+      ],
+      "printed_pages": [
+        "96"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113433",
+      "label": "5.3 Mô-đun suy luận và cảnh báo",
+      "cached_page": "99",
+      "physical_pages": [
+        123
+      ],
+      "printed_pages": [
+        "99"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113434",
+      "label": "5.4 Giao diện ứng dụng",
+      "cached_page": "101",
+      "physical_pages": [
+        125
+      ],
+      "printed_pages": [
+        "101"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113435",
+      "label": "5.5 Kiểm thử ứng dụng",
+      "cached_page": "105",
+      "physical_pages": [
+        129
+      ],
+      "printed_pages": [
+        "105"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113436",
+      "label": "5.6 Tổng kết chương",
+      "cached_page": "108",
+      "physical_pages": [
+        132
+      ],
+      "printed_pages": [
+        "108"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113437",
+      "label": "KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+      "cached_page": "109",
+      "physical_pages": [
+        133
+      ],
+      "printed_pages": [
+        "109"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113438",
+      "label": "1. Kết quả đạt được",
+      "cached_page": "109",
+      "physical_pages": [
+        133
+      ],
+      "printed_pages": [
+        "109"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113439",
+      "label": "2. Đóng góp của khóa luận",
+      "cached_page": "110",
+      "physical_pages": [
+        134
+      ],
+      "printed_pages": [
+        "110"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113440",
+      "label": "3. Hạn chế",
+      "cached_page": "110",
+      "physical_pages": [
+        134
+      ],
+      "printed_pages": [
+        "110"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113441",
+      "label": "4. Hướng phát triển",
+      "cached_page": "110",
+      "physical_pages": [
+        134
+      ],
+      "printed_pages": [
+        "110"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113442",
+      "label": "TÀI LIỆU THAM KHẢO",
+      "cached_page": "112",
+      "physical_pages": [
+        136
+      ],
+      "printed_pages": [
+        "112"
+      ],
+      "verified": true,
+      "manual_note": "Tiêu đề TÀI LIỆU THAM KHẢO ở đầu trang vật lý 136, chân trang 112; trang 27 chỉ nhắc tên trong góp ý."
+    },
+    {
+      "target": "_Toc246113443",
+      "label": "PHỤ LỤC A BẢNG ÁNH XẠ 102 LỚP HOA OXFORD 102",
+      "cached_page": "125",
+      "physical_pages": [
+        149
+      ],
+      "printed_pages": [
+        "125"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113444",
+      "label": "Hình 1.1. Minh họa sự đa dạng của ảnh hoa trong Oxford 102 Flowers. Nguồn: VGG Oxford [8].",
+      "cached_page": "6",
+      "physical_pages": [
+        30
+      ],
+      "printed_pages": [
+        "6"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113445",
+      "label": "Hình 1.2. Quy trình thực nghiệm và triển khai ứng dụng.",
+      "cached_page": "17",
+      "physical_pages": [
+        41
+      ],
+      "printed_pages": [
+        "17"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113446",
+      "label": "Hình 2.1. Hai ví dụ xử lý độc lập trên cùng ma trận đầu vào.",
+      "cached_page": "23",
+      "physical_pages": [
+        47
+      ],
+      "printed_pages": [
+        "23"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113447",
+      "label": "Hình 2.2. Ví dụ các phép biến đổi tăng cường từ cùng một ảnh huấn luyện.",
+      "cached_page": "27",
+      "physical_pages": [
+        51
+      ],
+      "printed_pages": [
+        "27"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113448",
+      "label": "Hình 2.3. Cấu trúc khối MBConv có SE. Phỏng theo [9], [38], [39].",
+      "cached_page": "29",
+      "physical_pages": [
+        53
+      ],
+      "printed_pages": [
+        "29"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113449",
+      "label": "Hình 2.4. Luồng xử lý của EfficientNet-B0 với đầu phân loại 102 lớp. Tổng hợp từ [9].",
+      "cached_page": "30",
+      "physical_pages": [
+        54
+      ],
+      "printed_pages": [
+        "30"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113450",
+      "label": "Hình 2.5. Sơ đồ tính Grad-CAM. Phỏng theo [41].",
+      "cached_page": "34",
+      "physical_pages": [
+        58
+      ],
+      "printed_pages": [
+        "34"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113451",
+      "label": "Hình 3.1. Quy trình tổ chức dữ liệu, lựa chọn cấu hình và đánh giá mô hình.",
+      "cached_page": "37",
+      "physical_pages": [
+        61
+      ],
+      "printed_pages": [
+        "37"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113452",
+      "label": "Hình 3.2. Hai giai đoạn huấn luyện mô hình pretrained và nguyên tắc lựa chọn checkpoint.",
+      "cached_page": "49",
+      "physical_pages": [
+        73
+      ],
+      "printed_pages": [
+        "49"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113453",
+      "label": "Hình 4.1. So sánh Accuracy và Macro-F1 trên tập kiểm thử của bốn mô hình (trung bình ± độ lệch chuẩn qua ba seed).",
+      "cached_page": "65",
+      "physical_pages": [
+        89
+      ],
+      "printed_pages": [
+        "65"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113454",
+      "label": "Hình 4.2. Accuracy của bốn mô hình theo ba seed huấn luyện.",
+      "cached_page": "66",
+      "physical_pages": [
+        90
+      ],
+      "printed_pages": [
+        "66"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113455",
+      "label": "Hình 4.3. Đường cong Loss và Accuracy của mô hình M1 với seed 42.",
+      "cached_page": "67",
+      "physical_pages": [
+        91
+      ],
+      "printed_pages": [
+        "67"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113456",
+      "label": "Hình 4.4. Đường cong Loss và Accuracy của mô hình M1 với seed 52.",
+      "cached_page": "68",
+      "physical_pages": [
+        92
+      ],
+      "printed_pages": [
+        "68"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113457",
+      "label": "Hình 4.5. Đường cong Loss và Accuracy của mô hình M1 với seed 62.",
+      "cached_page": "69",
+      "physical_pages": [
+        93
+      ],
+      "printed_pages": [
+        "69"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113458",
+      "label": "Hình 4.6. So sánh các chỉ số Validation của cấu hình A0 và A1 (trung bình ± độ lệch chuẩn).",
+      "cached_page": "73",
+      "physical_pages": [
+        97
+      ],
+      "printed_pages": [
+        "73"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113459",
+      "label": "Hình 4.7. So sánh các chỉ số Validation của FT1, FT2 và FT3 (trung bình ± độ lệch chuẩn). Mốc FT0 được báo cáo ở Bảng 4.10.",
+      "cached_page": "75",
+      "physical_pages": [
+        99
+      ],
+      "printed_pages": [
+        "75"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113460",
+      "label": "Hình 4.8. Recall trung bình của mười lớp hoa có Recall thấp nhất.",
+      "cached_page": "77",
+      "physical_pages": [
+        101
+      ],
+      "printed_pages": [
+        "77"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113461",
+      "label": "Hình 4.9. Ma trận nhầm lẫn chuẩn hóa của M2 trên tập kiểm thử (seed 42).",
+      "cached_page": "78",
+      "physical_pages": [
+        102
+      ],
+      "printed_pages": [
+        "78"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113462",
+      "label": "Hình 4.10. Mười cặp lớp hoa có số lần nhầm lẫn cao nhất của M2 qua ba seed.",
+      "cached_page": "79",
+      "physical_pages": [
+        103
+      ],
+      "printed_pages": [
+        "79"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113463",
+      "label": "Hình 4.11. Chín ảnh M2 dự đoán sai trên tập kiểm thử (seed 42) kèm tên hoa thực tế và dự đoán theo Phụ lục A.",
+      "cached_page": "80",
+      "physical_pages": [
+        104
+      ],
+      "printed_pages": [
+        "80"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113464",
+      "label": "Hình 4.12. Grad-CAM của chín ảnh dự đoán đúng (M2, seed 42): ảnh đầu vào sau tiền xử lý, bản đồ nhiệt và ảnh chồng, kèm tên lớp theo Phụ lục A. (a) Ba ảnh đầu.",
+      "cached_page": "81",
+      "physical_pages": [
+        105
+      ],
+      "printed_pages": [
+        "81"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113465",
+      "label": "Hình 4.13. Grad-CAM của chín ảnh dự đoán sai (M2, seed 42): ảnh đầu vào sau tiền xử lý, bản đồ nhiệt và ảnh chồng, kèm tên lớp theo Phụ lục A. (a) Ba ảnh đầu.",
+      "cached_page": "83",
+      "physical_pages": [
+        107
+      ],
+      "printed_pages": [
+        "83"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113466",
+      "label": "Hình 4.14. AUROC trung bình ± độ lệch chuẩn của MSP và điểm Energy (−E) trên hai nhóm ảnh ngoài danh mục (thang 0–1).",
+      "cached_page": "86",
+      "physical_pages": [
+        110
+      ],
+      "printed_pages": [
+        "86"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113467",
+      "label": "Hình 4.15. FPR95 trung bình ± độ lệch chuẩn của MSP và điểm Energy (−E) trên hai nhóm ảnh ngoài danh mục.",
+      "cached_page": "87",
+      "physical_pages": [
+        111
+      ],
+      "printed_pages": [
+        "87"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113468",
+      "label": "Hình 4.16. Phân bố điểm MSP của ảnh ID, Near-OOD và Far-OOD trên mô hình M2 với seed 42.",
+      "cached_page": "87",
+      "physical_pages": [
+        111
+      ],
+      "printed_pages": [
+        "87"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113469",
+      "label": "Hình 4.17. Phân bố điểm Energy (−E) của ảnh ID, Near-OOD và Far-OOD trên mô hình M2 với seed 42.",
+      "cached_page": "88",
+      "physical_pages": [
+        112
+      ],
+      "printed_pages": [
+        "88"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113470",
+      "label": "Hình 4.18. Đường ROC của MSP và điểm Energy (−E) khi so sánh ID với Far-OOD trên mô hình M2 với seed 42.",
+      "cached_page": "88",
+      "physical_pages": [
+        112
+      ],
+      "printed_pages": [
+        "88"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113471",
+      "label": "Hình 4.19. Đường ROC của MSP và điểm Energy (−E) khi so sánh ID với Near-OOD trên mô hình M2 với seed 42.",
+      "cached_page": "89",
+      "physical_pages": [
+        113
+      ],
+      "printed_pages": [
+        "89"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113472",
+      "label": "Hình 5.1. Các chức năng của người dùng trong bản demo",
+      "cached_page": "96",
+      "physical_pages": [
+        120
+      ],
+      "printed_pages": [
+        "96"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113473",
+      "label": "Hình 5.2. Kiến trúc ứng dụng Flask và các hiện vật suy luận",
+      "cached_page": "97",
+      "physical_pages": [
+        121
+      ],
+      "printed_pages": [
+        "97"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113474",
+      "label": "Hình 5.3. Trình tự xử lý một yêu cầu nhận diện",
+      "cached_page": "98",
+      "physical_pages": [
+        122
+      ],
+      "printed_pages": [
+        "98"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113475",
+      "label": "Hình 5.4. Trang chính của ứng dụng",
+      "cached_page": "102",
+      "physical_pages": [
+        126
+      ],
+      "printed_pages": [
+        "102"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113476",
+      "label": "Hình 5.5. Kết quả Top-5 trên một ảnh thuộc tập Test",
+      "cached_page": "103",
+      "physical_pages": [
+        127
+      ],
+      "printed_pages": [
+        "103"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113477",
+      "label": "Hình 5.6. Cảnh báo trên một ảnh không phải hoa",
+      "cached_page": "104",
+      "physical_pages": [
+        128
+      ],
+      "printed_pages": [
+        "104"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113478",
+      "label": "Hình 5.7. Thông báo lỗi khi nội dung tệp không phải ảnh",
+      "cached_page": "105",
+      "physical_pages": [
+        129
+      ],
+      "printed_pages": [
+        "105"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113479",
+      "label": "Bảng 1.1. Ánh xạ câu hỏi nghiên cứu và thực nghiệm",
+      "cached_page": "9",
+      "physical_pages": [
+        33
+      ],
+      "printed_pages": [
+        "9"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113480",
+      "label": "Bảng 1.2. So sánh các nghiên cứu liên quan và định hướng nghiên cứu của đề tài",
+      "cached_page": "14",
+      "physical_pages": [
+        38
+      ],
+      "printed_pages": [
+        "14"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113481",
+      "label": "Bảng 2.1. Ví dụ về các phép tăng cường dữ liệu",
+      "cached_page": "26",
+      "physical_pages": [
+        50
+      ],
+      "printed_pages": [
+        "26"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113482",
+      "label": "Bảng 2.2. Các stage của EfficientNet-B0",
+      "cached_page": "28",
+      "physical_pages": [
+        52
+      ],
+      "printed_pages": [
+        "28"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113483",
+      "label": "Bảng 2.3. Vai trò của các mô hình so sánh",
+      "cached_page": "31",
+      "physical_pages": [
+        55
+      ],
+      "printed_pages": [
+        "31"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113484",
+      "label": "Bảng 3.1. Cấu trúc danh sách quản lý dữ liệu.",
+      "cached_page": "40",
+      "physical_pages": [
+        64
+      ],
+      "printed_pages": [
+        "40"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113485",
+      "label": "Bảng 3.2. Phân bố ảnh Oxford 102 Flowers theo tập dữ liệu.",
+      "cached_page": "41",
+      "physical_pages": [
+        65
+      ],
+      "printed_pages": [
+        "41"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113486",
+      "label": "Bảng 3.3. Quy định xử lý giá trị điểm ảnh theo mô hình.",
+      "cached_page": "42",
+      "physical_pages": [
+        66
+      ],
+      "printed_pages": [
+        "42"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113487",
+      "label": "Bảng 3.4. Chính sách tăng cường dữ liệu A1 trong TN2.",
+      "cached_page": "43",
+      "physical_pages": [
+        67
+      ],
+      "printed_pages": [
+        "43"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113488",
+      "label": "Bảng 3.5. Kiến trúc CNN M0 và số tham số.",
+      "cached_page": "44",
+      "physical_pages": [
+        68
+      ],
+      "printed_pages": [
+        "44"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113489",
+      "label": "Bảng 3.6. Vai trò và nguyên tắc huấn luyện của các mô hình.",
+      "cached_page": "46",
+      "physical_pages": [
+        70
+      ],
+      "printed_pages": [
+        "46"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113490",
+      "label": "Bảng 3.7. Cấu hình huấn luyện dùng trong TN1.",
+      "cached_page": "47",
+      "physical_pages": [
+        71
+      ],
+      "printed_pages": [
+        "47"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113491",
+      "label": "Bảng 3.8. Ánh xạ thiết kế thực nghiệm với câu hỏi nghiên cứu.",
+      "cached_page": "52",
+      "physical_pages": [
+        76
+      ],
+      "printed_pages": [
+        "52"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113492",
+      "label": "Bảng 3.9. Các phạm vi fine-tuning đã đánh giá trong TN3.",
+      "cached_page": "54",
+      "physical_pages": [
+        78
+      ],
+      "printed_pages": [
+        "54"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113493",
+      "label": "Bảng 3.10. Dữ liệu đã sử dụng để đánh giá cảnh báo.",
+      "cached_page": "56",
+      "physical_pages": [
+        80
+      ],
+      "printed_pages": [
+        "56"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113494",
+      "label": "Bảng 3.11. Các thành phần lưu trữ phục vụ đánh giá và triển khai.",
+      "cached_page": "58",
+      "physical_pages": [
+        82
+      ],
+      "printed_pages": [
+        "58"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113495",
+      "label": "Bảng 4.1. Cấu hình phần cứng và phần mềm thực nghiệm",
+      "cached_page": "61",
+      "physical_pages": [
+        85
+      ],
+      "printed_pages": [
+        "61"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113496",
+      "label": "Bảng 4.2. Cấu hình huấn luyện của mô hình EfficientNet-B0",
+      "cached_page": "61",
+      "physical_pages": [
+        85
+      ],
+      "printed_pages": [
+        "61"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113497",
+      "label": "Bảng 4.3. Cấu hình huấn luyện các mô hình M0, M1 và M3",
+      "cached_page": "62",
+      "physical_pages": [
+        86
+      ],
+      "printed_pages": [
+        "62"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113498",
+      "label": "Bảng 4.4. Kết quả đánh giá các mô hình trên tập kiểm thử Oxford 102 Flowers",
+      "cached_page": "64",
+      "physical_pages": [
+        88
+      ],
+      "printed_pages": [
+        "64"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113499",
+      "label": "Bảng 4.5. Kết quả Accuracy của mô hình M2 theo từng seed",
+      "cached_page": "65",
+      "physical_pages": [
+        89
+      ],
+      "printed_pages": [
+        "65"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113500",
+      "label": "Bảng 4.6. Khoảng tin cậy 95% của Accuracy và Macro-F1 bằng bootstrap theo ảnh",
+      "cached_page": "70",
+      "physical_pages": [
+        94
+      ],
+      "printed_pages": [
+        "70"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113501",
+      "label": "Bảng 4.7. Kiểm định McNemar cho các cặp M2–M1 và M2–M3 trên 819 ảnh kiểm thử",
+      "cached_page": "70",
+      "physical_pages": [
+        94
+      ],
+      "printed_pages": [
+        "70"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113502",
+      "label": "Bảng 4.8. Số tham số, thời gian suy luận CPU và dung lượng tệp mô hình",
+      "cached_page": "71",
+      "physical_pages": [
+        95
+      ],
+      "printed_pages": [
+        "71"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113503",
+      "label": "Bảng 4.9. Kết quả so sánh hai cấu hình Data Augmentation",
+      "cached_page": "72",
+      "physical_pages": [
+        96
+      ],
+      "printed_pages": [
+        "72"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113504",
+      "label": "Bảng 4.10. Kết quả so sánh các cấu hình Fine-tuning",
+      "cached_page": "73",
+      "physical_pages": [
+        97
+      ],
+      "printed_pages": [
+        "73"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113505",
+      "label": "Bảng 4.11. Chỉ số macro của M2 trên tập kiểm thử qua ba seed",
+      "cached_page": "76",
+      "physical_pages": [
+        100
+      ],
+      "printed_pages": [
+        "76"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113506",
+      "label": "Bảng 4.12. Mười lớp hoa có Recall thấp nhất của mô hình M2",
+      "cached_page": "76",
+      "physical_pages": [
+        100
+      ],
+      "printed_pages": [
+        "76"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113507",
+      "label": "Bảng 4.13. Mười cặp lớp hoa có số lần nhầm lẫn cao nhất",
+      "cached_page": "78",
+      "physical_pages": [
+        102
+      ],
+      "printed_pages": [
+        "78"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113508",
+      "label": "Bảng 4.14. Các nhóm dữ liệu sử dụng trong đánh giá OOD",
+      "cached_page": "85",
+      "physical_pages": [
+        109
+      ],
+      "printed_pages": [
+        "85"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113509",
+      "label": "Bảng 4.15. Kết quả phát hiện ảnh ngoài danh mục bằng MSP và Energy",
+      "cached_page": "86",
+      "physical_pages": [
+        110
+      ],
+      "printed_pages": [
+        "86"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113510",
+      "label": "Bảng 4.16. Kết quả cảnh báo tại ngưỡng cố định (trung bình ± độ lệch chuẩn qua ba seed)",
+      "cached_page": "90",
+      "physical_pages": [
+        114
+      ],
+      "printed_pages": [
+        "90"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113511",
+      "label": "Bảng 5.1. Đặc tả API của ứng dụng",
+      "cached_page": "98",
+      "physical_pages": [
+        122
+      ],
+      "printed_pages": [
+        "98"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113512",
+      "label": "Bảng 5.2. Các ca kiểm thử chức năng",
+      "cached_page": "105",
+      "physical_pages": [
+        129
+      ],
+      "printed_pages": [
+        "105"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113513",
+      "label": "Bảng 5.3. Thời gian phản hồi của ứng dụng trên CPU (ms, N = 100)",
+      "cached_page": "107",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "107"
+      ],
+      "verified": true
+    },
+    {
+      "target": "_Toc246113514",
+      "label": "Bảng A.1. Ánh xạ lớp và tên hiển thị của Oxford 102 Flowers",
+      "cached_page": "125",
+      "physical_pages": [
+        149
+      ],
+      "printed_pages": [
+        "125"
+      ],
+      "verified": true
+    }
+  ],
+  "locations": [
+    {
+      "id": "R001",
+      "physical_pages": [
+        30
+      ]
+    },
+    {
+      "id": "R002",
+      "physical_pages": [
+        35
+      ]
+    },
+    {
+      "id": "R003",
+      "physical_pages": [
+        37
+      ]
+    },
+    {
+      "id": "R004",
+      "physical_pages": [
+        41
+      ]
+    },
+    {
+      "id": "R005",
+      "physical_pages": [
+        50
+      ]
+    },
+    {
+      "id": "R006",
+      "physical_pages": [
+        50
+      ]
+    },
+    {
+      "id": "R007",
+      "physical_pages": [
+        51
+      ]
+    },
+    {
+      "id": "R008",
+      "physical_pages": [
+        52
+      ]
+    },
+    {
+      "id": "R009",
+      "physical_pages": [
+        54
+      ]
+    },
+    {
+      "id": "R010",
+      "physical_pages": [
+        54
+      ]
+    },
+    {
+      "id": "R011",
+      "physical_pages": [
+        54
+      ]
+    },
+    {
+      "id": "R012",
+      "physical_pages": [
+        55
+      ]
+    },
+    {
+      "id": "R013",
+      "physical_pages": [
+        63
+      ]
+    },
+    {
+      "id": "R014",
+      "physical_pages": [
+        63
+      ]
+    },
+    {
+      "id": "R015",
+      "physical_pages": [
+        63
+      ]
+    },
+    {
+      "id": "R016",
+      "physical_pages": [
+        63
+      ]
+    },
+    {
+      "id": "R017",
+      "physical_pages": [
+        63
+      ]
+    },
+    {
+      "id": "R018",
+      "physical_pages": [
+        63
+      ]
+    },
+    {
+      "id": "R019",
+      "physical_pages": [
+        63
+      ]
+    },
+    {
+      "id": "R020",
+      "physical_pages": [
+        63
+      ]
+    },
+    {
+      "id": "R021",
+      "physical_pages": [
+        63
+      ]
+    },
+    {
+      "id": "R022",
+      "physical_pages": [
+        64
+      ]
+    },
+    {
+      "id": "R023",
+      "physical_pages": [
+        64
+      ]
+    },
+    {
+      "id": "R024",
+      "physical_pages": [
+        64
+      ]
+    },
+    {
+      "id": "R025",
+      "physical_pages": [
+        64
+      ]
+    },
+    {
+      "id": "R026",
+      "physical_pages": [
+        64
+      ]
+    },
+    {
+      "id": "R027",
+      "physical_pages": [
+        64
+      ]
+    },
+    {
+      "id": "R028",
+      "physical_pages": [
+        64
+      ]
+    },
+    {
+      "id": "R029",
+      "physical_pages": [
+        64
+      ]
+    },
+    {
+      "id": "R030",
+      "physical_pages": [
+        64
+      ]
+    },
+    {
+      "id": "R031",
+      "physical_pages": [
+        64
+      ]
+    },
+    {
+      "id": "R032",
+      "physical_pages": [
+        65
+      ]
+    },
+    {
+      "id": "R033",
+      "physical_pages": [
+        65
+      ]
+    },
+    {
+      "id": "R034",
+      "physical_pages": [
+        66
+      ]
+    },
+    {
+      "id": "R035",
+      "physical_pages": [
+        67
+      ]
+    },
+    {
+      "id": "R036",
+      "physical_pages": [
+        68
+      ]
+    },
+    {
+      "id": "R037",
+      "physical_pages": [
+        69
+      ]
+    },
+    {
+      "id": "R038",
+      "physical_pages": [
+        69
+      ]
+    },
+    {
+      "id": "R039",
+      "physical_pages": [
+        71
+      ]
+    },
+    {
+      "id": "R040",
+      "physical_pages": [
+        71
+      ]
+    },
+    {
+      "id": "R041",
+      "physical_pages": [
+        72
+      ]
+    },
+    {
+      "id": "R042",
+      "physical_pages": [
+        73
+      ]
+    },
+    {
+      "id": "R043",
+      "physical_pages": [
+        73
+      ]
+    },
+    {
+      "id": "R044",
+      "physical_pages": [
+        77
+      ]
+    },
+    {
+      "id": "R045",
+      "physical_pages": [
+        81
+      ]
+    },
+    {
+      "id": "R046",
+      "physical_pages": [
+        81
+      ]
+    },
+    {
+      "id": "R047",
+      "physical_pages": [
+        83
+      ]
+    },
+    {
+      "id": "R048",
+      "physical_pages": [
+        83
+      ]
+    },
+    {
+      "id": "R049",
+      "physical_pages": [
+        88
+      ]
+    },
+    {
+      "id": "R050",
+      "physical_pages": [
+        88
+      ]
+    },
+    {
+      "id": "R051",
+      "physical_pages": [
+        89
+      ]
+    },
+    {
+      "id": "R052",
+      "physical_pages": [
+        90
+      ]
+    },
+    {
+      "id": "R053",
+      "physical_pages": [
+        90
+      ]
+    },
+    {
+      "id": "R054",
+      "physical_pages": [
+        93
+      ]
+    },
+    {
+      "id": "R055",
+      "physical_pages": [
+        93
+      ]
+    },
+    {
+      "id": "R056",
+      "physical_pages": [
+        96
+      ]
+    },
+    {
+      "id": "R057",
+      "physical_pages": [
+        96
+      ]
+    },
+    {
+      "id": "R058",
+      "physical_pages": [
+        97
+      ]
+    },
+    {
+      "id": "R059",
+      "physical_pages": [
+        97
+      ]
+    },
+    {
+      "id": "R060",
+      "physical_pages": [
+        97
+      ]
+    },
+    {
+      "id": "R061",
+      "physical_pages": [
+        101
+      ]
+    },
+    {
+      "id": "R062",
+      "physical_pages": [
+        102
+      ]
+    },
+    {
+      "id": "R063",
+      "physical_pages": [
+        104
+      ]
+    },
+    {
+      "id": "R064",
+      "physical_pages": [
+        104
+      ]
+    },
+    {
+      "id": "R065",
+      "physical_pages": [
+        104
+      ]
+    },
+    {
+      "id": "R066",
+      "physical_pages": [
+        104
+      ]
+    },
+    {
+      "id": "R067",
+      "physical_pages": [
+        106
+      ]
+    },
+    {
+      "id": "R068",
+      "physical_pages": [
+        108
+      ]
+    },
+    {
+      "id": "R069",
+      "physical_pages": [
+        109
+      ]
+    },
+    {
+      "id": "R070",
+      "physical_pages": [
+        113
+      ]
+    },
+    {
+      "id": "R071",
+      "physical_pages": [
+        116
+      ]
+    },
+    {
+      "id": "R072",
+      "physical_pages": [
+        116
+      ]
+    },
+    {
+      "id": "R073",
+      "physical_pages": [
+        116
+      ]
+    }
+  ]
+}

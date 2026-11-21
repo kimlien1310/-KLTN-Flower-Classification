@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tra cứu hoa qua ảnh</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+</head>
+<body>
+<header><a href="/" class="brand">Tra cứu hoa</a><span>Oxford 102 Flowers</span></header>
+<main>
+  <section class="intro"><p class="eyebrow">NHẬN DIỆN QUA ẢNH</p><h1>Hoa này tên gì?</h1>
+    <p>Tải một ảnh có bông hoa rõ nét để xem tên và năm lớp hoa có điểm dự đoán cao nhất.</p>
+  </section>
+  <div class="workspace">
+    <section class="upload-panel">
+      <form id="upload-form">
+        <label class="dropzone" for="image"><span class="upload-symbol" aria-hidden="true">↑</span>
+          <strong>Chọn ảnh hoa của bạn</strong><span>JPG, PNG, WEBP · Tối đa 10 MiB</span>
+          <input id="image" name="image" type="file" accept="image/jpeg,image/png,image/webp" required>
+        </label>
+        <figure id="preview" hidden><img id="preview-image" alt="Ảnh hoa đã chọn"><figcaption id="filename"></figcaption></figure>
+        <button id="submit" type="submit">Nhận diện hoa <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="hint">Ảnh có một loài hoa nổi bật và ánh sáng tự nhiên giúp kết quả rõ hơn.</p>
+    </section>
+    <section class="result-panel" aria-live="polite" aria-busy="false" id="results">
+      <div id="empty"><p class="eyebrow">KẾT QUẢ NHẬN DIỆN</p><h2>Chưa có kết quả</h2>
+        <p>Kết quả dự đoán và tên khoa học sẽ xuất hiện tại đây.</p></div>
+      <p id="status" role="status"></p><p id="error" role="alert" hidden></p>
+      <div id="prediction" hidden><p class="eyebrow">DỰ ĐOÁN CAO NHẤT</p><h2 id="flower-name"></h2>
+        <p id="scientific-name"></p><p id="vietnamese-name"></p>
+        <p id="warning" role="status" hidden></p><h3>Năm gợi ý</h3><ol id="top-five"></ol>
+        <p id="response-time" class="hint"></p>
+        <p class="hint">Điểm dự đoán phản ánh đầu ra của mô hình. Tên hoa dùng để tham khảo.</p>
+      </div>
+    </section>
+  </div>
+</main>
+<footer>Khóa luận Khoa học máy tính · Nhận diện 102 lớp hoa qua ảnh</footer>
+</body></html>

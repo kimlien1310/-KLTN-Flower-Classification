@@ -1,0 +1,38 @@
+{
+  "status": "chờ nhóm nghiệm thu",
+  "sha256": {
+    "50_BaoCaoKLTN_HoanThien_G24.docx": "43393a7857a6ff0de20ce97264eb8b82215977712bb6275d80abcf15f50ee019",
+    "51_BaoCaoKLTN_RaSoat_P2.docx": "6a6721ad3a2061d09c6804a991ec7f1902bc8117b8380f475f61756fbf96eeed"
+  },
+  "pdf_sha256": "6f20e2c27d42a098f947da2cce7b3d8963c41f11ea4f9b7488d7a94f05c297fd",
+  "pdf_pages": 168,
+  "full_paragraph_text_equal_except_pageref": true,
+  "paragraphs": 3194,
+  "pageref_changes_50_to_51": 202,
+  "changed_package_parts": [
+    "word/document.xml",
+    "word/media/image19.png",
+    "word/media/image23.png",
+    "word/media/image24.png",
+    "word/media/image25.png",
+    "word/media/image20.png",
+    "word/media/image21.png",
+    "word/media/image22.png"
+  ],
+  "drawing_elements": 42,
+  "appendix_rows_including_header": 103,
+  "files_checked": 9308,
+  "authorized_documentation_changes": [
+    "PROJECT_STRUCTURE.md",
+    "README.md",
+    "docs\\IMPLEMENTATION_PLAN.md"
+  ],
+  "unexpected_changes": [],
+  "broken_local_links": {
+    "README.md": [],
+    "PROJECT_STRUCTURE.md": [],
+    "docs/IMPLEMENTATION_PLAN.md": [],
+    "KET_QUA_HOAN_THIEN_G24.md": [],
+    "KET_QUA_RA_SOAT_P2.md": []
+  }
+}

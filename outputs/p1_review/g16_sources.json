@@ -1,0 +1,151 @@
+{
+  "ft0": [
+    {
+      "variant": "FT0",
+      "seed": 42,
+      "source": "VER4.ipynb",
+      "cell_index_zero_based": 82,
+      "val_accuracy": 0.957265,
+      "val_mca": 0.954056,
+      "val_macro_precision": 0.961597,
+      "val_macro_f1": 0.953485,
+      "val_top5": 0.990232
+    },
+    {
+      "variant": "FT0",
+      "seed": 52,
+      "source": "VER4.ipynb",
+      "cell_index_zero_based": 91,
+      "val_accuracy": 0.954823,
+      "val_mca": 0.951559,
+      "val_macro_precision": 0.963088,
+      "val_macro_f1": 0.952949,
+      "val_top5": 0.991453
+    },
+    {
+      "variant": "FT0",
+      "seed": 62,
+      "source": "VER4.ipynb",
+      "cell_index_zero_based": 100,
+      "val_accuracy": 0.952381,
+      "val_mca": 0.952415,
+      "val_macro_precision": 0.962518,
+      "val_macro_f1": 0.954039,
+      "val_top5": 0.993895
+    }
+  ],
+  "tn3_zip": "Oxford102_TN3_FINAL_20261105_201311.zip",
+  "tn3_csv_member": "TN3/TN3_final_9results.csv",
+  "columns": [
+    "configuration",
+    "seed",
+    "selected_stage",
+    "fine_epochs",
+    "val_accuracy",
+    "val_mca",
+    "val_macro_f1",
+    "val_top5",
+    "fine_training_seconds"
+  ],
+  "rows": [
+    {
+      "configuration": "FT1",
+      "seed": 42,
+      "selected_stage": "fine_tuning",
+      "fine_epochs": 30,
+      "val_accuracy": 0.9768009768009768,
+      "val_mca": 0.9734129800738796,
+      "val_macro_f1": 0.9751516908819812,
+      "val_top5": 0.9963369963369964,
+      "fine_training_seconds": NaN
+    },
+    {
+      "configuration": "FT1",
+      "seed": 52,
+      "selected_stage": "fine_tuning",
+      "fine_epochs": 37,
+      "val_accuracy": 0.978021978021978,
+      "val_mca": 0.9778094822644996,
+      "val_macro_f1": 0.9777214793056238,
+      "val_top5": 0.993894993894994,
+      "fine_training_seconds": NaN
+    },
+    {
+      "configuration": "FT1",
+      "seed": 62,
+      "selected_stage": "fine_tuning",
+      "fine_epochs": 23,
+      "val_accuracy": 0.9755799755799756,
+      "val_mca": 0.9736250959593704,
+      "val_macro_f1": 0.9752606583427614,
+      "val_top5": 0.9951159951159952,
+      "fine_training_seconds": NaN
+    },
+    {
+      "configuration": "FT2",
+      "seed": 42,
+      "selected_stage": "fine_tuning",
+      "fine_epochs": 19,
+      "val_accuracy": 0.9816849816849816,
+      "val_mca": 0.9765552626279268,
+      "val_macro_f1": 0.9787910114071622,
+      "val_top5": 0.9975579975579976,
+      "fine_training_seconds": 525.3396966457367
+    },
+    {
+      "configuration": "FT2",
+      "seed": 52,
+      "selected_stage": "fine_tuning",
+      "fine_epochs": 18,
+      "val_accuracy": 0.9792429792429792,
+      "val_mca": 0.9779111693630906,
+      "val_macro_f1": 0.9783830876641884,
+      "val_top5": 0.9963369963369964,
+      "fine_training_seconds": 501.8496882915497
+    },
+    {
+      "configuration": "FT2",
+      "seed": 62,
+      "selected_stage": "fine_tuning",
+      "fine_epochs": 20,
+      "val_accuracy": 0.9768009768009768,
+      "val_mca": 0.9752746446677424,
+      "val_macro_f1": 0.9755344859138696,
+      "val_top5": 0.9963369963369964,
+      "fine_training_seconds": 549.9697396755219
+    },
+    {
+      "configuration": "FT3",
+      "seed": 42,
+      "selected_stage": "fine_tuning",
+      "fine_epochs": 31,
+      "val_accuracy": 0.984126984126984,
+      "val_mca": 0.9813255468099756,
+      "val_macro_f1": 0.9830164399247444,
+      "val_top5": 0.9987789987789988,
+      "fine_training_seconds": 1002.4874999523164
+    },
+    {
+      "configuration": "FT3",
+      "seed": 52,
+      "selected_stage": "fine_tuning",
+      "fine_epochs": 18,
+      "val_accuracy": 0.9816849816849816,
+      "val_mca": 0.979345908800926,
+      "val_macro_f1": 0.9799417205433416,
+      "val_top5": 0.9987789987789988,
+      "fine_training_seconds": 585.5727076530457
+    },
+    {
+      "configuration": "FT3",
+      "seed": 62,
+      "selected_stage": "fine_tuning",
+      "fine_epochs": 24,
+      "val_accuracy": 0.9804639804639804,
+      "val_mca": 0.9792384096609192,
+      "val_macro_f1": 0.9790657592341022,
+      "val_top5": 0.9963369963369964,
+      "fine_training_seconds": 778.9530084133148
+    }
+  ]
+}

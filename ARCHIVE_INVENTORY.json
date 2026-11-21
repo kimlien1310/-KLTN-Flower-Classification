@@ -1,0 +1,127 @@
+[
+  {
+    "path": "Oxford102_TN2_3SEEDS_FINAL_20261105_171638.zip",
+    "members": 65,
+    "bytes": 442691167
+  },
+  {
+    "path": "Oxford102_TN2_Backup_20261105_152102.zip",
+    "members": 20,
+    "bytes": 149309521
+  },
+  {
+    "path": "Oxford102_TN3_FINAL_20261105_201311.zip",
+    "members": 44,
+    "bytes": 548288362
+  },
+  {
+    "path": "Oxford102_TN3_FT1_FT2_3SEEDS_20261105_184928.zip",
+    "members": 85,
+    "bytes": 703510146
+  },
+  {
+    "path": "RQ3_CONFUSION_MATRIX_FINAL_20261108_125321.zip",
+    "members": 70,
+    "bytes": 24150578
+  },
+  {
+    "path": "TN1_ALL_RESULTS_FINAL_20261108_122604.zip",
+    "members": 59,
+    "bytes": 1829214
+  },
+  {
+    "path": "TN1_Buoc1_M2_Reference_20261106_060312.zip",
+    "members": 4,
+    "bytes": 1982
+  },
+  {
+    "path": "TN1_Buoc1_M2_Reference_20261106_103218.zip",
+    "members": 4,
+    "bytes": 1982
+  },
+  {
+    "path": "TN1_Buoc1_M2_Reference_20261106_103231.zip",
+    "members": 4,
+    "bytes": 1982
+  },
+  {
+    "path": "TN1_M0_A1_seed42_FINAL.zip",
+    "members": 3,
+    "bytes": 5047364
+  },
+  {
+    "path": "TN1_M0_A1_seed52_FINAL_20261108_094812.zip",
+    "members": 3,
+    "bytes": 5046120
+  },
+  {
+    "path": "TN1_M0_A1_seed62_FINAL_20261108_100425.zip",
+    "members": 3,
+    "bytes": 5046296
+  },
+  {
+    "path": "TN1_M1_seed42_FINAL_20261107_123425.zip",
+    "members": 12,
+    "bytes": 101491793
+  },
+  {
+    "path": "TN1_M1_seed52_FINAL_20261107_144042.zip",
+    "members": 12,
+    "bytes": 101484751
+  },
+  {
+    "path": "TN1_M1_seed62_FINAL_20261107_155313.zip",
+    "members": 13,
+    "bytes": 101541299
+  },
+  {
+    "path": "TN1_M1_seed62_TRAINED_20261107_155255.zip",
+    "members": 5,
+    "bytes": 101221849
+  },
+  {
+    "path": "TN1_M3_A1_seed42_FINAL_20261108_102455.zip",
+    "members": 6,
+    "bytes": 31670129
+  },
+  {
+    "path": "TN1_M3_A1_seed52_FINAL_20261108_104057.zip",
+    "members": 6,
+    "bytes": 31669502
+  },
+  {
+    "path": "TN1_M3_A1_seed62_FINAL_20261108_105842.zip",
+    "members": 6,
+    "bytes": 31667766
+  },
+  {
+    "path": "TN2_backup_until_seed52_20261105_163023.zip",
+    "members": 39,
+    "bytes": 293055317
+  },
+  {
+    "path": "TN4_ALL_RESULTS_AUDIT_ARCHIVE_20261108_155505.zip",
+    "members": 14,
+    "bytes": 59257391
+  },
+  {
+    "path": "TN4_FINAL_REVIEW_PENDING_20261108_161516.zip",
+    "members": 21,
+    "bytes": 84377390
+  },
+  {
+    "path": "TN4_GRADCAM_FINAL_20261108_130333.zip",
+    "members": 22,
+    "bytes": 44618397
+  },
+  {
+    "path": "TN4_OOD_600_IMAGES_FINAL_20261108_143329.zip",
+    "members": 604,
+    "bytes": 11536383
+  },
+  {
+    "path": "TN4_STEP4_OOD_3SEEDS_FINAL_20261108_150845.zip",
+    "members": 22,
+    "bytes": 3362952
+  }
+]

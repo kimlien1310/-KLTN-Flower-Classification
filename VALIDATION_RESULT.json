@@ -1,0 +1,14 @@
+{
+  "source_hash_changes": [],
+  "source_metadata_changes": [],
+  "source_added": [],
+  "copy_missing": [],
+  "copy_hash_mismatches": [],
+  "python_syntax_errors": [],
+  "broken_historical_links": [],
+  "intentionally_modified": [
+    ".gitignore",
+    "tools/update_g07_g10_docs.py",
+    "tools/check_browser.mjs"
+  ]
+}

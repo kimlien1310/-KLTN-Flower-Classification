@@ -1,0 +1,16 @@
+[
+  {
+    "reference": 65,
+    "url": "https://jst.tnu.edu.vn/jst/article/download/10272/pdf",
+    "sha256": "67a8dc06c4c985d5cbaecab7b5312b95b6b7820df7bfe34649589c0e7963d041",
+    "pages": 8,
+    "status": "downloaded"
+  },
+  {
+    "reference": 78,
+    "url": "https://www.floricode.com/Portals/0/Downloads/VBN%20codes/E-Barcodes.pdf?ver=sohFrDHHGjoGRs8Dt8DzzQ%3D%3D",
+    "sha256": "417e91e84696ef7562dc918ea0fa8990ff312035f145a53500edf3f3c2824137",
+    "pages": 248,
+    "status": "downloaded"
+  }
+]

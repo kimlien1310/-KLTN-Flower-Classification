@@ -1,0 +1,1128 @@
+[
+  {
+    "oxford_id": 1,
+    "class_id": 0,
+    "english": "pink primrose",
+    "scientific": "Chưa xác địnhMBG [50]RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 2,
+    "class_id": 14,
+    "english": "hard-leaved pocket orchid",
+    "scientific": "Paphiopedilum micranthumeFlora of India [52]",
+    "vietnamese": "Lan hài lá cứng",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "Viet Nam Creatures, đoạn Lan hài lá cứng/Paphiopedilum micranthum",
+    "source_urls": [
+      "https://vncreatures.net/9153-2/"
+    ]
+  },
+  {
+    "oxford_id": 3,
+    "class_id": 25,
+    "english": "canterbury bells",
+    "scientific": "Campanula mediumRHS [51]",
+    "vietnamese": "Hoa chuông",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Đan Mạch, p2, mục37",
+    "source_urls": [
+      "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2018.04.23%20-%2016_Dan%20Mach_16.04.2018.pdf"
+    ]
+  },
+  {
+    "oxford_id": 4,
+    "class_id": 36,
+    "english": "sweet pea",
+    "scientific": "Lathyrus odoratusRHS [51]",
+    "vietnamese": "Đậu thơm",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "VNUA2018, Bảng5,p298",
+    "source_urls": [
+      "https://tapchi.vnua.edu.vn/wp-content/uploads/2018/08/T%E1%BA%A1p-ch%C3%AD-s%E1%BB%91-4.291-3002.pdf"
+    ]
+  },
+  {
+    "oxford_id": 5,
+    "class_id": 47,
+    "english": "english marigold",
+    "scientific": "Calendula officinalisRHS [51]",
+    "vietnamese": "Cúc kim tiền; hoa xu xi",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "BotanyVN hồ sơ Calendula officinalis, trường tên Việt",
+    "source_urls": [
+      "https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Calendula+officinalis"
+    ]
+  },
+  {
+    "oxford_id": 6,
+    "class_id": 58,
+    "english": "tiger lily",
+    "scientific": "Lilium lancifoliumRHS [51]",
+    "vietnamese": "Loa kèn vằn",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "BotanyVN hồ sơ Lilium lancifolium, Vietnamese name",
+    "source_urls": [
+      "https://www.botanyvn.com/cnt.asp?lg=en&list=species&param=edir&v=Lilium+lancifolium"
+    ]
+  },
+  {
+    "oxford_id": 7,
+    "class_id": 69,
+    "english": "moon orchid",
+    "scientific": "Phalaenopsis amabilisNParks [57]",
+    "vietnamese": "Lan hồ điệp",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "AGI danh mục2009,mục14",
+    "source_urls": [
+      "https://agi.gov.vn/vi/danh-muc-bai-bao-trong-nuoc/957/danh-muc-cac-cong-trinh-cong-bo-tren-cac-tap-chi-nam-2009"
+    ]
+  },
+  {
+    "oxford_id": 8,
+    "class_id": 80,
+    "english": "bird of paradise",
+    "scientific": "Strelitzia reginaeRHS [51]",
+    "vietnamese": "Thiên điểu",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Nhật,p6,mục151",
+    "source_urls": [
+      "https://ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/36_Nhat%20Ban_18.3.2020.pdf"
+    ]
+  },
+  {
+    "oxford_id": 9,
+    "class_id": 91,
+    "english": "monkshood",
+    "scientific": "Aconitum spp.RHS [51]",
+    "vietnamese": "Ô đầu",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "UMP hồ sơ Aconitum",
+    "source_urls": [
+      "https://mplant.ump.edu.vn/index.php/o-dau-aconitum-sp-ranunculaceae/"
+    ]
+  },
+  {
+    "oxford_id": 10,
+    "class_id": 1,
+    "english": "globe thistle",
+    "scientific": "Echinops spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 11,
+    "class_id": 5,
+    "english": "snapdragon",
+    "scientific": "Antirrhinum majusRHS [51]",
+    "vietnamese": "Mõm sói",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Hàn Quốc,p3,mục67",
+    "source_urls": [
+      "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02_Han%20Quoc.pdf"
+    ]
+  },
+  {
+    "oxford_id": 12,
+    "class_id": 6,
+    "english": "colt's foot",
+    "scientific": "Tussilago farfaraRHS [51]",
+    "vietnamese": "Khoản đông hoa",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "Tra cứu Dược liệu hồ sơ Tussilago farfara",
+    "source_urls": [
+      "https://tracuuduoclieu.vn/khoan-dong-hoa.html"
+    ]
+  },
+  {
+    "oxford_id": 13,
+    "class_id": 7,
+    "english": "king protea",
+    "scientific": "Protea cynaroidesRHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 14,
+    "class_id": 8,
+    "english": "spear thistle",
+    "scientific": "Cirsium vulgareRHS Collections [63]Tra cứu Dược liệu [62]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 15,
+    "class_id": 9,
+    "english": "yellow iris",
+    "scientific": "Iris pseudacorusRHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 16,
+    "class_id": 10,
+    "english": "globe-flower",
+    "scientific": "Trollius spp.iFlora [64]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 17,
+    "class_id": 11,
+    "english": "purple coneflower",
+    "scientific": "Echinacea purpureaRHS [51]",
+    "vietnamese": "Cúc tím",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PDF TNU,p406,mục11",
+    "source_urls": [
+      "https://jst.tnu.edu.vn/jst/article/download/10272/pdf"
+    ]
+  },
+  {
+    "oxford_id": 18,
+    "class_id": 12,
+    "english": "peruvian lily",
+    "scientific": "Alstroemeria spp. / các giống laiRHS [51]",
+    "vietnamese": "Thủy tiên (Alstroemeria)",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Hà Lan,p4,mục18, Alstroemeria hybrids",
+    "source_urls": [
+      "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02__Ha%20Lan.pdf"
+    ]
+  },
+  {
+    "oxford_id": 19,
+    "class_id": 13,
+    "english": "balloon flower",
+    "scientific": "Platycodon grandiflorusRHS [51]",
+    "vietnamese": "Cát cánh",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "VNUA2024,p1323,tóm tắt",
+    "source_urls": [
+      "https://tapchi.vnua.edu.vn/wp-content/uploads/2024/10/tap-chi-so-10.8.pdf"
+    ]
+  },
+  {
+    "oxford_id": 20,
+    "class_id": 15,
+    "english": "giant white arum lily",
+    "scientific": "Zantedeschia aethiopicaGarden Explorer [68]",
+    "vietnamese": "Vân môn trắng",
+    "status": "Có cặp tên trong bản lưu; chưa xác minh xuất xứ bản PPD chính thức",
+    "evidence_location": "PDF New Zealand bản lưu,p5,mục1",
+    "source_urls": [
+      "https://hocxuatnhapkhau.com/wp-content/uploads/2024/11/34_new-zealand_24.2.2017.pdf"
+    ]
+  },
+  {
+    "oxford_id": 21,
+    "class_id": 16,
+    "english": "fire lily",
+    "scientific": "Chưa xác địnhKew [70]RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 22,
+    "class_id": 17,
+    "english": "pincushion flower",
+    "scientific": "Scabiosa spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 23,
+    "class_id": 18,
+    "english": "fritillary",
+    "scientific": "Fritillaria spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 24,
+    "class_id": 19,
+    "english": "red ginger",
+    "scientific": "Alpinia purpurataNParks [57]",
+    "vietnamese": "Riềng tía; sẹ đỏ",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "BotanyVN hồ sơ Alpinia purpurata",
+    "source_urls": [
+      "https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Alpinia+purpurata"
+    ]
+  },
+  {
+    "oxford_id": 25,
+    "class_id": 20,
+    "english": "grape hyacinth",
+    "scientific": "Muscari spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 26,
+    "class_id": 21,
+    "english": "corn poppy",
+    "scientific": "Papaver rhoeasRHS [51]",
+    "vietnamese": "Hồng anh",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "BotanyVN hồ sơ Papaver rhoeas",
+    "source_urls": [
+      "https://botanyvn.com/cnt.asp?list=species&param=edir&v=Papaver+rhoeas"
+    ]
+  },
+  {
+    "oxford_id": 27,
+    "class_id": 22,
+    "english": "prince of wales feathers",
+    "scientific": "Chưa xác địnhNC State [71]Kew MPNS [72]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 28,
+    "class_id": 23,
+    "english": "stemless gentian",
+    "scientific": "Gentiana acaulisRHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 29,
+    "class_id": 24,
+    "english": "artichoke",
+    "scientific": "Cynara cardunculus Scolymus Group; đồng nghĩa: Cynara scolymusRHS [51]",
+    "vietnamese": "Atisô",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Hà Lan,p1,mục1,Cynara scolymus",
+    "source_urls": [
+      "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02__Ha%20Lan.pdf"
+    ]
+  },
+  {
+    "oxford_id": 30,
+    "class_id": 26,
+    "english": "sweet william",
+    "scientific": "Dianthus barbatusRHS [51]",
+    "vietnamese": "Cẩm chướng (sweet william)",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Hà Lan,p2,mục32,Dianthus barbatus",
+    "source_urls": [
+      "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02__Ha%20Lan.pdf"
+    ]
+  },
+  {
+    "oxford_id": 31,
+    "class_id": 27,
+    "english": "carnation",
+    "scientific": "Dianthus caryophyllusRHS [51]",
+    "vietnamese": "Cẩm chướng (carnation)",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Hà Lan,p2,mục33,Dianthus caryophyllus",
+    "source_urls": [
+      "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02__Ha%20Lan.pdf"
+    ]
+  },
+  {
+    "oxford_id": 32,
+    "class_id": 28,
+    "english": "garden phlox",
+    "scientific": "Phlox paniculataRHS [51]",
+    "vietnamese": "Thanh trúc",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Nhật,p6,mục150,Phlox paniculata",
+    "source_urls": [
+      "https://ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/36_Nhat%20Ban_18.3.2020.pdf"
+    ]
+  },
+  {
+    "oxford_id": 33,
+    "class_id": 29,
+    "english": "love in the mist",
+    "scientific": "Nigella damascenaRHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 34,
+    "class_id": 30,
+    "english": "mexican aster",
+    "scientific": "Cosmos bipinnatusRHS [51]",
+    "vietnamese": "Sao nhái",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Nhật,p6,mục146,Cosmos bipinnatus",
+    "source_urls": [
+      "https://ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/36_Nhat%20Ban_18.3.2020.pdf"
+    ]
+  },
+  {
+    "oxford_id": 35,
+    "class_id": 31,
+    "english": "alpine sea holly",
+    "scientific": "Eryngium alpinumKPU [73]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 36,
+    "class_id": 32,
+    "english": "ruby-lipped cattleya",
+    "scientific": "Cattleya labiataNC State [71]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 37,
+    "class_id": 33,
+    "english": "cape flower",
+    "scientific": "Nerine bowdeniiNC State [71]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 38,
+    "class_id": 34,
+    "english": "great masterwort",
+    "scientific": "Chưa xác địnhRHS [51]RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 39,
+    "class_id": 35,
+    "english": "siam tulip",
+    "scientific": "Curcuma alismatifoliaRHS [51]",
+    "vietnamese": "Nghệ lá từ cô",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "VAFS2015,p3771,mục20",
+    "source_urls": [
+      "https://vafs.gov.vn/vn/wp-content/uploads/sites/2/2015/08/Tap-chi-KHLN-so-2_2015_bai-1-Vo-Minh-Son.pdf"
+    ]
+  },
+  {
+    "oxford_id": 40,
+    "class_id": 37,
+    "english": "lenten rose",
+    "scientific": "Helleborus spp. (nhóm Lenten rose)RHS [51]RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 41,
+    "class_id": 38,
+    "english": "barbeton daisy",
+    "scientific": "Gerbera jamesoniiRHS [51]",
+    "vietnamese": "Đồng tiền",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Úc,p3,mục77",
+    "source_urls": [
+      "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/48_Uc_25.7.2019.pdf"
+    ]
+  },
+  {
+    "oxford_id": 42,
+    "class_id": 39,
+    "english": "daffodil",
+    "scientific": "Narcissus spp.RHS [51]Đỗ Tất Lợi [76]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 43,
+    "class_id": 40,
+    "english": "sword lily",
+    "scientific": "Gladiolus spp.RHS [51]",
+    "vietnamese": "Lay ơn",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "VAAS2021,PDF trang in7–13,Gladiolus sp.",
+    "source_urls": [
+      "https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-10/tc1_3.pdf"
+    ]
+  },
+  {
+    "oxford_id": 44,
+    "class_id": 41,
+    "english": "poinsettia",
+    "scientific": "Euphorbia pulcherrimaRHS [51]",
+    "vietnamese": "Trạng nguyên",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Đan Mạch,p4,mục10",
+    "source_urls": [
+      "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2018.04.23%20-%2016_Dan%20Mach_16.04.2018.pdf"
+    ]
+  },
+  {
+    "oxford_id": 45,
+    "class_id": 42,
+    "english": "bolero deep blue",
+    "scientific": "Eustoma russellianum 'Bolero Deep Blue'Floricode [78]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 46,
+    "class_id": 43,
+    "english": "wallflower",
+    "scientific": "Erysimum × cheiriRHS [51]Kew POWO [79]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 47,
+    "class_id": 44,
+    "english": "marigold",
+    "scientific": "Tagetes spp.RHS [51]",
+    "vietnamese": "Cúc vạn thọ",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "Kiểm lâm AG hồ sơ2723,Tagetes erecta và chi Tagetes",
+    "source_urls": [
+      "https://www.kiemlamangiang.gov.vn/index.php?id=2723&page=front&tuychon=chitietloai"
+    ]
+  },
+  {
+    "oxford_id": 48,
+    "class_id": 45,
+    "english": "buttercup",
+    "scientific": "Ranunculus spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 49,
+    "class_id": 46,
+    "english": "oxeye daisy",
+    "scientific": "Leucanthemum vulgareRHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 50,
+    "class_id": 48,
+    "english": "common dandelion",
+    "scientific": "Taraxacum officinaleRHS [51]",
+    "vietnamese": "Bồ công anh thấp",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "Tra cứu Dược liệu,Taraxacum officinale",
+    "source_urls": [
+      "https://tracuuduoclieu.vn/bo-cong-anh-thap.html"
+    ]
+  },
+  {
+    "oxford_id": 51,
+    "class_id": 49,
+    "english": "petunia",
+    "scientific": "Petunia spp.RHS [51]",
+    "vietnamese": "Dạ yến thảo",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Hà Lan,p2,mục37,Petunia spp.",
+    "source_urls": [
+      "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02__Ha%20Lan.pdf"
+    ]
+  },
+  {
+    "oxford_id": 52,
+    "class_id": 50,
+    "english": "wild pansy",
+    "scientific": "Viola tricolorRHS [51]",
+    "vietnamese": "Hoa bướm",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Nhật,p3,mục80,Viola tricolor",
+    "source_urls": [
+      "https://ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/36_Nhat%20Ban_18.3.2020.pdf"
+    ]
+  },
+  {
+    "oxford_id": 53,
+    "class_id": 51,
+    "english": "primula",
+    "scientific": "Primula spp.RHS [51]Bảo tàng Đà Lạt [81]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 54,
+    "class_id": 52,
+    "english": "sunflower",
+    "scientific": "Helianthus annuusKew POWO [79]",
+    "vietnamese": "Hướng dương",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "VNUA2024,Hướng dương/Helianthus annuus (P1)",
+    "source_urls": [
+      "https://tapchi.vnua.edu.vn/wp-content/uploads/2024/02/tap-chi-so-2.2.pdf"
+    ]
+  },
+  {
+    "oxford_id": 55,
+    "class_id": 53,
+    "english": "pelargonium",
+    "scientific": "Pelargonium spp.RHS [51]",
+    "vietnamese": "Phong lữ thảo",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "Tóm tắt khóa luận2017,phần mở đầu Pelargonium (P1)",
+    "source_urls": [
+      "https://thuvien.hvu.edu.vn/KIPOSDATA1/TomTat/LuanVan_DeTai/7000_263201895151Phung_T_Thanh_Mai.pdf"
+    ]
+  },
+  {
+    "oxford_id": 56,
+    "class_id": 54,
+    "english": "bishop of llandaff",
+    "scientific": "Dahlia 'Bishop of Llandaff'RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 57,
+    "class_id": 55,
+    "english": "gaura",
+    "scientific": "Oenothera lindheimeri (đồng nghĩa: Gaura lindheimeri)RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 58,
+    "class_id": 56,
+    "english": "geranium",
+    "scientific": "Geranium spp.RHS [51]RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 59,
+    "class_id": 57,
+    "english": "orange dahlia",
+    "scientific": "Dahlia spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 60,
+    "class_id": 59,
+    "english": "pink-yellow dahlia?",
+    "scientific": "Dahlia spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 61,
+    "class_id": 60,
+    "english": "cautleya spicata",
+    "scientific": "Cautleya spicataRHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 62,
+    "class_id": 61,
+    "english": "japanese anemone",
+    "scientific": "Anemone spp. (nhóm Japanese anemone)RHS [51]RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 63,
+    "class_id": 62,
+    "english": "black-eyed susan",
+    "scientific": "Rudbeckia hirtaRHS [51]",
+    "vietnamese": "Cúc kim quang",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Nhật,p4,mục95,Rudbeckia hirta",
+    "source_urls": [
+      "https://ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/36_Nhat%20Ban_18.3.2020.pdf"
+    ]
+  },
+  {
+    "oxford_id": 64,
+    "class_id": 63,
+    "english": "silverbush",
+    "scientific": "Convolvulus cneorumRHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 65,
+    "class_id": 64,
+    "english": "californian poppy",
+    "scientific": "Eschscholzia californicaUC Berkeley [84]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 66,
+    "class_id": 65,
+    "english": "osteospermum",
+    "scientific": "Osteospermum spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 67,
+    "class_id": 66,
+    "english": "spring crocus",
+    "scientific": "Crocus vernusRHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 68,
+    "class_id": 67,
+    "english": "bearded iris",
+    "scientific": "Iris spp. (nhóm bearded iris)RHS [51]RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 69,
+    "class_id": 68,
+    "english": "windflower",
+    "scientific": "Anemone spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 70,
+    "class_id": 70,
+    "english": "tree poppy",
+    "scientific": "Chưa xác địnhRHS [51]RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 71,
+    "class_id": 71,
+    "english": "gazania",
+    "scientific": "Gazania spp.RHS [51]Cục BVTV [59]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 72,
+    "class_id": 72,
+    "english": "azalea",
+    "scientific": "Rhododendron spp. (nhóm azalea)RHS [51]",
+    "vietnamese": "Đỗ quyên (azalea)",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "VAFS2014,p3334–3342,cấp chi Rhododendron (P1)",
+    "source_urls": [
+      "https://vafs.gov.vn/wp-content/uploads/sites/2/2014/07/Nong-Van-Duy_Thanh-phan-loai...-chi-Do-quyen.pdf"
+    ]
+  },
+  {
+    "oxford_id": 73,
+    "class_id": 73,
+    "english": "water lily",
+    "scientific": "Nymphaea spp.RHS [51]",
+    "vietnamese": "Súng",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "HCMCOUJS2023,Bảng4,Nymphaea (P1)",
+    "source_urls": [
+      "https://journalofscience.ou.edu.vn/index.php/tech-vi/article/download/2369/1874"
+    ]
+  },
+  {
+    "oxford_id": 74,
+    "class_id": 74,
+    "english": "rose",
+    "scientific": "Rosa spp.RHS [51]",
+    "vietnamese": "Hoa hồng",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Đan Mạch,p4,mục7,Rosa spp.",
+    "source_urls": [
+      "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2018.04.23%20-%2016_Dan%20Mach_16.04.2018.pdf"
+    ]
+  },
+  {
+    "oxford_id": 75,
+    "class_id": 75,
+    "english": "thorn apple",
+    "scientific": "Datura stramoniumRHS [51]",
+    "vietnamese": "Cà độc dược lùn",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "BotanyVN hồ sơ Datura stramonium",
+    "source_urls": [
+      "https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Datura+stramonium"
+    ]
+  },
+  {
+    "oxford_id": 76,
+    "class_id": 76,
+    "english": "morning glory",
+    "scientific": "Ipomoea spp.RHS [51]RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 77,
+    "class_id": 77,
+    "english": "passion flower",
+    "scientific": "Passiflora spp.RHS [51]",
+    "vietnamese": "Lạc tiên",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "VNUA2022,p425,Đặt vấn đề: Chi Lạc tiên Passiflora",
+    "source_urls": [
+      "https://tapchi.vnua.edu.vn/wp-content/uploads/2022/03/tap-chi-so-4.2.pdf"
+    ]
+  },
+  {
+    "oxford_id": 78,
+    "class_id": 78,
+    "english": "lotus",
+    "scientific": "Nelumbo nuciferaBotanyVN [56]",
+    "vietnamese": "Sen",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "BotanyVN bài159,khối Tên phổ thông/Tên khoa học",
+    "source_urls": [
+      "https://botanyvn.com/cnt.asp?newsid=159&param=news"
+    ]
+  },
+  {
+    "oxford_id": 79,
+    "class_id": 79,
+    "english": "toad lily",
+    "scientific": "Tricyrtis spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 80,
+    "class_id": 81,
+    "english": "anthurium",
+    "scientific": "Anthurium spp.POWO – Anthurium [79]",
+    "vietnamese": "Môn hồng; vĩ hoa",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "BotanyVN chi Anthurium,trường tên Việt",
+    "source_urls": [
+      "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Anthurium"
+    ]
+  },
+  {
+    "oxford_id": 81,
+    "class_id": 82,
+    "english": "frangipani",
+    "scientific": "Plumeria rubraRHS [51]",
+    "vietnamese": "Đại; sứ",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "TDTU,Đại/Sứ,Plumeria rubra (P1)",
+    "source_urls": [
+      "https://pharmacy.tdtu.edu.vn/duoc-lieu/dai-su"
+    ]
+  },
+  {
+    "oxford_id": 82,
+    "class_id": 83,
+    "english": "clematis",
+    "scientific": "Clematis spp.BotanyVN [56]BotanyVN [56]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 83,
+    "class_id": 84,
+    "english": "hibiscus",
+    "scientific": "Hibiscus spp.POWO – Hibiscus [79]",
+    "vietnamese": "Dâm bụt",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "NTTU2022,tiêu đề và nội dung chi Hibiscus (P1)",
+    "source_urls": [
+      "https://jst.ntt.edu.vn/index.php/jst/article/download/91/55/1454"
+    ]
+  },
+  {
+    "oxford_id": 84,
+    "class_id": 85,
+    "english": "columbine",
+    "scientific": "Aquilegia spp.RHS [51]",
+    "vietnamese": "Hoa bồ câu",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "BotanyVN chi Aquilegia,trường tên Việt",
+    "source_urls": [
+      "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Aquilegia"
+    ]
+  },
+  {
+    "oxford_id": 85,
+    "class_id": 86,
+    "english": "desert-rose",
+    "scientific": "Adenium obesumRHS [51]",
+    "vietnamese": "Hoa sứ (Adenium)",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "PPD Đan Mạch,p3,mục66,Adenium obesum",
+    "source_urls": [
+      "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2018.04.23%20-%2016_Dan%20Mach_16.04.2018.pdf"
+    ]
+  },
+  {
+    "oxford_id": 86,
+    "class_id": 87,
+    "english": "tree mallow",
+    "scientific": "Malva spp. (nhóm tree mallow; tên cũ Lavatera)RHS [51]RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 87,
+    "class_id": 88,
+    "english": "magnolia",
+    "scientific": "Magnolia spp.POWO – Magnolia [79]",
+    "vietnamese": "Mộc lan",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "BotanyVN bộ Magnoliales,phần giải thích chi Mộc lan Magnolia",
+    "source_urls": [
+      "https://www.botanyvn.com/cnt.asp?list=Ordines&param=edir&v=Magnoliales"
+    ]
+  },
+  {
+    "oxford_id": 88,
+    "class_id": 89,
+    "english": "cyclamen",
+    "scientific": "Cyclamen spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 89,
+    "class_id": 90,
+    "english": "watercress",
+    "scientific": "Nasturtium officinaleRHS [51]",
+    "vietnamese": "Cải xoong",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "Tra cứu Dược liệu,Nasturtium officinale",
+    "source_urls": [
+      "https://tracuuduoclieu.vn/cai-xoong.html"
+    ]
+  },
+  {
+    "oxford_id": 90,
+    "class_id": 92,
+    "english": "canna lily",
+    "scientific": "Canna spp. / các giống laiRHS [51]",
+    "vietnamese": "Dong riềng (Canna)",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "CTU2014,Canna/Dong riềng (P1)",
+    "source_urls": [
+      "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/1937"
+    ]
+  },
+  {
+    "oxford_id": 91,
+    "class_id": 93,
+    "english": "hippeastrum",
+    "scientific": "Hippeastrum spp.POWO – Hippeastrum [79]",
+    "vietnamese": "Lan huệ",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "VNUA đề tài4923,tiêu đề chi Lan huệ/Hippeastrum (P1)",
+    "source_urls": [
+      "https://qlkh.vnua.edu.vn/Chi-tiet-de-tai-4923.aspx"
+    ]
+  },
+  {
+    "oxford_id": 92,
+    "class_id": 94,
+    "english": "bee balm",
+    "scientific": "Chưa xác địnhNC State [71]RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 93,
+    "class_id": 95,
+    "english": "ball moss",
+    "scientific": "Tillandsia recurvataRHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 94,
+    "class_id": 96,
+    "english": "foxglove",
+    "scientific": "Digitalis purpureaRHS [51]",
+    "vietnamese": "Dương địa hoàng",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "Tra cứu Dược liệu,Digitalis purpurea",
+    "source_urls": [
+      "https://tracuuduoclieu.vn/digitalis-purpurea-l.html"
+    ]
+  },
+  {
+    "oxford_id": 95,
+    "class_id": 97,
+    "english": "bougainvillea",
+    "scientific": "Bougainvillea spp.POWO – Bougainvillea [79]",
+    "vietnamese": "Hoa giấy",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "BotanyVN chi Bougainvillea,trường tên Việt",
+    "source_urls": [
+      "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Bougainvillea"
+    ]
+  },
+  {
+    "oxford_id": 96,
+    "class_id": 98,
+    "english": "camellia",
+    "scientific": "Camellia spp.POWO – Camellia [79]",
+    "vietnamese": "Trà (Camellia)",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "BotanyVN chi Camellia,trường tên Việt",
+    "source_urls": [
+      "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Camellia"
+    ]
+  },
+  {
+    "oxford_id": 97,
+    "class_id": 99,
+    "english": "mallow",
+    "scientific": "Malva spp.RHS [51]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 98,
+    "class_id": 100,
+    "english": "mexican petunia",
+    "scientific": "Ruellia simplexRHS [51]",
+    "vietnamese": "Chiều tím",
+    "status": "Đối chiếu metadata nguồn chính qua lập chỉ mục P1; chưa xác minh trực tiếp toàn văn",
+    "evidence_location": "DLU1330,metadata Ruellia simplex/Chiều tím (P1)",
+    "source_urls": [
+      "https://museum.dlu.edu.vn/handle/2710/1330"
+    ]
+  },
+  {
+    "oxford_id": 99,
+    "class_id": 101,
+    "english": "bromelia",
+    "scientific": "Chưa xác địnhKew POWO [79]Kew POWO [79]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 100,
+    "class_id": 2,
+    "english": "blanket flower",
+    "scientific": "Gaillardia spp.NC State [71]",
+    "vietnamese": "Chưa xác minh",
+    "status": "Giữ chưa xác minh; không thêm tên Việt",
+    "evidence_location": "",
+    "source_urls": []
+  },
+  {
+    "oxford_id": 101,
+    "class_id": 3,
+    "english": "trumpet creeper",
+    "scientific": "Campsis radicansRHS [51]",
+    "vietnamese": "Mỹ châu lăng tiêu",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "Sách2005,p172,Mỹ châu lăng tiêu/Campsis radicans (P1)",
+    "source_urls": [
+      "https://www.thuvienlamdong.org.vn/Files/Books/60422.pdf"
+    ]
+  },
+  {
+    "oxford_id": 102,
+    "class_id": 4,
+    "english": "blackberry lily",
+    "scientific": "Iris domestica; đồng nghĩa: Belamcanda chinensisRHS [51]",
+    "vietnamese": "Rẻ quạt; xạ can",
+    "status": "Có đoạn/bảng đối chiếu tên ở phạm vi ghi rõ; không định danh mọi ảnh",
+    "evidence_location": "Tra cứu Dược liệu,Belamcanda chinensis,Rẻ quạt-Xạ can",
+    "source_urls": [
+      "https://tracuuduoclieu.vn/belamcanda-chinensis-l-dc.html"
+    ]
+  }
+]

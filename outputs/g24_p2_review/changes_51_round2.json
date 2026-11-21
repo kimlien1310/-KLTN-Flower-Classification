@@ -1,0 +1,51 @@
+[
+  {
+    "type": "table_width",
+    "table": "Bảng 4.7",
+    "before_twip": [
+      794,
+      1474,
+      1474,
+      2835,
+      2211
+    ],
+    "after_twip": [
+      1134,
+      1474,
+      1474,
+      2835,
+      1871
+    ],
+    "action": "Tăng rộng cột đang ngắt giữa chữ; giữ tổng chiều rộng, số cột, toàn bộ dữ liệu và font."
+  },
+  {
+    "type": "table_width",
+    "table": "Bảng 4.12",
+    "before_twip": [
+      600,
+      4230,
+      878,
+      1180,
+      820,
+      1080
+    ],
+    "after_twip": [
+      740,
+      3860,
+      878,
+      1180,
+      1050,
+      1080
+    ],
+    "action": "Tăng rộng cột đang ngắt giữa chữ; giữ tổng chiều rộng, số cột, toàn bộ dữ liệu và font."
+  },
+  {
+    "type": "blank_page",
+    "physical_page_before": 25,
+    "action": "Bỏ ngắt trang thủ công trong đoạn rỗng ngay sau Section Break, trước khối góp ý. Giữ đoạn rỗng/Section Break và toàn bộ nhận xét."
+  },
+  {
+    "type": "reference_77_typography",
+    "action": "Bỏ nghiêng toàn bộ mục77 do kế thừa run đầu; chỉ nghiêng tên tạp chí; giữ chính xác văn bản và hyperlink."
+  }
+]

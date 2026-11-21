@@ -1,0 +1,18 @@
+{
+  "source": "Microsoft Word Ctrl+A F9, all three TOCs updated, saved checking copy",
+  "reference_fields": 265,
+  "changed_caches": [
+    {
+      "code": "PAGEREF _Toc246113443 \\h",
+      "before": "125",
+      "after": "126"
+    },
+    {
+      "code": "PAGEREF _Toc246113514 \\h",
+      "before": "125",
+      "after": "126"
+    }
+  ],
+  "preserved_live_REF": 51,
+  "method": "Only numeric PAGEREF cached text copied; no Word-rewritten math/tables/body imported"
+}

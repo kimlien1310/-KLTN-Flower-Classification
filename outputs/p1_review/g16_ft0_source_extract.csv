@@ -1,0 +1,4 @@
+variant,seed,source,cell_index_zero_based,val_accuracy,val_mca,val_macro_precision,val_macro_f1,val_top5
+FT0,42,VER4.ipynb,82,0.957265,0.954056,0.961597,0.953485,0.990232
+FT0,52,VER4.ipynb,91,0.954823,0.951559,0.963088,0.952949,0.991453
+FT0,62,VER4.ipynb,100,0.952381,0.952415,0.962518,0.954039,0.993895

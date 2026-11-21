@@ -1,0 +1,2532 @@
+{
+  "urls": [
+    {
+      "url": "https://agi.gov.vn/vi/danh-muc-bai-bao-trong-nuoc/957/danh-muc-cac-cong-trinh-cong-bo-tren-cac-tap-chi-nam-2009",
+      "key": "a0b9f22dc4c5af6915d3",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://agi.gov.vn/vi/danh-muc-bai-bao-trong-nuoc/957/danh-muc-cac-cong-trinh-cong-bo-tren-cac-tap-chi-nam-2009",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 71714,
+      "sha256": "963b5562dd74eb2e921fc412f4aff7eefedfe693df7fb8950268668f7f8c7bc9",
+      "title": "Danh má»¥c các công trình công bá» trên các táº¡p chí nÄm 2009",
+      "h1": [
+        "Danh má»¥c các công trình công bá» trên các táº¡p chí nÄm 2009"
+      ],
+      "text_file": "a0b9f22dc4c5af6915d3.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://botanicalgarden.berkeley.edu/learn/garden-stories/shrubby-poppies-in-california/",
+      "key": "81c8ba15ea170266e21b",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://botanyvn.com/cnt.asp?list=species&param=edir&v=Papaver+rhoeas",
+      "key": "223874579ca0f320cb10",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://botanyvn.com/cnt.asp?list=species&param=edir&v=Papaver+rhoeas",
+      "content_type": "text/html",
+      "bytes": 39540,
+      "sha256": "17bc879d53817d411559f415e4e5ab40b084c4718997b1f33fd9ecb20c097863",
+      "title": "Papaver rhoeas - Trung tâm Dữ liệu Thực vật Việt Nam (BVNGroup)",
+      "h1": [],
+      "text_file": "223874579ca0f320cb10.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://botanyvn.com/cnt.asp?newsid=159&param=news",
+      "key": "b6501100592a4a9b406c",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://botanyvn.com/cnt.asp?newsid=159&param=news",
+      "content_type": "text/html",
+      "bytes": 104585,
+      "sha256": "8fbb6bc6c8b662eb1831827fafe9f9a5050b81ff7f717786c85b8433d407982a",
+      "title": "Những khám phá về Sen và các bài thuốc từ sen - Trung tâm Dữ liệu Thực vật Việt Nam - BVNGroup",
+      "h1": [
+        "Những khám phá về Sen và các bài thuốc từ sen"
+      ],
+      "text_file": "b6501100592a4a9b406c.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://botanyvn.com/cnt.asp?newsid=59&param=news",
+      "key": "ae83e9d87048d1fe963d",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://botanyvn.com/cnt.asp?newsid=59&param=news",
+      "content_type": "text/html",
+      "bytes": 62604,
+      "sha256": "dbff8caac9e8413aa52bb8ac091687c205231303942ca6cd73578833afde3594",
+      "title": "Những phát hiện mới cho hệ thực vật Việt Nam ở Hoàng Liên - Trung tâm Dữ liệu Thực vật Việt Nam - BVNGroup",
+      "h1": [
+        "Những phát hiện mới cho hệ thực vật Việt Nam ở Hoàng Liên"
+      ],
+      "text_file": "ae83e9d87048d1fe963d.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://collections.rhs.org.uk/",
+      "key": "3d9b8435005d80c166b4",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://collections.rhs.org.uk/view/92492/cirsium-vulgare?limit=12&offset=39&q=must%2Cmetadata.Genus.en.keyword%2Cterm%2CCirsium",
+      "key": "8c8d4ad122f0ab6a25d7",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/1937",
+      "key": "ea639f56ea569327e3c1",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/1937",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 37099,
+      "sha256": "142dc1269880f8c2bb212e71801f7f412330a7206228c1de7c4f7b3da3727dcd",
+      "title": "\n\t\tSO SÁNH ĐẶC ĐIỂM HÌNH THÁI VÀ SINH TRƯỞNG  CỦA CÁC CHI DONG RIỀNG (CANNACEAE)  Ở MỘT SỐ TỈNH ĐỒNG BẰNG SÔNG CỬU LONG\n\t\t\t\t\t\t\t| Tạp chí Khoa học Đại học Cần Thơ\n\t\t\t",
+      "h1": [],
+      "text_file": "ea639f56ea569327e3c1.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://doi.org/10.34238/tnu-jst.10272",
+      "key": "72312c643bea29350cca",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://jst.tnu.edu.vn/jst/article/view/10272",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 25739,
+      "sha256": "86c54868902b0d813115326a4162b96678083db48c87cd8cc9212dc598a7729e",
+      "title": "ĐA DẠNG CÂY THUỐC HỌ CÚC (ASTERACEAE) TẠI MỸ HIỆP, CAO LÃNH, ĐỒNG THÁP | Mai | TNU Journal of Science and Technology",
+      "h1": [
+        "\n\t \n"
+      ],
+      "text_file": "72312c643bea29350cca.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://efloraofindia.com/",
+      "key": "708e53a9aa8a38d58700",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://efloraofindia.com/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 129891,
+      "sha256": "9fbad424c384f60bebcf2dcd924ced5b1c81d86276553cb1f1e0f31393e76fd5",
+      "title": "eFlora of India – Database of Plants of Indian Subcontinent",
+      "h1": [
+        "eFlora of India",
+        "eFloraofIndia",
+        "",
+        "A",
+        "Ar",
+        "B",
+        "C",
+        "CL",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "PO",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Z"
+      ],
+      "text_file": "708e53a9aa8a38d58700.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://efloraofindia.com/efi/paphiopedilum-micranthum/",
+      "key": "a35eaf6c8c010a3d188e",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://efloraofindia.com/efi/paphiopedilum-micranthum/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 109970,
+      "sha256": "0c4d8509c407a3b489758553ad28b2432fda236f23acbcb19ba1543b5f8dd511",
+      "title": "Paphiopedilum micranthum (Hong Kong) – eFlora of India",
+      "h1": [
+        "Paphiopedilum micranthum (Hong Kong)"
+      ],
+      "text_file": "a35eaf6c8c010a3d188e.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://github.com/tensorflow/datasets/blob/master/tensorflow_datasets/datasets/oxford_flowers102/oxford_flowers102_dataset_builder.py",
+      "key": "3f571512f35f401a3d5f",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://github.com/tensorflow/datasets/blob/master/tensorflow_datasets/datasets/oxford_flowers102/oxford_flowers102_dataset_builder.py",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 295123,
+      "sha256": "664fd9291f7a19aba8e526b12a576c762827960168667ba09d7d0e7bc1006efa",
+      "title": "datasets/tensorflow_datasets/datasets/oxford_flowers102/oxford_flowers102_dataset_builder.py at master · tensorflow/datasets · GitHub",
+      "h1": [
+        "oxford_flowers102_dataset_builder.py",
+        "oxford_flowers102_dataset_builder.py"
+      ],
+      "text_file": "3f571512f35f401a3d5f.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://hocxuatnhapkhau.com/wp-content/uploads/2024/11/34_new-zealand_24.2.2017.pdf",
+      "key": "e3f340a3b1c7f58d7f0c",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://hocxuatnhapkhau.com/wp-content/uploads/2024/11/34_new-zealand_24.2.2017.pdf",
+      "content_type": "application/pdf",
+      "bytes": 571868,
+      "sha256": "b7aec402d4543c249337eb4b2e377cc8e87fae31bd1c763ceba40f0f709b2d3a",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://jbg.gardenexplorer.org/",
+      "key": "3f9e83ac95ae5047cd60",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://jbg.gardenexplorer.org/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 161893,
+      "sha256": "4e2ec42ef2df4407adb047b8f9037730e4e12d73d9cf9f940592d93708283762",
+      "title": "\r\n\tGarden Explorer | The Jerusalem Botanical Gardens\r\n",
+      "h1": [
+        "\r\n                     The Jerusalem Botanical Gardens \r\n                "
+      ],
+      "text_file": "3f9e83ac95ae5047cd60.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://jbg.gardenexplorer.org/taxon-21493.aspx",
+      "key": "8f27b676ba4bc769e54e",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://jbg.gardenexplorer.org/taxon-21493.aspx",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 25087,
+      "sha256": "c94628c87ec220448944a696fbe10dcc45de1912436b4bae7a0d7bdabb01b435",
+      "title": "\r\n\tZantedeschia aethiopica - בת-קלה אתיופית, Giant White Arum Lily | The Jerusalem Botanical Gardens\r\n",
+      "h1": [
+        "\r\n                     The Jerusalem Botanical Gardens \r\n                "
+      ],
+      "text_file": "8f27b676ba4bc769e54e.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://journalofscience.ou.edu.vn/index.php/tech-vi/article/download/2369/1874",
+      "key": "9fae37baad0ceb3bb147",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://journalofscience.ou.edu.vn/index.php/tech-vi/article/download/2369/1874",
+      "content_type": "application/pdf",
+      "bytes": 1119141,
+      "sha256": "2ec3ee8c860f42f86365d1ae7bdcba6ff4f29c48f5e9a70d22fd905e1b46e1c5",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://jst.ntt.edu.vn/index.php/jst/article/download/91/55/1454",
+      "key": "4dfbe62975030b8c8d9f",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://jst.tnu.edu.vn/jst/article/download/10272/pdf",
+      "key": "5c7719f762c2546ed816",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://jst.tnu.edu.vn/jst/article/download/10272/pdf",
+      "content_type": "application/pdf",
+      "bytes": 318133,
+      "sha256": "67a8dc06c4c985d5cbaecab7b5312b95b6b7820df7bfe34649589c0e7963d041",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://mplant.ump.edu.vn/index.php/o-dau-aconitum-sp-ranunculaceae/",
+      "key": "16585f058ceeaab67db9",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://mplant.ump.edu.vn/index.php/o-dau-aconitum-sp-ranunculaceae/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 28110,
+      "sha256": "ffec0b7813fd82df96b6f2585d981d79db1b5fb93d79eb3e88d7b131afe34774",
+      "title": "Ô đầu –Aconitum .sp, Ranunculaceae",
+      "h1": [
+        "Ô đầu – Aconitum .sp , Ranunculaceae"
+      ],
+      "text_file": "16585f058ceeaab67db9.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://mpns.science.kew.org/",
+      "key": "7009a4e5f508ea3df7f8",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://mpns.science.kew.org/mpns-portal/drugDetail?drugName=prince+of+wales+feathers",
+      "key": "027d087753bfb5f83d25",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://museum.dlu.edu.vn/handle/2710/1301?locale=en",
+      "key": "8276bfd41a49c8243946",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+    },
+    {
+      "url": "https://museum.dlu.edu.vn/handle/2710/1330",
+      "key": "c5558e61c1b3c300ad78",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+    },
+    {
+      "url": "https://pharmacy.tdtu.edu.vn/duoc-lieu/dai-su",
+      "key": "a4e66548056e13bcceb9",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://pharmacy.tdtu.edu.vn/duoc-lieu/dai-su",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 40601,
+      "sha256": "38bdd6a03062788bf32d1cdf468198b0d5439133c8338ea42e162e6d17c31d2d",
+      "title": "Đại (Sứ) | Khoa Dược",
+      "h1": [
+        "\n Đại (Sứ) \n"
+      ],
+      "text_file": "a4e66548056e13bcceb9.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://plantdatabase.kpu.ca/",
+      "key": "2501a97821b33d233364",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://plantdatabase.kpu.ca/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 43943,
+      "sha256": "df94ffa85ad0d25eca5f9a9784a3b02a443cd5432d03e3c26fb03cb12c5f1d55",
+      "title": "Search - KPU Plant DB search",
+      "h1": [],
+      "text_file": "2501a97821b33d233364.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://plantdatabase.kpu.ca/Plant/eral",
+      "key": "a93fa5aca5a990b0f998",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://plantdatabase.kpu.ca/Plant/eral",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 33549,
+      "sha256": "6301335e844352add0cf3cc5c2669d45b949c20056a5154dd7f5bed4e07188ed",
+      "title": "alpine sea holly - KPU Plant DB",
+      "h1": [],
+      "text_file": "a93fa5aca5a990b0f998.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://plants.ces.ncsu.edu/",
+      "key": "3c777fc1a7374327abe1",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://plants.ces.ncsu.edu/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 23340,
+      "sha256": "818ff89ff28e25e035c7e2c04d53f939e48bdbd9b5348e3c3d17b3b22b335e5c",
+      "title": "Home | North Carolina Extension Gardener Plant Toolbox",
+      "h1": [
+        "Our Partners"
+      ],
+      "text_file": "3c777fc1a7374327abe1.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://plants.ces.ncsu.edu/plants/cattleya-labiata/",
+      "key": "18858eef5dc19e075500",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://plants.ces.ncsu.edu/plants/cattleya-labiata/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 63080,
+      "sha256": "50e71b7228decc2a114fcd5b8a4beb415b73bb56862eed14edefc5e9018a9518",
+      "title": "\n    \n        Cattleya labiata\n        (Crimson Cattleya, Ruby-Lipped Cattleya)\n    \n    |\nNorth Carolina Extension Gardener Plant Toolbox",
+      "h1": [
+        "\n            \n                 Cattleya labiata \n            \n             \n                \n                \n                     \n                         \n                         \n                             Play pronunciation \n                             \n                         \n                     \n                \n             \n        "
+      ],
+      "text_file": "18858eef5dc19e075500.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://plants.ces.ncsu.edu/plants/celosia-argentea/",
+      "key": "9c7918788f04e6da7519",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://plants.ces.ncsu.edu/plants/celosia-argentea/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 90231,
+      "sha256": "21413f728f96574d48d7012efe758ae85c168f06962f446f678fe14b7f361b07",
+      "title": "\n    \n        Celosia argentea\n        (Celosia Plumosa, Cockscomb, Cockscomb Celosia, Fairy Fountain, Feather Celosia, Feather Cockscomb, Feathered Amaranth, Lagos Spinach, Plumed cockscomb, Plumeflower, Prince of Wales Feather, Quail grass, Red Fox, Red Spinach, Silver Cockscomb, Woolflower)\n    \n    |\nNorth Carolina Extension Gardener Plant Toolbox",
+      "h1": [
+        "\n            \n                 Celosia argentea \n            \n             \n                \n                \n                     \n                         \n                         \n                             Play pronunciation \n                             \n                         \n                     \n                \n             \n        "
+      ],
+      "text_file": "9c7918788f04e6da7519.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://plants.ces.ncsu.edu/plants/gaillardia-x-grandiflora/common-name/blanket-flower/",
+      "key": "b6ab83fb872495055fe9",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://plants.ces.ncsu.edu/plants/gaillardia-x-grandiflora/common-name/blanket-flower/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 83543,
+      "sha256": "8773ca0b1335ea9ce0c65b56caacbe44146a8a6521bdcf5470bb2994791b8d49",
+      "title": "\n    \n        Blanket Flower - Gaillardia x grandiflora\n    \n    |\nNorth Carolina Extension Gardener Plant Toolbox",
+      "h1": [
+        "\n            \n                Blanket Flower\n            \n             \n                \n                     Gaillardia x grandiflora \n                \n                \n                     \n                         \n                         \n                             Play pronunciation \n                             \n                         \n                     \n                \n             \n        "
+      ],
+      "text_file": "b6ab83fb872495055fe9.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://plants.ces.ncsu.edu/plants/monarda-didyma/",
+      "key": "617edf0db2f6de9b2269",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://plants.ces.ncsu.edu/plants/monarda-didyma/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 108385,
+      "sha256": "8036926c1b86de0c14359d0218bfefe06b2b429e5683596a3e8736acf3eb2582",
+      "title": "\n    \n        Monarda didyma\n        (Beebalm, Bee Balm, Bee-balm, Bergamont, Bergamot, Crimson Bee-balm, Horsemint, Oswego Tea, Scarlet Bee Balm)\n    \n    |\nNorth Carolina Extension Gardener Plant Toolbox",
+      "h1": [
+        "\n            \n                 Monarda didyma \n            \n             \n                \n                \n                     \n                         \n                         \n                             Play pronunciation \n                             \n                         \n                     \n                \n             \n        "
+      ],
+      "text_file": "617edf0db2f6de9b2269.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://plants.ces.ncsu.edu/plants/nerine-bowdenii/common-name/cape-flower/",
+      "key": "ce8523b249425d2872b0",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://plants.ces.ncsu.edu/plants/nerine-bowdenii/common-name/cape-flower/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 57635,
+      "sha256": "a5adf8fb12e021f8080a20e809e7b2e4a4e8538843f468ed3aa0bded2c06e834",
+      "title": "\n    \n        Cape Flower - Nerine bowdenii\n    \n    |\nNorth Carolina Extension Gardener Plant Toolbox",
+      "h1": [
+        "\n            \n                Cape Flower\n            \n             \n                \n                     Nerine bowdenii \n                \n                \n                     \n                         \n                         \n                             Play pronunciation \n                             \n                         \n                     \n                \n             \n        "
+      ],
+      "text_file": "ce8523b249425d2872b0.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://powo.science.kew.org/",
+      "key": "09e13a29941a11baa277",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://powo.science.kew.org/results?q=Bougainvillea",
+      "key": "8f7ae111866287ab4fc4",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://powo.science.kew.org/results?q=Camellia",
+      "key": "e4084118ae3a66e84f02",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://powo.science.kew.org/results?q=Hippeastrum",
+      "key": "53346292cb0be804c5fb",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://powo.science.kew.org/results?q=Magnolia",
+      "key": "f30e7e96bed39634b358",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://powo.science.kew.org/taxon/283703-1",
+      "key": "8be4798586fc948f2051",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A119003-2/general-information",
+      "key": "373178e5f131f26bd668",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30000083-2",
+      "key": "e3da3fef99d8eb47239b",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A328358-2",
+      "key": "dbd34c35aa008d5609fa",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328182-2",
+      "key": "f78bc20bb121c3d457a7",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:329747-2",
+      "key": "3ab0b39e5c6257881737",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/36_Nhat%20Ban_18.3.2020.pdf",
+      "key": "23969469e34a97bbcb00",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/36_Nhat%20Ban_18.3.2020.pdf",
+      "content_type": "application/pdf",
+      "bytes": 608109,
+      "sha256": "cef555db283e12a4ebf3e4154f34e027dcf3092053e76e5a6242242188ae4fc1",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://qlkh.vnua.edu.vn/Chi-tiet-de-tai-4923.aspx",
+      "key": "edcd2deb1375ecc08cd7",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://qlkh.vnua.edu.vn/Chi-tiet-de-tai-4923.aspx",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 89764,
+      "sha256": "c9fe0c420afd849e22ad06d26c7f48ecb4e322badbc307aeacc45d81adba3848",
+      "title": "\r\n\tHá» thá»ng quáº£n lÃ½ khoa há»c - ÄÃ¡nh giÃ¡ Äa dáº¡ng di truyá»n cá»§a chi lan huá» (Hippeastrum Herb.) á» Viá»t Nam báº±ng chá» thá» phÃ¢n tá»­\r\n",
+      "h1": [
+        "Chi tiáº¿t Äá» tÃ i",
+        "\r\n                     \r\n                "
+      ],
+      "text_file": "edcd2deb1375ecc08cd7.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-10/tc1_3.pdf",
+      "key": "72b35e3bdf1e825e4570",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-10/tc1_3.pdf",
+      "content_type": "application/pdf",
+      "bytes": 156271,
+      "sha256": "c91160e0bb6518117fffd3728feb4c80eb714738bcfe1a93642698f1afadce93",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://tapchi.vnua.edu.vn/wp-content/uploads/2018/08/T%E1%BA%A1p-ch%C3%AD-s%E1%BB%91-4.291-3002.pdf",
+      "key": "44ffbc0e097aaba99c74",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tapchi.vnua.edu.vn/wp-content/uploads/2018/08/T%E1%BA%A1p-ch%C3%AD-s%E1%BB%91-4.291-3002.pdf",
+      "content_type": "application/pdf",
+      "bytes": 695773,
+      "sha256": "c5d7a2fe2a090a8b9d7062bbf28991e63ad2e7fdfa8128a06e11957465ae92d4",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://tapchi.vnua.edu.vn/wp-content/uploads/2022/03/tap-chi-so-4.2.pdf",
+      "key": "df9a14982e50cf2b7774",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tapchi.vnua.edu.vn/wp-content/uploads/2022/03/tap-chi-so-4.2.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1524837,
+      "sha256": "579cc1b4bacf4bf8d038fa5013076a133ccdaff0aebf3d15a0ad3996024217f6",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://tapchi.vnua.edu.vn/wp-content/uploads/2024/02/tap-chi-so-2.2.pdf",
+      "key": "b875be7ca38d41fec92b",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tapchi.vnua.edu.vn/wp-content/uploads/2024/02/tap-chi-so-2.2.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1225646,
+      "sha256": "f342120a0daa3ccc5ad781fd3c130368680416d979b5f23263bcb4f910f1916a",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://tapchi.vnua.edu.vn/wp-content/uploads/2024/10/tap-chi-so-10.8.pdf",
+      "key": "5c152d3e73daa640aec9",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tapchi.vnua.edu.vn/wp-content/uploads/2024/10/tap-chi-so-10.8.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1972563,
+      "sha256": "be3b70589a31d9de8bf642f672ac6d1eaf2a33bb8f3955b61e87fc2002ed7e2d",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://thuvien.hvu.edu.vn/KIPOSDATA1/TomTat/LuanVan_DeTai/7000_263201895151Phung_T_Thanh_Mai.pdf",
+      "key": "99b285ac2f0ac3f4e748",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://tracuuduoclieu.vn/",
+      "key": "b8e7def21c58ad303663",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tracuuduoclieu.vn/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 128334,
+      "sha256": "8a967b91a86f5060775bbb8fee2f40f4fa7d451acc647304a3b9227e2029a3e5",
+      "title": "Tra cứu dược liệu Việt Nam",
+      "h1": [
+        "Tra cứu dược liệu"
+      ],
+      "text_file": "b8e7def21c58ad303663.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://tracuuduoclieu.vn/belamcanda-chinensis-l-dc.html",
+      "key": "ea862c619fc5a9b00b21",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tracuuduoclieu.vn/belamcanda-chinensis-l-dc.html",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 136104,
+      "sha256": "278efca12bada03aa2c33c8cef9a6acc34bd3611af0d5761be69610e7b952aff",
+      "title": "Belamcanda chinensis (L.) DC-Rẻ quạt",
+      "h1": [
+        "Belamcanda chinensis (L.) DC"
+      ],
+      "text_file": "ea862c619fc5a9b00b21.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://tracuuduoclieu.vn/bo-cong-anh-thap.html",
+      "key": "071e4ccd446a5c9acc2c",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tracuuduoclieu.vn/bo-cong-anh-thap.html",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 139891,
+      "sha256": "f2a6cc03dc03845f30e37cf3b9ebd5d099f086a91695c34c14fa9fb0bb0dab07",
+      "title": "Công dụng, cách dùng Bồ công anh thấp",
+      "h1": [
+        "Bồ công anh thấp"
+      ],
+      "text_file": "071e4ccd446a5c9acc2c.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://tracuuduoclieu.vn/cai-xoong.html",
+      "key": "959110b93174386436dc",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tracuuduoclieu.vn/cai-xoong.html",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 142028,
+      "sha256": "08f099886efd1e554bb0159511ea2be9a0b90497529f62fa281a35d1d4cde912",
+      "title": "Thông tin về Cải xoong (Nasturtium officinale R. Br)",
+      "h1": [
+        "Cải xoong"
+      ],
+      "text_file": "959110b93174386436dc.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://tracuuduoclieu.vn/cirsium-japonicum-fish-ex-dc.html",
+      "key": "cda8a3e88c58860348b1",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tracuuduoclieu.vn/cirsium-japonicum-fish-ex-dc.html",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 136447,
+      "sha256": "bf1cdadbda246787e55cf48a4d1028c084a1c2d14eba8bfd168493cfb6b116cb",
+      "title": "Cirsium japonicum Fish. ex DC- công dụng Đại kế",
+      "h1": [
+        "Cirsium japonicum Fish. ex DC."
+      ],
+      "text_file": "cda8a3e88c58860348b1.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://tracuuduoclieu.vn/digitalis-purpurea-l.html",
+      "key": "fba8acf85ba0cf1899a8",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tracuuduoclieu.vn/digitalis-purpurea-l.html",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 137355,
+      "sha256": "e8292c34feff8d597ce0055048e8e0bf2dda1c1a985462ed7357ce139bf3da7d",
+      "title": "Digitalis purpurea L- công dụng dương địa hoàng",
+      "h1": [
+        "Digitalis purpurea L."
+      ],
+      "text_file": "fba8acf85ba0cf1899a8.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://tracuuduoclieu.vn/khoan-dong-hoa.html",
+      "key": "c43a1eacc5b2522e4ce5",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://tracuuduoclieu.vn/khoan-dong-hoa.html",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 135961,
+      "sha256": "d0c884c954b79e0b795b2f474eb2b6f5472037a4d5c4abd81e99f6c4d29f63fb",
+      "title": "Công dụng, cách dùng Khoản đông hoa",
+      "h1": [
+        "Khoản đông hoa"
+      ],
+      "text_file": "c43a1eacc5b2522e4ce5.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://vafs.gov.vn/vn/wp-content/uploads/sites/2/2015/08/Tap-chi-KHLN-so-2_2015_bai-1-Vo-Minh-Son.pdf",
+      "key": "f1781d55a441da418b45",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://vafs.gov.vn/vn/wp-content/uploads/sites/2/2015/08/Tap-chi-KHLN-so-2_2015_bai-1-Vo-Minh-Son.pdf",
+      "content_type": "application/pdf",
+      "bytes": 692311,
+      "sha256": "225fb53ca67e57838debd24d809b414a2dd3fa0c3855abb41aad0dae44f70560",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://vafs.gov.vn/wp-content/uploads/sites/2/2014/07/Nong-Van-Duy_Thanh-phan-loai...-chi-Do-quyen.pdf",
+      "key": "2f5ef8272208f4f28138",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://vafs.gov.vn/wp-content/uploads/sites/2/2014/07/Nong-Van-Duy_Thanh-phan-loai...-chi-Do-quyen.pdf",
+      "content_type": "application/pdf",
+      "bytes": 665062,
+      "sha256": "4a82d3691483d864c6f8eb0349dd9ba4bb2a3a6dfc252948d681ab8b023c1d0e",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://vjfs.vafs.gov.vn/js/article/download/115/105",
+      "key": "91ba5819024fbb3757bf",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://vjfs.vafs.gov.vn/js/article/download/115/105",
+      "content_type": "application/pdf",
+      "bytes": 665062,
+      "sha256": "4a82d3691483d864c6f8eb0349dd9ba4bb2a3a6dfc252948d681ab8b023c1d0e",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://vncreatures.net/9153-2/",
+      "key": "507d962b14f87938ad09",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://vncreatures.net/9153-2/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 197998,
+      "sha256": "50a5f2a662617edd4e206f40881210fd8671a66251ceb73a300b1142007d4993",
+      "title": "Paphiopedilum Pfitzer - Đẹp như đôi hài của cô Tấm thuở xưa ! - Welcome to Viet Nam Creatures Website",
+      "h1": [
+        "Paphiopedilum Pfitzer – Đẹp như đôi hài của cô Tấm thuở xưa !"
+      ],
+      "text_file": "507d962b14f87938ad09.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.botanyvn.com/",
+      "key": "65524fb026ea22e1946c",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.botanyvn.com/",
+      "content_type": "text/html",
+      "bytes": 47274,
+      "sha256": "dc6323c08f94ea51ebaeac20f10cc120d13e9e3ac8564d43f663204abe9c43a5",
+      "title": "Trung tâm Dữ liệu Thực vật Việt Nam - Vietnam Plant Data Center - BVNGroup",
+      "h1": [],
+      "text_file": "65524fb026ea22e1946c.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.botanyvn.com/cnt.asp?lg=en&list=genus&param=edir&v=Clematis",
+      "key": "dbdaae830d2f3c725558",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.botanyvn.com/cnt.asp?lg=en&list=genus&param=edir&v=Clematis",
+      "content_type": "text/html",
+      "bytes": 38916,
+      "sha256": "1917d172db6c5ed36a38e5754eaa19dfc398a44168088d3fd1d49280958765f0",
+      "title": "Clematis - Vietnam Plant Data Center (BVNGroup)",
+      "h1": [],
+      "text_file": "dbdaae830d2f3c725558.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.botanyvn.com/cnt.asp?lg=en&list=species&param=edir&v=Lilium+lancifolium",
+      "key": "d7c61b1b39bf0e3a4566",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.botanyvn.com/cnt.asp?lg=en&list=species&param=edir&v=Lilium+lancifolium",
+      "content_type": "text/html",
+      "bytes": 39926,
+      "sha256": "f3099ac12bfa4d6941344a042a907d61cb10a21b99aaf3a3e4170a4b384456f0",
+      "title": "Lilium lancifolium - Vietnam Plant Data Center (BVNGroup)",
+      "h1": [],
+      "text_file": "d7c61b1b39bf0e3a4566.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.botanyvn.com/cnt.asp?list=Ordines&param=edir&v=Magnoliales",
+      "key": "cf33431dc2d8fb987461",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.botanyvn.com/cnt.asp?list=Ordines&param=edir&v=Magnoliales",
+      "content_type": "text/html",
+      "bytes": 48436,
+      "sha256": "952db065e6731e85c77dfccb455235d6d25afb0eb5be35f57cacea9de069e10c",
+      "title": "Magnoliales - Trung tâm Dữ liệu Thực vật Việt Nam (BVNGroup)",
+      "h1": [],
+      "text_file": "cf33431dc2d8fb987461.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Anthurium",
+      "key": "965b2a719eafe41c8aa7",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Anthurium",
+      "content_type": "text/html",
+      "bytes": 40827,
+      "sha256": "b716d2cfa93e9595b6a9877c6243a8120950404395ff4fb52ac92223f699ccfe",
+      "title": "Anthurium - Trung tâm Dữ liệu Thực vật Việt Nam (BVNGroup)",
+      "h1": [],
+      "text_file": "965b2a719eafe41c8aa7.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Aquilegia",
+      "key": "6823673688e5c967612d",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Aquilegia",
+      "content_type": "text/html",
+      "bytes": 39372,
+      "sha256": "be8b18fd8286d18ab44968192db662e6400e862dc2dea0e7a0ab91939559074b",
+      "title": "Aquilegia - Trung tâm Dữ liệu Thực vật Việt Nam (BVNGroup)",
+      "h1": [],
+      "text_file": "6823673688e5c967612d.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Bougainvillea",
+      "key": "84589becaf823ea56c97",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Bougainvillea",
+      "content_type": "text/html",
+      "bytes": 40380,
+      "sha256": "852877f4df587faa3e77ea1b4db5b964653a38fc9578bde71f98d293bcabe95a",
+      "title": "Bougainvillea - Trung tâm Dữ liệu Thực vật Việt Nam (BVNGroup)",
+      "h1": [],
+      "text_file": "84589becaf823ea56c97.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Camellia",
+      "key": "29f0d0d82f1861ab2fb1",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.botanyvn.com/cnt.asp?list=genus&param=edir&v=Camellia",
+      "content_type": "text/html",
+      "bytes": 44494,
+      "sha256": "c5e3898b813920b806768704fa9a3307bef4c2acd4ab94db7461649fc9a9965c",
+      "title": "Camellia - Trung tâm Dữ liệu Thực vật Việt Nam (BVNGroup)",
+      "h1": [],
+      "text_file": "29f0d0d82f1861ab2fb1.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Alpinia+purpurata",
+      "key": "fd2f34da7f5c926bce31",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Alpinia+purpurata",
+      "content_type": "text/html",
+      "bytes": 40519,
+      "sha256": "a4388806466452b561f358623366373226b9b991ff08cbfdeae5912c460567e1",
+      "title": "Alpinia purpurata - Trung tâm Dữ liệu Thực vật Việt Nam (BVNGroup)",
+      "h1": [],
+      "text_file": "fd2f34da7f5c926bce31.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Calendula+officinalis",
+      "key": "b2b85ffbe148484de35c",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Calendula+officinalis",
+      "content_type": "text/html",
+      "bytes": 41898,
+      "sha256": "9fbfac6281cd0616e078605bcb9f09099d187dc67e822a4b50bf25ac87c1d844",
+      "title": "Calendula officinalis - Trung tâm Dữ liệu Thực vật Việt Nam (BVNGroup)",
+      "h1": [],
+      "text_file": "b2b85ffbe148484de35c.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Datura+stramonium",
+      "key": "002caa3dbb32baec2134",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Datura+stramonium",
+      "content_type": "text/html",
+      "bytes": 39519,
+      "sha256": "0355fecabbd5cb7cfaef183761b77730797892452d7d64fd481c07666de1fe23",
+      "title": "Datura stramonium - Trung tâm Dữ liệu Thực vật Việt Nam (BVNGroup)",
+      "h1": [],
+      "text_file": "002caa3dbb32baec2134.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.dotatloi.com/nhung-cay-thuoc-va-vi-thuoc-viet-nam/ket-qua-tra-cuu/thuy-tien",
+      "key": "28c4084b0336d805eb3d",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dotatloi.com'. (_ssl.c:1010)>"
+    },
+    {
+      "url": "https://www.floricode.com/Portals/0/Downloads/VBN%20codes/E-Barcodes.pdf?ver=sohFrDHHGjoGRs8Dt8DzzQ%3D%3D",
+      "key": "8df39490d6a78d375061",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.floricode.com/Portals/0/Downloads/VBN%20codes/E-Barcodes.pdf?ver=sohFrDHHGjoGRs8Dt8DzzQ%3D%3D",
+      "content_type": "application/pdf",
+      "bytes": 12775348,
+      "sha256": "417e91e84696ef7562dc918ea0fa8990ff312035f145a53500edf3f3c2824137",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.i-flora.com/en/fact-sheets/",
+      "key": "1907f6a15ebd48fa80ef",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.i-flora.com/en/fact-sheets/search-for-species.html",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 12253,
+      "sha256": "51ffd58f29c6b72a99e372d4819e3a210f6556cbd6818fed9fb1d67ebcb747a3",
+      "title": "Search for species",
+      "h1": [
+        "Search for species"
+      ],
+      "text_file": "1907f6a15ebd48fa80ef.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.i-flora.com/en/fact-sheets/phylogenetic-tree/art/show/trollius-europaeus.html",
+      "key": "9f533389f6f37c122773",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.i-flora.com/en/fact-sheets/phylogenetic-tree/art/show/trollius-europaeus.html",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 28589,
+      "sha256": "636525691742a0e70120208c799b6ef77e933ba869415a18f3a2f1040a0f6d05",
+      "title": "Phylogenetic tree - Trollblume (Trollius europaeus L.) ",
+      "h1": [
+        "Globeflower"
+      ],
+      "text_file": "9f533389f6f37c122773.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.kew.org/plants/fire-lily",
+      "key": "34bca2cc23cac854af18",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.kiemlamangiang.gov.vn/index.php?id=2723&page=front&tuychon=chitietloai",
+      "key": "68dfad0fdec289ae696b",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.kiemlamangiang.gov.vn/index.php?id=2723&page=front&tuychon=chitietloai",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 48916,
+      "sha256": "509be401b8427bceae6160c30405aafd9183ca62f9e0e39d81d91555179cb5e8",
+      "title": "Chi cục Kiểm lâm An Giang",
+      "h1": [
+        "SỞ NÔNG NGHIỆP VÀ MÔI TRƯỜNG AN GIANG CHI CỤC KIỂM LÂM"
+      ],
+      "text_file": "68dfad0fdec289ae696b.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?cv=5&isprofile=0&lo=1&taxonid=283036",
+      "key": "ab15ec564bc736dae2e8",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www.missouribotanicalgarden.org/plantfinder/plantfindersearch.aspx",
+      "key": "4570eca67f20f7252cc0",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www.nparks.gov.sg/florafaunaweb",
+      "key": "ed4aa00517542415265d",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.nparks.gov.sg/florafaunaweb",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 59452,
+      "sha256": "a83393eb6cece31cd15e24c09d6f632f48689e6a46d81771cf85ed23e12858e0",
+      "title": "Flora and Fauna Web ",
+      "h1": [
+        "Flora & Fauna Web",
+        "Flora & Fauna Web"
+      ],
+      "text_file": "ed4aa00517542415265d.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/6/1645",
+      "key": "22e33683a85371cd3b57",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/6/1645",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 66071,
+      "sha256": "9fc21da24fc0894c378f82ecca5411d68092dc12ea0776a9b4683bf40a6b877f",
+      "title": "NParks | Alpinia purpurata",
+      "h1": [
+        "Alpinia   purpurata",
+        "Alpinia   purpurata",
+        "Flora & Fauna Web"
+      ],
+      "text_file": "22e33683a85371cd3b57.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5881",
+      "key": "d16a92ff6a6ed3ce6eff",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5881",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 47291,
+      "sha256": "509f5b0f6a1c6e9ddfcc15a594af8a50743be0a04ec507588456f8190900670e",
+      "title": "NParks | Phalaenopsis amabilis",
+      "h1": [
+        "Phalaenopsis   amabilis",
+        "Phalaenopsis   amabilis  (L.) Blume",
+        "Flora & Fauna Web"
+      ],
+      "text_file": "d16a92ff6a6ed3ce6eff.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2018.04.23%20-%2016_Dan%20Mach_16.04.2018.pdf",
+      "key": "922e4fa0a6fb45455408",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2018.04.23%20-%2016_Dan%20Mach_16.04.2018.pdf",
+      "content_type": "application/pdf",
+      "bytes": 416631,
+      "sha256": "ec566fc4b95f1ca0829b38b7fb7ed05ba758ac45c52cd3331a80b089b3f509d4",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02_Han%20Quoc.pdf",
+      "key": "c8c4ca260418ac94c188",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02_Han%20Quoc.pdf",
+      "content_type": "application/pdf",
+      "bytes": 441200,
+      "sha256": "a810b2eb37b254bb6ac543238729d161f49bfa1317e2b6cefdb009a1f0aecd5e",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02__Ha%20Lan.pdf",
+      "key": "4e7947f976ee9e23605d",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02__Ha%20Lan.pdf",
+      "content_type": "application/pdf",
+      "bytes": 455999,
+      "sha256": "29dd73b4498063845a68d3bbdb53060cc9cd66029e77c898adb261bc2e79b641",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/48_Uc_25.7.2019.pdf",
+      "key": "974621afec2396caac7e",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/48_Uc_25.7.2019.pdf",
+      "content_type": "application/pdf",
+      "bytes": 549483,
+      "sha256": "4520d244cb9ea93ca4fd4e260aa600309e3e60de3878a4193b79832ef2257b52",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it/marigolds",
+      "key": "fa67d4d5dcb9828525bb",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it/marigolds",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 85642,
+      "sha256": "80c6c922744e1e19def0215cf6ee4eeb36a3e8392c785d7500a72d36408f4a55",
+      "title": "\r\n\tPlants for kids - marigolds / RHS\r\n",
+      "h1": [
+        "Marigolds"
+      ],
+      "text_file": "fa67d4d5dcb9828525bb.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants",
+      "key": "b272ac875f027379634a",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 109255,
+      "sha256": "152f9043398a96996adb0edbeec02be18dd9fbe4fc7caf86c86fb81d2a8b4413",
+      "title": "\r\n\tHelp, advice & tips from the RHS on all kinds of plants / RHS\r\n",
+      "h1": [
+        "",
+        "Plants"
+      ],
+      "text_file": "b272ac875f027379634a.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/101214/helleborus-orientalis-lam/details",
+      "key": "4a9b53c0480858816e2d",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/101214/helleborus-orientalis-lam/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 228261,
+      "sha256": "b055375f0327dc0729ba0f0534117a6a39823097ccd614c21feabe278e6d924e",
+      "title": "Helleborus orientalis Lam. | Lenten rose",
+      "h1": [
+        "   Helleborus   orientalis  Lam.  "
+      ],
+      "text_file": "4a9b53c0480858816e2d.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/10158/lilium-bulbiferum-ixa-b/details",
+      "key": "5e437c2c6fec94a0974f",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/10158/lilium-bulbiferum-ixa-b/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 208879,
+      "sha256": "599be856fde5aba6a75fc56d20759364f6fa29a453157fc72ae88b32a501b472",
+      "title": "Lilium bulbiferum (IXa/b) | bulb-bearing lily",
+      "h1": [
+        "   Lilium   bulbiferum  (IXa/b)  "
+      ],
+      "text_file": "5e437c2c6fec94a0974f.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/101587/alstroemeria/details",
+      "key": "fb723c1e0f0d17def48d",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/101587/alstroemeria/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 170292,
+      "sha256": "d68a358ae984a9d0448fa81cd586a7024a9a509e4fc7beb70a857ff87bb80c44",
+      "title": "Alstroemeria | Peruvian lily",
+      "h1": [
+        "   Alstroemeria  "
+      ],
+      "text_file": "fb723c1e0f0d17def48d.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/101590/aquilegia/details",
+      "key": "498ba89db7010e2acd97",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/101590/aquilegia/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118536,
+      "sha256": "5926ae0ec576e95d871a82288c54bd5c8bea3b873822b4a6d61df440918792e7",
+      "title": "Aquilegia | columbine",
+      "h1": [
+        "   Aquilegia  "
+      ],
+      "text_file": "498ba89db7010e2acd97.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/105495/dianthus-barbatus/details",
+      "key": "c0f07087051a4fdfbd4d",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/105495/dianthus-barbatus/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 239202,
+      "sha256": "48eafc31dcc843384417a63353aa3dfc6a34fe454a1d016fdf8a84015192a93c",
+      "title": "Dianthus barbatus | sweet william",
+      "h1": [
+        "   Dianthus   barbatus  "
+      ],
+      "text_file": "c0f07087051a4fdfbd4d.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/114278/ipomoea-tricolor/details",
+      "key": "e424044a33a0b37c67cf",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/114278/ipomoea-tricolor/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 176827,
+      "sha256": "bb9da2257bada4f85bb1d21b6d1a78f65ae98453865bf4ed86da7c95e5219ea5",
+      "title": "Ipomoea tricolor | morning glory",
+      "h1": [
+        "   Ipomoea   tricolor  "
+      ],
+      "text_file": "e424044a33a0b37c67cf.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/118929/scabiosa/details",
+      "key": "2eb45a7828b9119835d4",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/118929/scabiosa/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118470,
+      "sha256": "2eacac1db03c865f9ca41805ab71f8c8f1041cbf5cf7c765e4f0c222739083a9",
+      "title": "Scabiosa | scabious",
+      "h1": [
+        "   Scabiosa  "
+      ],
+      "text_file": "2eb45a7828b9119835d4.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/119904/cautleya-spicata/details",
+      "key": "91b3f8b52a67e8a7c4fd",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/119904/cautleya-spicata/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 180078,
+      "sha256": "70dc47b359a4bfe0d44aef356c37cb1e48414362de3a534d690bccdbb1f50742",
+      "title": "Cautleya spicata | Himalayan ginger",
+      "h1": [
+        "   Cautleya   spicata  "
+      ],
+      "text_file": "91b3f8b52a67e8a7c4fd.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/121186/nigella-damascena/details",
+      "key": "886ff303da36429d87b4",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/121186/nigella-damascena/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 219886,
+      "sha256": "b2e6dc7a5b8e6b132624002e62b3b32091b690cabac2afea0679b13762893768",
+      "title": "Nigella damascena | love-in-a-mist",
+      "h1": [
+        "   Nigella   damascena  "
+      ],
+      "text_file": "886ff303da36429d87b4.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/1212/anemone/details",
+      "key": "7471fa03641f511290ae",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/1212/anemone/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118708,
+      "sha256": "78940fde6e2e11ac953e718f8750f0f9bd9cb9f8417bde0179e426b49e14b437",
+      "title": "Anemone | windflower",
+      "h1": [
+        "   Anemone  "
+      ],
+      "text_file": "7471fa03641f511290ae.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/12736/phlox-paniculata/details",
+      "key": "40d2e473f2afabbe8dac",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/12736/phlox-paniculata/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 226768,
+      "sha256": "117005eadb1fdb42d1cd30c670d0ce370eeffc20091bc52dd4a47d6e80294436",
+      "title": "Phlox paniculata | perennial phlox",
+      "h1": [
+        "   Phlox   paniculata  "
+      ],
+      "text_file": "40d2e473f2afabbe8dac.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/13246/platycodon-grandiflorus/details",
+      "key": "0610e1a59898f1f6e1eb",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/13246/platycodon-grandiflorus/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 200299,
+      "sha256": "e67a6f6a730c97c3cd595e44b68955ccdfc5240297f4bddcf06684c695d28e90",
+      "title": "Platycodon grandiflorus | balloon flower",
+      "h1": [
+        "   Platycodon   grandiflorus  "
+      ],
+      "text_file": "0610e1a59898f1f6e1eb.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/13930/protea-cynaroides/details",
+      "key": "0c0f7c880f2c4bba96ac",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/13930/protea-cynaroides/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 202358,
+      "sha256": "23d3073c1b27c2789636b1d007a3f5a3f880971871053afef3cac8566c676a25",
+      "title": "Protea cynaroides | king protea",
+      "h1": [
+        "   Protea   cynaroides  "
+      ],
+      "text_file": "0c0f7c880f2c4bba96ac.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/14331/ranunculus/details",
+      "key": "0d3cd5462cec506c8089",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/14331/ranunculus/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 119614,
+      "sha256": "3e468e7cd26d696aea0dac619b15e62f249505edbbf02058238bfa708363197a",
+      "title": "Ranunculus | buttercup",
+      "h1": [
+        "   Ranunculus  "
+      ],
+      "text_file": "0d3cd5462cec506c8089.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/156473/echinops/details",
+      "key": "945fb8c6955d86a5274d",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/156473/echinops/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 146595,
+      "sha256": "aad776e7720a9b894fe3e862c8f993ec9ca83a752fe980526b18e1acfc2a3889",
+      "title": "Echinops | globe thistle",
+      "h1": [
+        "   Echinops  "
+      ],
+      "text_file": "945fb8c6955d86a5274d.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/156623/malva/details",
+      "key": "f1d393133d135cc33201",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/156623/malva/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118546,
+      "sha256": "3baea7dcd8b6b570d37f65af40d18cd38e9ac46f877b900dbfca343437cfdcf7",
+      "title": "Malva | mallow",
+      "h1": [
+        "   Malva  "
+      ],
+      "text_file": "f1d393133d135cc33201.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/156807/nymphaea/details",
+      "key": "a89ad5368c10e374e88d",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/156807/nymphaea/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 119301,
+      "sha256": "e4a71e90d0b5a078f4519e2f7a7264786c6c9510abcb94f1888361de1572b3f5",
+      "title": "Nymphaea | waterlily",
+      "h1": [
+        "   Nymphaea  "
+      ],
+      "text_file": "a89ad5368c10e374e88d.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/161474/tagetes/details",
+      "key": "7bc74e608ecc2b3ad483",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/161474/tagetes/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118360,
+      "sha256": "820f1502aa965d2e64da7e9f13e92b6eae0d3f9c3037719509c9bfa9f288aefb",
+      "title": "Tagetes | marigold",
+      "h1": [
+        "   Tagetes  "
+      ],
+      "text_file": "7bc74e608ecc2b3ad483.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/162322/geranium/details",
+      "key": "ab28496dff6f42df0901",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/162322/geranium/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118445,
+      "sha256": "57c05c682200034269cfd653b030a09aa52ca766e7285360124ea6b218f87c73",
+      "title": "Geranium | cranesbill",
+      "h1": [
+        "   Geranium  "
+      ],
+      "text_file": "ab28496dff6f42df0901.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/17807/strelitzia-reginae/details",
+      "key": "74cc07d8d3e1ba086153",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/17807/strelitzia-reginae/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 218116,
+      "sha256": "819d2b2336a50ae0e7ef7d5ec6cdc1b1847d9b8db9b972f69712113bf42226a7",
+      "title": "Strelitzia reginae | bird of paradise",
+      "h1": [
+        "   Strelitzia   reginae  "
+      ],
+      "text_file": "74cc07d8d3e1ba086153.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/18255/tillandsia-recurvata/details",
+      "key": "f834c1c30991e26292a3",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/18255/tillandsia-recurvata/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 137895,
+      "sha256": "c6a51aeba9c1ac5f289e287d03865c272c255836fda90bc45fde445576110bf8",
+      "title": "Tillandsia recurvata | ball moss",
+      "h1": [
+        "   Tillandsia   recurvata  "
+      ],
+      "text_file": "f834c1c30991e26292a3.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/18563/tussilago-farfara/details",
+      "key": "56074ab976ccb37639d7",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/18563/tussilago-farfara/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 205753,
+      "sha256": "401a9adf26dd479599dadf1bd609b410f0b8f2b8da7a694e6d1ae10a0d6c4083",
+      "title": "Tussilago farfara | coltsfoot",
+      "h1": [
+        "   Tussilago   farfara  "
+      ],
+      "text_file": "56074ab976ccb37639d7.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/1870/astrantia-major/details",
+      "key": "062c1ec2a0c54371fb48",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/1870/astrantia-major/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 230815,
+      "sha256": "b4c58459b0161be70d154a0850558a653d54762277e9598ddc277bcd21c4e8d3",
+      "title": "Astrantia major | greater masterwort",
+      "h1": [
+        "   Astrantia   major  "
+      ],
+      "text_file": "062c1ec2a0c54371fb48.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/189935/curcuma-alismatifolia/details",
+      "key": "f1e96f6d4caf78c2d8e4",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/189935/curcuma-alismatifolia/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 138004,
+      "sha256": "b1411c991f9a2bc08e84af698c96e4f670a600f801f3e51a0ba675771253077d",
+      "title": "Curcuma alismatifolia | Siam tulip",
+      "h1": [
+        "   Curcuma   alismatifolia  "
+      ],
+      "text_file": "f1e96f6d4caf78c2d8e4.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/19017/viola-tricolor/details",
+      "key": "4e7dac4ebcf097a2dc13",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/19017/viola-tricolor/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 223433,
+      "sha256": "fc592c6b67cadc7109135aab3f755747835537fb49c65dec55a103ba580a384b",
+      "title": "Viola tricolor | heart's ease",
+      "h1": [
+        "   Viola   tricolor  "
+      ],
+      "text_file": "4e7dac4ebcf097a2dc13.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/190790/petunia/details",
+      "key": "0d99410d30a913b7a403",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/190790/petunia/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118297,
+      "sha256": "546a2db51a65461f74e2dfd3fe715da78965af6c66c7c568bfe04abf1dc18e0d",
+      "title": "Petunia",
+      "h1": [
+        "   Petunia  "
+      ],
+      "text_file": "0d99410d30a913b7a403.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/197821/romneya/details",
+      "key": "248c104da4a868b51b13",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/197821/romneya/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118309,
+      "sha256": "8b5b037e73d80e00a58e64c874a92223cd80d4565d75b7f7f4cf2673dfbf8a41",
+      "title": "Romneya | tree poppy",
+      "h1": [
+        "   Romneya  "
+      ],
+      "text_file": "248c104da4a868b51b13.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/19924/lilium-lancifolium-ixc-d/details",
+      "key": "ea32816e04dd2432444c",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/19924/lilium-lancifolium-ixc-d/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 209221,
+      "sha256": "0620c99d8420ae7853fbe7470001dfec0f15069b77665b6a4a1cf1a9d4687fa3",
+      "title": "Lilium lancifolium (IXc/d) | tiger lily",
+      "h1": [
+        "   Lilium   lancifolium  (IXc/d)  "
+      ],
+      "text_file": "ea32816e04dd2432444c.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/20090/passiflora/details",
+      "key": "ca455832e94df505dfd7",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/20090/passiflora/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 119742,
+      "sha256": "a4f2c72e227e15b78be5690853b7f5d53aa7d70132f47b8be34b23e99acf61d4",
+      "title": "Passiflora | buah susu",
+      "h1": [
+        "   Passiflora  "
+      ],
+      "text_file": "ca455832e94df505dfd7.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/21653/tricyrtis/details",
+      "key": "dead8acee549ae4bf140",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/21653/tricyrtis/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118161,
+      "sha256": "66c29143ae31aed40728fc16787944dfb870d28daf3526a3df02c7f3ac90d229",
+      "title": "Tricyrtis | toad lily",
+      "h1": [
+        "   Tricyrtis  "
+      ],
+      "text_file": "dead8acee549ae4bf140.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/232327/taraxacum-officinale/details",
+      "key": "98c8945d188ac51303c8",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/232327/taraxacum-officinale/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 237655,
+      "sha256": "f61a958fdd991a767bd3ebe5d57d5be95b76081d129980c601b6132bb99fe7b5",
+      "title": "Taraxacum officinale | dandelion",
+      "h1": [
+        "   Taraxacum   officinale  "
+      ],
+      "text_file": "98c8945d188ac51303c8.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/24457/dendromecon-rigida/details",
+      "key": "10eb448b428f58ce8318",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/24457/dendromecon-rigida/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 183503,
+      "sha256": "10154f828bd75b305902158abdd5e7f43ebf0a3d0c0a3d188d18c1d3c44faaee",
+      "title": "Dendromecon rigida | tree poppy",
+      "h1": [
+        "   Dendromecon   rigida  "
+      ],
+      "text_file": "10eb448b428f58ce8318.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/24978/peucedanum-ostruthium/details",
+      "key": "e05b1c95e86f0c9ccb3a",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/24978/peucedanum-ostruthium/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 119302,
+      "sha256": "a736b7c7f90d1530f4cb12c29eef2864bb626e44cc7e027de0ca986fc276b28f",
+      "title": "Peucedanum ostruthium | masterwort",
+      "h1": [
+        "   Peucedanum   ostruthium  "
+      ],
+      "text_file": "e05b1c95e86f0c9ccb3a.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/253163/iris-domestica/details",
+      "key": "81a48f21387b42dc7c3a",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/253163/iris-domestica/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 204790,
+      "sha256": "b603ab53fd642f492fe1199874a48d3e595e517965b951921fe8ebc852bbd894",
+      "title": "Iris domestica | blackberry lily",
+      "h1": [
+        "   Iris   domestica  "
+      ],
+      "text_file": "81a48f21387b42dc7c3a.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/25520/lathyrus-odoratus/details",
+      "key": "6b871d522619bffd25cf",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/25520/lathyrus-odoratus/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 210186,
+      "sha256": "80a243b9ca82fbb162461f3f66524863f0f6cca9e45ea9b47279824a68962140",
+      "title": "Lathyrus odoratus | sweet pea",
+      "h1": [
+        "   Lathyrus   odoratus  "
+      ],
+      "text_file": "6b871d522619bffd25cf.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/25843/helleborus/details",
+      "key": "68ed90b0bcff6f4fee6c",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/25843/helleborus/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 146990,
+      "sha256": "9bd628e449af34a94344f31bfca99b5029a8ed9cc797cb22600118f028b2a27d",
+      "title": "Helleborus | Christmas rose",
+      "h1": [
+        "   Helleborus  "
+      ],
+      "text_file": "68ed90b0bcff6f4fee6c.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/29191/campanula-medium/details",
+      "key": "1ec83ee89967c2df5b48",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/29191/campanula-medium/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 234919,
+      "sha256": "1b314c906ea3b1a2746421a285bfc6c8c4fb35d786a779ee69afe5e82947303b",
+      "title": "Campanula medium | Canterbury bells",
+      "h1": [
+        "   Campanula   medium  "
+      ],
+      "text_file": "1ec83ee89967c2df5b48.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/29659/crocus-vernus/details",
+      "key": "ff838e42f894276e6d97",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/29659/crocus-vernus/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 228363,
+      "sha256": "7fff313cfd3cde3b767ec16cb1d328e40c5fb9a0243d782f755b8fafb718ff07",
+      "title": "Crocus vernus | spring crocus",
+      "h1": [
+        "   Crocus   vernus  "
+      ],
+      "text_file": "ff838e42f894276e6d97.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/2993/campsis-radicans/details",
+      "key": "f828a7038a60037d7742",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/2993/campsis-radicans/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 229748,
+      "sha256": "d93dc056388e7e3768e04dcb6a2cc6132f329db6736c105c77ea21d997567ac9",
+      "title": "Campsis radicans | trumpet vine",
+      "h1": [
+        "   Campsis   radicans  "
+      ],
+      "text_file": "f828a7038a60037d7742.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/30717/cosmos-bipinnatus/details",
+      "key": "838ced20db2edd02eb04",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/30717/cosmos-bipinnatus/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 228584,
+      "sha256": "9891d1bf23bfe827c27b9a3b19d3aea35039d3617b63998dc7727cc5b9ec6d13",
+      "title": "Cosmos bipinnatus | cosmea",
+      "h1": [
+        "   Cosmos   bipinnatus  "
+      ],
+      "text_file": "838ced20db2edd02eb04.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/310749/osteospermum-tradewinds-yellow-%28-tra-yel-pbr%29-%28tradewinds-series%29-african-daisy-tradewinds-yellow/details",
+      "key": "39d51565cf1e2dbe4c79",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/310749/osteospermum-tradewinds-yellow-tradewinds-series/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 214835,
+      "sha256": "9912c81956b2a3c8db9c66845ebdb3cff98c1638c8e1763812cf68dd0ded7ba7",
+      "title": "Osteospermum [Tradewinds Yellow] (Tradewinds Series) | African daisy [Tradewinds Yellow]",
+      "h1": [
+        "   Osteospermum  [ Tradewinds Yellow ] (Tradewinds Series)  "
+      ],
+      "text_file": "39d51565cf1e2dbe4c79.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/32804/leucanthemum-vulgare/details",
+      "key": "fdb08c55a858a4560164",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/32804/leucanthemum-vulgare/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 244462,
+      "sha256": "bff3785439eb942a498008f92895fe25bdd6f8b4153c49a287fa8150e0e067c6",
+      "title": "Leucanthemum vulgare | ox-eye daisy",
+      "h1": [
+        "   Leucanthemum   vulgare  "
+      ],
+      "text_file": "fdb08c55a858a4560164.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/33396/gazania/details",
+      "key": "2cad1892142187188a77",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/33396/gazania/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118916,
+      "sha256": "df708b72539622bafa3e566f329a3cabff794e19056412802588c424f59cdd7c",
+      "title": "Gazania | treasure flower",
+      "h1": [
+        "   Gazania  "
+      ],
+      "text_file": "2cad1892142187188a77.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/386549/oenothera-lindheimeri-pink-fountain-walgaupf-g/details",
+      "key": "56457d7bb26b50101589",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/386549/oenothera-lindheimeri-pink-fountain-walgaupf-g/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 224269,
+      "sha256": "fe0e408ccb97bbef4f73d06d5d96de3e976c30c81daa085a058299c946143a52",
+      "title": "Oenothera lindheimeri [Pink Fountain] ('Walgaupf') (G) | gaura [Pink Fountain]",
+      "h1": [
+        "   Oenothera   lindheimeri  [ Pink Fountain ] ('Walgaupf') (G)  "
+      ],
+      "text_file": "56457d7bb26b50101589.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/426/adenium-obesum/details",
+      "key": "ce0ff26c9c23939d5f7a",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/426/adenium-obesum/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 180418,
+      "sha256": "0f7049d66804bdbdbd8dd16155baf70f62c2965bae84cc666708a6e5c434c5c7",
+      "title": "Adenium obesum | desert rose",
+      "h1": [
+        "   Adenium   obesum  "
+      ],
+      "text_file": "ce0ff26c9c23939d5f7a.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/4333/convolvulus-cneorum/details",
+      "key": "a8669ee37ac442340969",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/4333/convolvulus-cneorum/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 205569,
+      "sha256": "742761d99f78bf774693cbfc1d02bf29d20685ef322a8baf3aec14ac7320b461",
+      "title": "Convolvulus cneorum | silverbush",
+      "h1": [
+        "   Convolvulus   cneorum  "
+      ],
+      "text_file": "a8669ee37ac442340969.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/45212/iris-ambassadeur-tb/details",
+      "key": "ee432e01d1af9bdcb47b",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/45212/iris-ambassadeur-tb/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 185514,
+      "sha256": "ef9be26fda6a8a8e8088b7690bc4b8d9ce9d15591eac576d9ff5b35fe4ecf602",
+      "title": "Iris 'Ambassadeur' (TB) | tall bearded iris 'Ambassadeur'",
+      "h1": [
+        "   Iris  'Ambassadeur' (TB)  "
+      ],
+      "text_file": "ee432e01d1af9bdcb47b.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/507326/malva-arborea/details",
+      "key": "b538019fd7a7115d621d",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/507326/malva-arborea/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 222404,
+      "sha256": "2d3a2852fc27164b934ce6a24ea14eea090dd3a42632c7ab935053c555be199c",
+      "title": "Malva arborea | tree mallow",
+      "h1": [
+        "   Malva   arborea  "
+      ],
+      "text_file": "b538019fd7a7115d621d.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/5129/cyclamen/details",
+      "key": "0058f1eb899b9df23402",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/5129/cyclamen/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 119381,
+      "sha256": "9670ba275876adb07454d4c8350c42b1eec4e1b20513bbf3b97d1ad418429c6d",
+      "title": "Cyclamen | sowbread",
+      "h1": [
+        "   Cyclamen  "
+      ],
+      "text_file": "0058f1eb899b9df23402.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/51684/nasturtium-officinale/details",
+      "key": "3711a94f1bd68bc6556a",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/51684/nasturtium-officinale/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 211622,
+      "sha256": "82181c32158aced3f67f48455867d554e2f5d5e7f9b9581e1068eb2b01680260",
+      "title": "Nasturtium officinale | common watercress",
+      "h1": [
+        "   Nasturtium   officinale  "
+      ],
+      "text_file": "3711a94f1bd68bc6556a.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/523323/eriocapitella-hupehensis/details",
+      "key": "e3cfa956a7ab7c14af3b",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/523323/eriocapitella-hupehensis/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 242546,
+      "sha256": "ef5da1fe210a1f694bf052a85760b0f0a25c18e829cb6f18fe3d51b60ac49519",
+      "title": "Eriocapitella hupehensis | Chinese anemone",
+      "h1": [
+        "   Eriocapitella hupehensis  "
+      ],
+      "text_file": "e3cfa956a7ab7c14af3b.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/5355/datura-stramonium/details",
+      "key": "b4b77d9f53bd46d80668",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/5355/datura-stramonium/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 205528,
+      "sha256": "728d1eadc5d4371a519820e2805a25d01854f78c511c4ab339913de16387e464",
+      "title": "Datura stramonium | thorn apple",
+      "h1": [
+        "   Datura   stramonium  "
+      ],
+      "text_file": "b4b77d9f53bd46d80668.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/539039/ruellia-simplex/details",
+      "key": "913979d56d656a2bd619",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/539039/ruellia-simplex/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 138184,
+      "sha256": "84498ca0ae026c264f7ea51e6633a6759ed57211a8b9dee85509adc278a9712a",
+      "title": "Ruellia simplex | Mexican petunia",
+      "h1": [
+        "   Ruellia simplex  "
+      ],
+      "text_file": "913979d56d656a2bd619.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/56390/cynara-cardunculus-scolymus-group/details",
+      "key": "97a4244216243eb0f402",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/56390/cynara-cardunculus-scolymus-group/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 231332,
+      "sha256": "6058db1628aa4cdfa1240d17234eecc7dedd18459804bb1061a13ed5304e1fc5",
+      "title": "Cynara cardunculus Scolymus Group | globe artichoke",
+      "h1": [
+        "   Cynara   cardunculus  Scolymus Group  "
+      ],
+      "text_file": "97a4244216243eb0f402.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/56562/ipomoea-purpurea/details",
+      "key": "4e91bb94810a95812c87",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/56562/ipomoea-purpurea/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 190921,
+      "sha256": "2d35d25a50b37e9c80031484cfad0e6e44986742ddc2e786b807a979af210d3b",
+      "title": "Ipomoea purpurea | common morning glory",
+      "h1": [
+        "   Ipomoea   purpurea  "
+      ],
+      "text_file": "4e91bb94810a95812c87.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/56687/papaver-rhoeas/details",
+      "key": "cb1678a0250a7f7ac946",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/56687/papaver-rhoeas/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 222384,
+      "sha256": "682c8d2e748b45af35783f36daab443f4ed5790cd7aabf9e0e8241eab0054cd8",
+      "title": "Papaver rhoeas | common poppy",
+      "h1": [
+        "   Papaver   rhoeas  "
+      ],
+      "text_file": "cb1678a0250a7f7ac946.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/5707/dianthus-caryophyllus/details",
+      "key": "69834318951073f171c9",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/5707/dianthus-caryophyllus/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 207354,
+      "sha256": "3d4a4a2b6565c8122cd57097dc79b03e310f38f9fb06ff34748d996f2ec88887",
+      "title": "Dianthus caryophyllus | border carnation",
+      "h1": [
+        "   Dianthus   caryophyllus  "
+      ],
+      "text_file": "69834318951073f171c9.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/5862/digitalis-purpurea/details",
+      "key": "3ff7d315e6f8c28d5fa0",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/5862/digitalis-purpurea/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 233300,
+      "sha256": "fdc3800d17abf7486f4e478d2886dabf9a5e0d25d8920c21858e6e848197c956",
+      "title": "Digitalis purpurea | common foxglove",
+      "h1": [
+        "   Digitalis   purpurea  "
+      ],
+      "text_file": "3ff7d315e6f8c28d5fa0.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/68850/rudbeckia-hirta/details",
+      "key": "4fb0b34c688f0c89cdac",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/68850/rudbeckia-hirta/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 228298,
+      "sha256": "b2b26732657b0a367f1a83f37183c654a5a7723e25a9ef8d431505503c32cd3b",
+      "title": "Rudbeckia hirta | black-eyed Susan",
+      "h1": [
+        "   Rudbeckia   hirta  "
+      ],
+      "text_file": "4fb0b34c688f0c89cdac.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/69565/antirrhinum-majus/details",
+      "key": "5a981377700fbe23e467",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/69565/antirrhinum-majus/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 216558,
+      "sha256": "f3ea9f6d5ae830a00525db2425de44478727be2dfebd998e0e8e12cc0cac27ff",
+      "title": "Antirrhinum majus | snapdragon",
+      "h1": [
+        "   Antirrhinum   majus  "
+      ],
+      "text_file": "5a981377700fbe23e467.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/70682/gerbera-jamesonii-barberton-daisy/details",
+      "key": "c8000427eba29d7a76a2",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/70682/gerbera-jamesonii/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 191008,
+      "sha256": "59a5975aab07c6aa9efaff0ca1a473353e3421bfcb917ff357fb248cef0217f1",
+      "title": "Gerbera jamesonii | Barberton daisy",
+      "h1": [
+        "   Gerbera   jamesonii  "
+      ],
+      "text_file": "c8000427eba29d7a76a2.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/7332/fritillaria/details",
+      "key": "52a4c58e78510b6e33bb",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/7332/fritillaria/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118454,
+      "sha256": "4ee060dfe521e2b2733ad53127577db8808be196fa7210965752e54f58c60d0c",
+      "title": "Fritillaria | fritillary",
+      "h1": [
+        "   Fritillaria  "
+      ],
+      "text_file": "52a4c58e78510b6e33bb.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/7756/gentiana-acaulis/details",
+      "key": "a3c19dd1f5db18537f21",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/7756/gentiana-acaulis/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 186588,
+      "sha256": "ee3a848766f166f0768a96445cd8c281eeed35a6c4f23268a65d60edd77b469d",
+      "title": "Gentiana acaulis | stemless gentian",
+      "h1": [
+        "   Gentiana   acaulis  "
+      ],
+      "text_file": "a3c19dd1f5db18537f21.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/7993/gladiolus/details",
+      "key": "3a27692f2f73daceab9c",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/7993/gladiolus/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 118836,
+      "sha256": "98a7b4733af826f3f5fcf4ec21506819fa6dde4c4f5bd2ab0c6c47128527bbb2",
+      "title": "Gladiolus | sword lily",
+      "h1": [
+        "   Gladiolus  "
+      ],
+      "text_file": "3a27692f2f73daceab9c.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/88057/euphorbia-pulcherrima/details",
+      "key": "53a82a23299760971b10",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/88057/euphorbia-pulcherrima/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 198326,
+      "sha256": "0d7309fcef6960c0992123066b668807a87eefe87e84ddea7bae9db85b35b98e",
+      "title": "Euphorbia pulcherrima | poinsettia",
+      "h1": [
+        "   Euphorbia   pulcherrima  "
+      ],
+      "text_file": "53a82a23299760971b10.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/89218/erysimum-cheiri/details",
+      "key": "ea2ccb057ee8c0d0c2f6",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/89218/erysimum-cheiri/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 224781,
+      "sha256": "2bfde449784feffa51bd3b0a751bb47274299a3e495b02ddd94e61f1ee720e7b",
+      "title": "Erysimum cheiri | common wallflower",
+      "h1": [
+        "   Erysimum   cheiri  "
+      ],
+      "text_file": "ea2ccb057ee8c0d0c2f6.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/9256/iris-germanica/details",
+      "key": "68cf834813a76af3fb6a",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/9256/iris-germanica/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 220653,
+      "sha256": "34b3679f5e62f51217ba2caf7c8151cd0d5eba57be6c0c4697ccbe6a8cf59afb",
+      "title": "Iris germanica | bearded iris",
+      "h1": [
+        "   Iris   germanica  "
+      ],
+      "text_file": "68cf834813a76af3fb6a.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/9334/iris-pseudacorus/details",
+      "key": "f53087bb3a0bdd80cbaf",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/9334/iris-pseudacorus/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 236075,
+      "sha256": "5bcf9f2839fa051483afc71ac2a71821c9288188ec56c83d83cc1af9f34f86f0",
+      "title": "Iris pseudacorus | yellow iris",
+      "h1": [
+        "   Iris   pseudacorus  "
+      ],
+      "text_file": "f53087bb3a0bdd80cbaf.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/94126/plumeria-rubra/details",
+      "key": "08e00b1fceb855254f3b",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/94126/plumeria-rubra/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 182180,
+      "sha256": "da557fefe6118d6696f8b0a5f6fbaab7c2517457fe73b214882d51852068cb7e",
+      "title": "Plumeria rubra | frangipani",
+      "h1": [
+        "   Plumeria   rubra  "
+      ],
+      "text_file": "08e00b1fceb855254f3b.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/96238/dahlia-bishop-of-llandaff-p/details",
+      "key": "d3fa3f8b638697871d37",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/96238/dahlia-bishop-of-llandaff-p/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 210490,
+      "sha256": "a7d7d6ce99827081dfebcf860257d38db05553f690bcafdb843976f7b8418d25",
+      "title": "Dahlia 'Bishop of Llandaff' (P) | dahlia 'Bishop of Llandaff'",
+      "h1": [
+        "   Dahlia  'Bishop of Llandaff' (P)  "
+      ],
+      "text_file": "d3fa3f8b638697871d37.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/99748/oenothera-speciosa/details",
+      "key": "e21bd86fbb0d3f49e289",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/99748/oenothera-speciosa/details",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 210253,
+      "sha256": "7091ddc3c61dc9ab8b8d551de8a7ab08318164acdfa345bc05b3b5fb91ae5c98",
+      "title": "Oenothera speciosa | white evening primrose",
+      "h1": [
+        "   Oenothera   speciosa  "
+      ],
+      "text_file": "e21bd86fbb0d3f49e289.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/anemone/japanese",
+      "key": "5a3ffe55136bbaae14cf",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/anemone/japanese",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 209493,
+      "sha256": "08f9dc595c0b8f70790de9e671f8193513bf0fe562541d4990407e40be51f9d4",
+      "title": "Japanese anemones / RHS Plant Guide",
+      "h1": [
+        "   Japanese anemones  "
+      ],
+      "text_file": "5a3ffe55136bbaae14cf.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/canna",
+      "key": "0b65e1cf4900441c5e30",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/canna",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 222379,
+      "sha256": "35f7e88e6ba5e668d914f1abc8d7819a0ecc1d7db5597177ac62955cc0d5465c",
+      "title": "Canna | RHS Plant Guide",
+      "h1": [
+        "   Canna  "
+      ],
+      "text_file": "0b65e1cf4900441c5e30.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/daffodils",
+      "key": "00f6177d8d9c8eb80f02",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/daffodils",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 227946,
+      "sha256": "35be8f087323d85ff9ce44fcde3450e895a0c5876b9da36d0d268a2c411174ba",
+      "title": "Daffodils (Narcissus) / RHS Plant Guide",
+      "h1": [
+        "   Daffodils  "
+      ],
+      "text_file": "00f6177d8d9c8eb80f02.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/dahlia/growing-guide",
+      "key": "7f0721334e70bebd7e82",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/dahlia/growing-guide",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 218228,
+      "sha256": "7166c5224aa9c6b72476960dca37e47340edc102f5a13eb1efa4b7ac6007a0b0",
+      "title": "How to grow dahlias / RHS Growing Guide",
+      "h1": [
+        "   How to grow dahlias  "
+      ],
+      "text_file": "7f0721334e70bebd7e82.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/geranium",
+      "key": "b7a61338d687849a225c",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/geranium",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 353182,
+      "sha256": "0d66561280daeff9cdc37bafd131555faeaf3120860e50586793bbbcac018752",
+      "title": "Introducing geraniums / RHS Plant Guide",
+      "h1": [
+        "   Geranium  "
+      ],
+      "text_file": "b7a61338d687849a225c.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/lavatera",
+      "key": "13492fd513d437d8efd9",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/lavatera",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 183724,
+      "sha256": "3bafb0613c66265a811eb4392a77785e618c9373cd0f2609d5747bb85de386b6",
+      "title": "Lavatera / RHS Plant Guide",
+      "h1": [
+        "   Lavatera  "
+      ],
+      "text_file": "13492fd513d437d8efd9.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/pelargonium",
+      "key": "ac5027c0e3b1c06295d0",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/pelargonium",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 224451,
+      "sha256": "beebd94d0232dd70a46f92f1a74f46262106a12858f55a2cc7ee3574220dc5a5",
+      "title": "Pelargonium / RHS Plant Guide",
+      "h1": [
+        "   Pelargonium  "
+      ],
+      "text_file": "ac5027c0e3b1c06295d0.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/primula",
+      "key": "73df098c7be5303e2d73",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/primula",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 244887,
+      "sha256": "2be045072b9d9bd7c386665e0ed5a715c4ea2b8a9db508db19746bd110d72fcc",
+      "title": "Primula / RHS Plant Guide",
+      "h1": [
+        "   Primula  "
+      ],
+      "text_file": "73df098c7be5303e2d73.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/rhododendron",
+      "key": "f683ca0aee7680620114",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/rhododendron",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 160289,
+      "sha256": "0b87fd590c8b5bc5d03e934d1ff58da75e701636538e96dce33cac5056d555f0",
+      "title": "Rhododendron / RHS Plant Guide",
+      "h1": [
+        "   Rhododendron  "
+      ],
+      "text_file": "f683ca0aee7680620114.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/roses",
+      "key": "9fb2983ddc0fd1db0417",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/plants/roses",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 232072,
+      "sha256": "f1a474bf4f603b80375d73d41d2c98e1588682b85efdf40ec51740e9ace3f957",
+      "title": "Roses (Rosa) / RHS Plant Guide",
+      "h1": [
+        "   Roses  "
+      ],
+      "text_file": "9fb2983ddc0fd1db0417.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "key": "d568131cee5526f5a8bb",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 169685,
+      "sha256": "523597c857b62511d30ea6448e1a67361f74e12085320a72aac6c1c0fd849083",
+      "title": "Potentially harmful garden plants | RHS Advice",
+      "h1": [
+        "   Potentially harmful garden plants  "
+      ],
+      "text_file": "d568131cee5526f5a8bb.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/prevention-protection/rabbit-resistant-plants",
+      "key": "8a4b3fbcc22b7e7e4292",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/prevention-protection/rabbit-resistant-plants",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 159576,
+      "sha256": "d7604ad897d4d83058f9dd0bfa1244d7f973ad72e0e1b33c98d34ee00bc98a52",
+      "title": "Rabbit-resistant plants | RHS Advice",
+      "h1": [
+        "   Rabbit-resistant plants  "
+      ],
+      "text_file": "8a4b3fbcc22b7e7e4292.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.rhs.org.uk/science/pdf/conservation-and-biodiversity/wildlife/plants-for-pollinators-garden-plants.pdf",
+      "key": "bcd28f98d53471cfeb1a",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.rhs.org.uk/science/pdf/conservation-and-biodiversity/wildlife/plants-for-pollinators-garden-plants.pdf",
+      "content_type": "application/pdf",
+      "bytes": 247866,
+      "sha256": "685f6c20eaafe2a5a1a0b617059ec2738047257187e0cccce7d5177230aadd60",
+      "kind": "PDF",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.tensorflow.org/datasets/catalog/oxford_flowers102",
+      "key": "1bb264347c4427ffdd6f",
+      "semantic_status": "not_determined_by_HTTP",
+      "http_status": 200,
+      "final_url": "https://www.tensorflow.org/datasets/catalog/oxford_flowers102",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 301891,
+      "sha256": "9965e117c694e9f85fca7a19fc552671fd51da02bae1801eb798f8d532bbc041",
+      "title": "oxford_flowers102  |  TensorFlow Datasets",
+      "h1": [
+        "\n      oxford_flowers102 \n\n    \n    \n       \n    \n\n     \n      \n      Stay organized with collections\n     \n     \n      \n      Save and categorize content based on your preferences.\n     \n   \n     \n  \n      \n    "
+      ],
+      "text_file": "1bb264347c4427ffdd6f.txt",
+      "status": "retrieved"
+    },
+    {
+      "url": "https://www.thuvienlamdong.org.vn/Files/Books/60422.pdf",
+      "key": "186ae5806904088d26d2",
+      "semantic_status": "not_determined_by_HTTP",
+      "status": "failed",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.thuvienlamdong.org.vn'. (_ssl.c:1010)>"
+    }
+  ],
+  "seconds": 12.30689263343811,
+  "parser_correction": "Trim semicolon separators from visible bibliography URLs; never count parsing artifacts as dead document hyperlinks. Cached valid URL responses reused.",
+  "limitation": "HTTP status, page title and extracted text inventory only; it does not establish that a source supports a taxon or Vietnamese name."
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "M2_A1_FT3_seed42",
+  "seed": 42,
+  "model_sha256": "dbf1a10e33121aa134be0121b00bb62f4996b56bf2c0152fb6c9c07d42a2be9a",
+  "calibration_split": "validation",
+  "n_calibration": 819,
+  "quantile_method": "linear",
+  "warning_comparison": "<",
+  "selected_rule": "combined",
+  "selection_basis": "Combined rule requested in GVHD algorithm 5.1; not selected by Test performance",
+  "rules": {
+    "msp": {
+      "msp": 0.8022938370704651
+    },
+    "energy": {
+      "energy": 3.501823663711548
+    },
+    "combined": {
+      "msp": 0.6549281477928162,
+      "energy": 2.038614273071289
+    }
+  }
+}

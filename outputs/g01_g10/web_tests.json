@@ -1,0 +1,295 @@
+{
+  "cases": [
+    {
+      "id": "TC01",
+      "status": 200,
+      "expected_status": 200,
+      "passed": true,
+      "note": "source image_08125.jpg",
+      "warning": false
+    },
+    {
+      "id": "TC02",
+      "status": 200,
+      "expected_status": 200,
+      "passed": true,
+      "note": "PNG converted from the same decoded image",
+      "warning": false
+    },
+    {
+      "id": "TC03",
+      "status": 200,
+      "expected_status": 200,
+      "passed": true,
+      "note": "EXIF vs manually rotated decoded pixels; delta=0.0",
+      "warning": false
+    },
+    {
+      "id": "TC04",
+      "status": 200,
+      "expected_status": 200,
+      "passed": true,
+      "note": "RGBA alpha=180 composited on white",
+      "warning": false
+    },
+    {
+      "id": "TC05",
+      "status": 200,
+      "expected_status": 200,
+      "passed": true,
+      "note": "grayscale replicated to RGB",
+      "warning": true
+    },
+    {
+      "id": "TC06",
+      "status": 200,
+      "expected_status": 200,
+      "passed": true,
+      "note": "zinnia_002.jpg",
+      "warning": true
+    },
+    {
+      "id": "TC07",
+      "status": 200,
+      "expected_status": 200,
+      "passed": true,
+      "note": "airplane_001.png",
+      "warning": true
+    },
+    {
+      "id": "TC08",
+      "status": 422,
+      "expected_status": 422,
+      "passed": true,
+      "note": "",
+      "warning": null
+    },
+    {
+      "id": "TC09",
+      "status": 400,
+      "expected_status": 400,
+      "passed": true,
+      "note": "",
+      "warning": null
+    },
+    {
+      "id": "TC10",
+      "status": 400,
+      "expected_status": 400,
+      "passed": true,
+      "note": "",
+      "warning": null
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "consistency": {
+    "images": 30,
+    "top5_matches": 30,
+    "max_top5_score_delta": 2.86102294921875e-06,
+    "all_102_softmax_max_delta": 2.562999725341797e-06,
+    "details": [
+      {
+        "image": "image_00003.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 1.0231815394945443e-12
+      },
+      {
+        "image": "image_00039.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 1.6152625903487206e-09
+      },
+      {
+        "image": "image_00074.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 3.9472070056945086e-10
+      },
+      {
+        "image": "image_00126.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 3.46451997756958e-07
+      },
+      {
+        "image": "image_00161.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 8.640199666842818e-11
+      },
+      {
+        "image": "image_00194.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 1.280568540096283e-09
+      },
+      {
+        "image": "image_00270.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 5.547917680814862e-11
+      },
+      {
+        "image": "image_00350.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 2.398081733190338e-14
+      },
+      {
+        "image": "image_00387.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 5.6843418860808015e-12
+      },
+      {
+        "image": "image_06982.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 1.341104507446289e-06
+      },
+      {
+        "image": "image_00204.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 2.175569534301758e-06
+      },
+      {
+        "image": "image_06177.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 1.7285346984863281e-06
+      },
+      {
+        "image": "image_00316.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 2.86102294921875e-06
+      },
+      {
+        "image": "image_07273.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 1.3317912817001343e-07
+      },
+      {
+        "image": "image_00821.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 7.152557373046875e-07
+      },
+      {
+        "image": "image_01101.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 1.1920928955078125e-06
+      },
+      {
+        "image": "image_01355.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 8.717179298400879e-07
+      },
+      {
+        "image": "image_07460.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 1.5497207641601562e-06
+      },
+      {
+        "image": "image_08125.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 3.2741809263825417e-11
+      },
+      {
+        "image": "image_06817.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 7.566995918750763e-10
+      },
+      {
+        "image": "image_04103.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 1.0913936421275139e-09
+      },
+      {
+        "image": "image_02510.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 2.384185791015625e-07
+      },
+      {
+        "image": "image_00334.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 6.2282197177410126e-09
+      },
+      {
+        "image": "image_01534.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 3.0127011996228248e-12
+      },
+      {
+        "image": "image_01549.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 5.929905455559492e-10
+      },
+      {
+        "image": "image_03443.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 1.1920928955078125e-07
+      },
+      {
+        "image": "image_08050.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 2.3245811462402344e-06
+      },
+      {
+        "image": "image_04334.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 2.4796463549137115e-08
+      },
+      {
+        "image": "image_04990.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 1.3233858453531866e-13
+      },
+      {
+        "image": "image_03740.jpg",
+        "top5_match": true,
+        "max_top5_score_delta": 5.893525667488575e-10
+      }
+    ]
+  },
+  "benchmark": {
+    "warmup": 10,
+    "requests": 100,
+    "ms": {
+      "http_loopback_ms": {
+        "mean": 67.0799189992249,
+        "median": 64.26394986920059,
+        "p95": 90.03529022447763
+      },
+      "decode": {
+        "mean": 6.354938982985914,
+        "median": 5.86529984138906,
+        "p95": 9.991615149192512
+      },
+      "inference": {
+        "mean": 38.36778201162815,
+        "median": 36.405849969014525,
+        "p95": 45.47231507021934
+      },
+      "postprocess": {
+        "mean": 2.0745620038360357,
+        "median": 2.005849964916706,
+        "p95": 3.264469956047833
+      },
+      "preprocess": {
+        "mean": 10.49768200609833,
+        "median": 9.741549845784903,
+        "p95": 14.01190492324531
+      },
+      "receive": {
+        "mean": 2.6686959993094206,
+        "median": 1.8679501954466105,
+        "p95": 7.8509650193154705
+      },
+      "server_total": {
+        "mean": 59.988910015672445,
+        "median": 57.85574996843934,
+        "p95": 75.20622978918253
+      }
+    }
+  },
+  "environment": {
+    "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+    "tensorflow": "2.21.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "logical_cpu_count": 8,
+    "tf_inter_threads": 0,
+    "tf_intra_threads": 0,
+    "note": "thread values 0 mean TensorFlow runtime default; HTTP measured on loopback, not browser or remote network"
+  }
+}

@@ -1,0 +1,693 @@
+{
+  "changes": [
+    {
+      "type": "body_text",
+      "G": "G14",
+      "location": "§3.2.2, trước danh sách số ảnh từng lớp",
+      "before": "Sau khi loại ba ảnh Test, số ảnh còn lại được thống kê theo class_id (chỉ số đầu ra 0–101, ánh xạ tại Phụ lục A). Mỗi dòng dưới đây liệt kê các lớp có cùng số ảnh.",
+      "after": "Trong phép đánh giá bổ sung, nhóm bỏ qua ba mã ảnh Test 1676, 4737 và 5191 đã xác định qua rà dHash; bộ Test gốc gồm 819 ảnh vẫn được giữ nguyên. Đối chiếu manifest và bộ chia đã lưu xác nhận tập đánh giá bổ sung có 816 ảnh, còn đủ 102 class_id. Phân bố dưới đây được thống kê theo class_id (chỉ số đầu ra 0–101, ánh xạ tại Phụ lục A); mỗi dòng liệt kê các lớp có cùng số ảnh.",
+      "evidence": "g14_verification.json; g14_class_counts.csv"
+    },
+    {
+      "type": "red_removed",
+      "G": "G14",
+      "text": "– CM5 – Rò rỉ do ảnh gần trùng. Oxford 102 Flowers có nhiều ảnh chụp liên tiếp cùng một cây; chia ngẫu nhiên 80/10/10 dễ đưa các ảnh gần trùng vào cả Train và Test, làm Accuracy lạc quan. Dùng dHash 64 bit và khoảng cách Hamming (3.1) để rà, báo cáo số cặp nghi trùng và Accuracy trên Test sau khi loại các ảnh đó (không cần huấn luyện lại).",
+      "reason": "All mandatory G14 components now documented, including 102 class counts."
+    },
+    {
+      "type": "red_restored",
+      "G": "G13",
+      "text": "– CM4 – Kết quả M1 cần được kiểm tra. EfficientNet-B0 học từ đầu (M1) đạt 97,80% ở seed 42, cao hơn M2 pretrained cùng seed (96,46%); trong khi M1 seed 62 chỉ đạt 89,99% và lại dùng quy tắc dừng sớm khác hai seed còn lại. Học từ đầu trên khoảng 6.500 ảnh mà vượt mô hình pretrained là bất thường, các em cần: (i) xác nhận M1 thực sự dùng weights=None; (ii) rà ảnh trùng/gần trùng giữa Train và Test (CM5); (iii) bổ sung McNemar M2–M1 theo từng seed; (iv) nếu kịp, chạy lại M1 seed 62 với cùng quy tắc dừng (khoảng 1–2 giờ GPU), nếu không kịp thì ghi chú rõ dưới Bảng 4.4. Phần thảo luận không nên kết luận M2 “vượt trội” M1, chỉ nên nói M2 ổn định hơn.",
+      "reason": "Keep exact mixed mandatory/optional comment; mandatory checks inherited, optional M1 seed62 rerun deferred."
+    }
+  ],
+  "reference_changes": [
+    {
+      "number": 1,
+      "before": "[1] J. Wäldchen và P. Mäder, “Plant Species Identification Using Computer Vision Techniques: A Systematic Literature Review,” Archives of Computational Methods in Engineering, tập 25, số 2, pp. 507–543, 2018. https://doi.org/10.1007/s11831-016-9206-z",
+      "after": "[1] J. Wäldchen and P. Mäder, “Plant Species Identification Using Computer Vision Techniques: A Systematic Literature Review,” Archives of Computational Methods in Engineering, vol. 25, no. 2, pp. 507–543, 2018. [Online]. Available: https://doi.org/10.1007/s11831-016-9206-z.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 2,
+      "before": "[2] Pl@ntNet, “trang giới thiệu ứng dụng”. Truy cập 10/10/2026. https://plantnet.org/en/",
+      "after": "[2] Pl@ntNet, “trang giới thiệu ứng dụng”. [Online]. Available: https://plantnet.org/en/. [Accessed: 10/10/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 3,
+      "before": "[3] PictureThis, “trang giới thiệu ứng dụng”. Truy cập 10/10/2026. https://www.picturethisai.com/",
+      "after": "[3] PictureThis, “trang giới thiệu ứng dụng”. [Online]. Available: https://www.picturethisai.com/. [Accessed: 10/10/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 4,
+      "before": "[4] Google, “Google Lens”. Truy cập 10/10/2026. https://search.google/ways-to-search/lens/",
+      "after": "[4] Google, “Google Lens”. [Online]. Available: https://search.google/ways-to-search/lens/. [Accessed: 10/10/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 5,
+      "before": "[5] iNaturalist, “About”. Truy cập 10/10/2026. https://www.inaturalist.org/pages/about",
+      "after": "[5] iNaturalist, “About”. [Online]. Available: https://www.inaturalist.org/pages/about. [Accessed: 10/10/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 6,
+      "before": "[6] Trần Xuân Quý, Vũ Đình Hải, “Development of a CNN-Based Application for Identifying Common Flower Species in Vietnam,” ATAC 2024, tr. 47–52. ISBN 978-604-67-3280-8, 2024. https://atac2024.aiotlab.vn/Publish-ATAC-Proceedings-ISBN-978-604-67-3280-8.pdf",
+      "after": "[6] X. Q. Trần and Đ. H. Vũ, “Development of a CNN-Based Application for Identifying Common Flower Species in Vietnam,” ATAC 2024, pp. 47–52. ISBN 978-604-67-3280-8, 2024. [Online]. Available: https://atac2024.aiotlab.vn/Publish-ATAC-Proceedings-ISBN-978-604-67-3280-8.pdf.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 7,
+      "before": "[7] Nguyễn Đức Tấn, Thái Thuận Thương, “Nhận dạng một số loại cây thuốc bằng mô hình Convolutional Neural Network (CNN) trên ứng dụng di động,” Tạp chí Khoa học Đại học Cần Thơ, tập 61, số 2, tr. 80–89, 2025. https://doi.org/10.22144/ctujos.2025.048",
+      "after": "[7] Đ. T. Nguyễn and T. T. Thái, “Nhận dạng một số loại cây thuốc bằng mô hình Convolutional Neural Network (CNN) trên ứng dụng di động,” Tạp chí Khoa học Đại học Cần Thơ, vol. 61, no. 2, pp. 80–89, 2025. [Online]. Available: https://doi.org/10.22144/ctujos.2025.048.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 8,
+      "before": "[8] Visual Geometry Group, University of Oxford, “102 Category Flower Dataset”, dữ liệu trực tuyến. Truy cập 10/10/2026. https://www.robots.ox.ac.uk/~vgg/data/flowers/102/",
+      "after": "[8] Visual Geometry Group, University of Oxford, “102 Category Flower Dataset,” dữ liệu trực tuyến. [Online]. Available: https://www.robots.ox.ac.uk/~vgg/data/flowers/102/. [Accessed: 10/10/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 9,
+      "before": "[9] M. Tan và Q. V. Le, “EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks,” Proceedings of the 36th International Conference on Machine Learning, tập 97, pp. 6105–6114, 2019. https://proceedings.mlr.press/v97/tan19a.html",
+      "after": "[9] M. Tan and Q. V. Le, “EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks,” Proceedings of the 36th International Conference on Machine Learning, vol. 97, pp. 6105–6114, 2019. [Online]. Available: https://proceedings.mlr.press/v97/tan19a.html.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 10,
+      "before": "[10] M.-E. Nilsback và A. Zisserman, “Automated Flower Classification over a Large Number of Classes,” Sixth Indian Conference on Computer Vision, Graphics & Image Processing, pp. 722–729, 2008. https://doi.org/10.1109/ICVGIP.2008.47",
+      "after": "[10] M.-E. Nilsback and A. Zisserman, “Automated Flower Classification over a Large Number of Classes,” Sixth Indian Conference on Computer Vision, Graphics & Image Processing, pp. 722–729, 2008. [Online]. Available: https://doi.org/10.1109/ICVGIP.2008.47.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 11,
+      "before": "[11] M. Cıbuk, U. Budak, Y. Guo, M. C. Ince và A. Sengur, “Efficient deep features selections and classification for flower species recognition,” Measurement, tập 137, pp. 7–13, 2019. https://doi.org/10.1016/j.measurement.2019.01.041",
+      "after": "[11] M. Cıbuk, U. Budak, Y. Guo, M. C. Ince and A. Sengur, “Efficient deep features selections and classification for flower species recognition,” Measurement, vol. 137, pp. 7–13, 2019. [Online]. Available: https://doi.org/10.1016/j.measurement.2019.01.041.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 12,
+      "before": "[12] H. Hiary, H. Saadeh, M. Saadeh và M. Yaqub, “Flower classification using deep convolutional neural networks,” IET Computer Vision, tập 12, số 6, pp. 855–862, 2018. https://doi.org/10.1049/iet-cvi.2017.0155",
+      "after": "[12] H. Hiary, H. Saadeh, M. Saadeh and M. Yaqub, “Flower classification using deep convolutional neural networks,” IET Computer Vision, vol. 12, no. 6, pp. 855–862, 2018. [Online]. Available: https://doi.org/10.1049/iet-cvi.2017.0155.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 13,
+      "before": "[13] M. Zhang, H. Su và J. Wen, “Classification of flower image based on attention mechanism and multi-loss attention network,” Computer Communications, tập 179, pp. 307–317, 2021. https://doi.org/10.1016/j.comcom.2021.09.001",
+      "after": "[13] M. Zhang, H. Su and J. Wen, “Classification of flower image based on attention mechanism and multi-loss attention network,” Computer Communications, vol. 179, pp. 307–317, 2021. [Online]. Available: https://doi.org/10.1016/j.comcom.2021.09.001.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 14,
+      "before": "[14] J. A. Campos-Leal, I. F. Vega-Lopez, J. R. Lopez-Arellano, J. Cervantes-Canales và A. Yee-Rendon, “Analysis of the EfficientNet architectures for flower classification,” Telematics and Computing, CCIS 2250, pp. 105–115, 2024. https://doi.org/10.1007/978-3-031-77293-1_9",
+      "after": "[14] J. A. Campos-Leal, I. F. Vega-Lopez, J. R. Lopez-Arellano, J. Cervantes-Canales and A. Yee-Rendon, “Analysis of the EfficientNet architectures for flower classification,” Telematics and Computing, CCIS 2250, pp. 105–115, 2024. [Online]. Available: https://doi.org/10.1007/978-3-031-77293-1_9.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 15,
+      "before": "[15] L. Jia, H. Zhai, X. Yuan, Y. Jiang và J. Ding, “A Parallel Convolution and Decision Fusion-Based Flower Classification Method,” Mathematics, tập 10, số 15, bài 2767, 2022. https://doi.org/10.3390/math10152767",
+      "after": "[15] L. Jia, H. Zhai, X. Yuan, Y. Jiang and J. Ding, “A Parallel Convolution and Decision Fusion-Based Flower Classification Method,” Mathematics, vol. 10, no. 15, bài 2767, 2022. [Online]. Available: https://doi.org/10.3390/math10152767.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 16,
+      "before": "[16] A. I. Firdaus, D. O. Djoas, R. D. Saputra, I. Anggraeny và H. A. Ningsih, “Klasifikasi Jenis Bunga Menggunakan Algoritma Convolutional Neural Network (CNN),” Elkom: Jurnal Elektronika dan Komputer, tập 18, số 2, pp. 394–404, 2026. https://doi.org/10.51903/elkom.v18i2.3238",
+      "after": "[16] A. I. Firdaus, D. O. Djoas, R. D. Saputra, I. Anggraeny and H. A. Ningsih, “Klasifikasi Jenis Bunga Menggunakan Algoritma Convolutional Neural Network (CNN),” Elkom: Jurnal Elektronika dan Komputer, vol. 18, no. 2, pp. 394–404, 2026. [Online]. Available: https://doi.org/10.51903/elkom.v18i2.3238. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 17,
+      "before": "[17] TensorFlow Datasets, “oxford_flowers102”. Truy cập 15/11/2026. https://www.tensorflow.org/datasets/catalog/oxford_flowers102",
+      "after": "[17] TensorFlow Datasets, “oxford_flowers102”. [Online]. Available: https://www.tensorflow.org/datasets/catalog/oxford_flowers102. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 18,
+      "before": "[18] G. Rajkomar và S. Pudaruth, “A Mobile App for the Identification of Flowers Using Deep Learning,” International Journal of Advanced Computer Science and Applications, tập 14, số 5, pp. 76–102, 2023. https://doi.org/10.14569/IJACSA.2023.0140508",
+      "after": "[18] G. Rajkomar and S. Pudaruth, “A Mobile App for the Identification of Flowers Using Deep Learning,” International Journal of Advanced Computer Science and Applications, vol. 14, no. 5, pp. 76–102, 2023. [Online]. Available: https://doi.org/10.14569/IJACSA.2023.0140508. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 19,
+      "before": "[19] I. Goodfellow, Y. Bengio và A. Courville, “Deep Learning”, MIT Press, Cambridge, Massachusetts, 2016. https://www.deeplearningbook.org/",
+      "after": "[19] I. Goodfellow, Y. Bengio and A. Courville, “Deep Learning,” MIT Press, Cambridge, Massachusetts, 2016. [Online]. Available: https://www.deeplearningbook.org/.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 20,
+      "before": "[20] D. Hendrycks và K. Gimpel, “A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks,” International Conference on Learning Representations, 2017. https://arxiv.org/abs/1610.02136",
+      "after": "[20] D. Hendrycks and K. Gimpel, “A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks,” International Conference on Learning Representations, 2017. [Online]. Available: https://arxiv.org/abs/1610.02136.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 21,
+      "before": "[21] S. Ioffe và C. Szegedy, “Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,” Proceedings of the 32nd International Conference on Machine Learning, tập 37, pp. 448–456, 2015. https://proceedings.mlr.press/v37/ioffe15.html",
+      "after": "[21] S. Ioffe and C. Szegedy, “Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,” Proceedings of the 32nd International Conference on Machine Learning, vol. 37, pp. 448–456, 2015. [Online]. Available: https://proceedings.mlr.press/v37/ioffe15.html.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 22,
+      "before": "[22] Keras, “Transfer learning & fine-tuning”, tài liệu trực tuyến. Truy cập 08/11/2026. https://keras.io/guides/transfer_learning/",
+      "after": "[22] Keras, “Transfer learning & fine-tuning,” tài liệu trực tuyến. [Online]. Available: https://keras.io/guides/transfer_learning/. [Accessed: 08/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 23,
+      "before": "[23] N. Srivastava, G. Hinton, A. Krizhevsky, I. Sutskever và R. Salakhutdinov, “Dropout: A Simple Way to Prevent Neural Networks from Overfitting,” Journal of Machine Learning Research, tập 15, số 56, pp. 1929–1958, 2014. https://jmlr.org/papers/v15/srivastava14a.html",
+      "after": "[23] N. Srivastava, G. Hinton, A. Krizhevsky, I. Sutskever and R. Salakhutdinov, “Dropout: A Simple Way to Prevent Neural Networks from Overfitting,” Journal of Machine Learning Research, vol. 15, no. 56, pp. 1929–1958, 2014. [Online]. Available: https://jmlr.org/papers/v15/srivastava14a.html.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 24,
+      "before": "[24] Keras, “Probabilistic losses”, tài liệu API, mục SparseCategoricalCrossentropy. Truy cập 08/11/2026. https://keras.io/api/losses/probabilistic_losses/",
+      "after": "[24] Keras, “Probabilistic losses,” tài liệu API, mục SparseCategoricalCrossentropy. [Online]. Available: https://keras.io/api/losses/probabilistic_losses/. [Accessed: 08/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 25,
+      "before": "[25] D. P. Kingma và J. Ba, “Adam: A Method for Stochastic Optimization,” International Conference on Learning Representations, 2015. https://arxiv.org/abs/1412.6980",
+      "after": "[25] D. P. Kingma and J. Ba, “Adam: A Method for Stochastic Optimization,” International Conference on Learning Representations, 2015. [Online]. Available: https://arxiv.org/abs/1412.6980.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 26,
+      "before": "[26] I. Loshchilov và F. Hutter, “Decoupled Weight Decay Regularization,” International Conference on Learning Representations, 2019. https://openreview.net/forum?id=Bkg6RiCqY7",
+      "after": "[26] I. Loshchilov and F. Hutter, “Decoupled Weight Decay Regularization,” International Conference on Learning Representations, 2019. [Online]. Available: https://openreview.net/forum?id=Bkg6RiCqY7.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 27,
+      "before": "[27] Keras, “EfficientNet models”, tài liệu API. Truy cập 08/11/2026. https://keras.io/api/applications/efficientnet/efficientnet_models/",
+      "after": "[27] Keras, “EfficientNet models,” tài liệu API. [Online]. Available: https://keras.io/api/applications/efficientnet/efficientnet_models/. [Accessed: 08/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 28,
+      "before": "[28] Keras, “MobileNet preprocessing utilities”, tài liệu API, mục MobileNetV2 preprocess_input. Truy cập 08/11/2026. https://keras.io/api/applications/mobilenet/mobilenet_preprocessing/",
+      "after": "[28] Keras, “MobileNet preprocessing utilities,” tài liệu API, mục MobileNetV2 preprocess_input. [Online]. Available: https://keras.io/api/applications/mobilenet/mobilenet_preprocessing/. [Accessed: 08/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 29,
+      "before": "[29] C. Shorten và T. M. Khoshgoftaar, “A survey on Image Data Augmentation for Deep Learning,” Journal of Big Data, tập 6, bài 60, 2019. https://doi.org/10.1186/s40537-019-0197-0",
+      "after": "[29] C. Shorten and T. M. Khoshgoftaar, “A survey on Image Data Augmentation for Deep Learning,” Journal of Big Data, vol. 6, bài 60, 2019. [Online]. Available: https://doi.org/10.1186/s40537-019-0197-0.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 30,
+      "before": "[30] H. Zhang, M. Cisse, Y. N. Dauphin và D. Lopez-Paz, “mixup: Beyond Empirical Risk Minimization,” ICLR, 2018. https://openreview.net/forum?id=r1Ddp1-Rb",
+      "after": "[30] H. Zhang, M. Cisse, Y. N. Dauphin and D. Lopez-Paz, “mixup: Beyond Empirical Risk Minimization,” ICLR, 2018. [Online]. Available: https://openreview.net/forum?id=r1Ddp1-Rb.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 31,
+      "before": "[31] S. J. Pan và Q. Yang, “A survey on transfer learning,” IEEE Transactions on Knowledge and Data Engineering, tập 22, số 10, pp. 1345–1359, 2010. https://doi.org/10.1109/TKDE.2009.191",
+      "after": "[31] S. J. Pan and Q. Yang, “A survey on transfer learning,” IEEE Transactions on Knowledge and Data Engineering, vol. 22, no. 10, pp. 1345–1359, 2010. [Online]. Available: https://doi.org/10.1109/TKDE.2009.191.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 32,
+      "before": "[32] A. S. Razavian, H. Azizpour, J. Sullivan và S. Carlsson, “CNN Features Off-the-Shelf: An Astounding Baseline for Recognition,” IEEE CVPR Workshops, 2014. https://openaccess.thecvf.com/content_cvpr_workshops_2014/W15/html/Razavian_CNN_Features_Off-the-Shelf_2014_CVPR_paper.html",
+      "after": "[32] A. S. Razavian, H. Azizpour, J. Sullivan and S. Carlsson, “CNN Features Off-the-Shelf: An Astounding Baseline for Recognition,” IEEE CVPR Workshops, 2014. [Online]. Available: https://openaccess.thecvf.com/content_cvpr_workshops_2014/W15/html/Razavian_CNN_Features_Off-the-Shelf_2014_CVPR_paper.html.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 33,
+      "before": "[33] S. Kornblith, J. Shlens và Q. V. Le, “Do better ImageNet models transfer better?,” Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 2661–2671, 2019. https://doi.org/10.1109/CVPR.2019.00277",
+      "after": "[33] S. Kornblith, J. Shlens and Q. V. Le, “Do better ImageNet models transfer better?,” Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 2661–2671, 2019. [Online]. Available: https://doi.org/10.1109/CVPR.2019.00277.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 34,
+      "before": "[34] M. Tan và Q. V. Le, “EfficientNetV2: Smaller Models and Faster Training,” ICML, PMLR 139, pp. 10096–10106, 2021. https://proceedings.mlr.press/v139/tan21a.html",
+      "after": "[34] M. Tan and Q. V. Le, “EfficientNetV2: Smaller Models and Faster Training,” ICML, PMLR 139, pp. 10096–10106, 2021. [Online]. Available: https://proceedings.mlr.press/v139/tan21a.html.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 35,
+      "before": "[35] Z. Liu, H. Mao, C.-Y. Wu, C. Feichtenhofer, T. Darrell và S. Xie, “A ConvNet for the 2020s,” IEEE/CVF CVPR, pp. 11976–11986, 2022. https://openaccess.thecvf.com/content/CVPR2022/html/Liu_A_ConvNet_for_the_2020s_CVPR_2022_paper.html",
+      "after": "[35] Z. Liu, H. Mao, C.-Y. Wu, C. Feichtenhofer, T. Darrell and S. Xie, “A ConvNet for the 2020s,” IEEE/CVF CVPR, pp. 11976–11986, 2022. [Online]. Available: https://openaccess.thecvf.com/content/CVPR2022/html/Liu_A_ConvNet_for_the_2020s_CVPR_2022_paper.html.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 36,
+      "before": "[36] A. Dosovitskiy và cộng sự, “An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,” ICLR, 2021. https://openreview.net/forum?id=YicbFdNTTy",
+      "after": "[36] A. Dosovitskiy et al., “An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,” ICLR, 2021. [Online]. Available: https://openreview.net/forum?id=YicbFdNTTy.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 37,
+      "before": "[37] A. Howard và cộng sự, “Searching for MobileNetV3,” IEEE/CVF ICCV, pp. 1314–1324, 2019. https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html",
+      "after": "[37] A. Howard et al., “Searching for MobileNetV3,” IEEE/CVF ICCV, pp. 1314–1324, 2019. [Online]. Available: https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 38,
+      "before": "[38] M. Sandler, A. Howard, M. Zhu, A. Zhmoginov và L.-C. Chen, “MobileNetV2: Inverted Residuals and Linear Bottlenecks,” IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 4510–4520, 2018. https://doi.org/10.1109/CVPR.2018.00474",
+      "after": "[38] M. Sandler, A. Howard, M. Zhu, A. Zhmoginov and L.-C. Chen, “MobileNetV2: Inverted Residuals and Linear Bottlenecks,” IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 4510–4520, 2018. [Online]. Available: https://doi.org/10.1109/CVPR.2018.00474.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 39,
+      "before": "[39] J. Hu, L. Shen và G. Sun, “Squeeze-and-Excitation Networks,” IEEE/CVF CVPR, pp. 7132–7141, 2018. https://doi.org/10.1109/CVPR.2018.00745",
+      "after": "[39] J. Hu, L. Shen and G. Sun, “Squeeze-and-Excitation Networks,” IEEE/CVF CVPR, pp. 7132–7141, 2018. [Online]. Available: https://doi.org/10.1109/CVPR.2018.00745.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 40,
+      "before": "[40] Scikit-learn developers, “Metrics and scoring: quantifying the quality of predictions”, tài liệu trực tuyến. Truy cập 08/11/2026. https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "after": "[40] Scikit-learn developers, “Metrics and scoring: quantifying the quality of predictions,” tài liệu trực tuyến. [Online]. Available: https://scikit-learn.org/stable/modules/model_evaluation.html. [Accessed: 08/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 41,
+      "before": "[41] R. R. Selvaraju, M. Cogswell, A. Das, R. Vedantam, D. Parikh và D. Batra, “Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization,” IEEE International Conference on Computer Vision, pp. 618–626, 2017. https://doi.org/10.1109/ICCV.2017.74",
+      "after": "[41] R. R. Selvaraju, M. Cogswell, A. Das, R. Vedantam, D. Parikh and D. Batra, “Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization,” IEEE International Conference on Computer Vision, pp. 618–626, 2017. [Online]. Available: https://doi.org/10.1109/ICCV.2017.74.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 42,
+      "before": "[42] H. Wang, Z. Wang, M. Du, F. Yang, Z. Zhang, S. Ding, P. Mardziel và X. Hu, “Score-CAM: Score-Weighted Visual Explanations for Convolutional Neural Networks,” IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops, pp. 24–25, 2020. https://arxiv.org/abs/1910.01279",
+      "after": "[42] H. Wang, Z. Wang, M. Du, F. Yang, Z. Zhang, S. Ding, P. Mardziel and X. Hu, “Score-CAM: Score-Weighted Visual Explanations for Convolutional Neural Networks,” IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops, pp. 24–25, 2020. [Online]. Available: https://arxiv.org/abs/1910.01279.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 43,
+      "before": "[43] M.-E. Nilsback và A. Zisserman, “Delving deeper into the whorl of flower segmentation,” Image and Vision Computing, tập 28, số 6, pp. 1049–1062, 2010. https://doi.org/10.1016/j.imavis.2009.10.001",
+      "after": "[43] M.-E. Nilsback and A. Zisserman, “Delving deeper into the whorl of flower segmentation,” Image and Vision Computing, vol. 28, no. 6, pp. 1049–1062, 2010. [Online]. Available: https://doi.org/10.1016/j.imavis.2009.10.001.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 44,
+      "before": "[44] C. Guo, G. Pleiss, Y. Sun và K. Q. Weinberger, “On Calibration of Modern Neural Networks,” Proceedings of the 34th International Conference on Machine Learning, tập 70, pp. 1321–1330, 2017. https://proceedings.mlr.press/v70/guo17a.html",
+      "after": "[44] C. Guo, G. Pleiss, Y. Sun and K. Q. Weinberger, “On Calibration of Modern Neural Networks,” Proceedings of the 34th International Conference on Machine Learning, vol. 70, pp. 1321–1330, 2017. [Online]. Available: https://proceedings.mlr.press/v70/guo17a.html.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 45,
+      "before": "[45] W. Liu, X. Wang, J. Owens và Y. Li, “Energy-based Out-of-distribution Detection,” Advances in Neural Information Processing Systems, tập 33, pp. 21464–21475, 2020. https://proceedings.neurips.cc/paper_files/paper/2020/hash/f5496252609c43eb8a3d147ab9b9c006-Abstract.html",
+      "after": "[45] W. Liu, X. Wang, J. Owens and Y. Li, “Energy-based Out-of-distribution Detection,” Advances in Neural Information Processing Systems, vol. 33, pp. 21464–21475, 2020. [Online]. Available: https://proceedings.neurips.cc/paper_files/paper/2020/hash/f5496252609c43eb8a3d147ab9b9c006-Abstract.html.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 46,
+      "before": "[46] Flower, “Colored Flower Dataset”, phiên bản 2, Roboflow Universe, 2025. Truy cập 14/11/2026. https://universe.roboflow.com/flower-xj2ye/colored-flower-1ysyq",
+      "after": "[46] Flower, “Colored Flower Dataset,” phiên bản 2, Roboflow Universe, 2025. [Online]. Available: https://universe.roboflow.com/flower-xj2ye/colored-flower-1ysyq. [Accessed: 14/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 47,
+      "before": "[47] A. Krizhevsky, “Learning Multiple Layers of Features from Tiny Images”, báo cáo kỹ thuật, 2009. https://cave.cs.toronto.edu/kriz/learning-features-2009-TR.pdf",
+      "after": "[47] A. Krizhevsky, “Learning Multiple Layers of Features from Tiny Images,” báo cáo kỹ thuật, 2009. [Online]. Available: https://cave.cs.toronto.edu/kriz/learning-features-2009-TR.pdf.",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 48,
+      "before": "[48] Swaroop Kumar, “CIFAR-10 PNGs in folders”, bộ dữ liệu trên Kaggle. Truy cập 14/11/2026. https://www.kaggle.com/datasets/swaroopkml/cifar10-pngs-in-folders",
+      "after": "[48] Swaroop Kumar, “CIFAR-10 PNGs in folders,” bộ dữ liệu trên Kaggle. [Online]. Available: https://www.kaggle.com/datasets/swaroopkml/cifar10-pngs-in-folders. [Accessed: 14/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 49,
+      "before": "[49] TensorFlow Datasets, “Mã nguồn oxford_flowers102_dataset_builder.py”. Truy cập 15/11/2026. https://github.com/tensorflow/datasets/blob/master/tensorflow_datasets/datasets/oxford_flowers102/oxford_flowers102_dataset_builder.py",
+      "after": "[49] TensorFlow Datasets, “Mã nguồn oxford_flowers102_dataset_builder.py”. [Online]. Available: https://github.com/tensorflow/datasets/blob/master/tensorflow_datasets/datasets/oxford_flowers102/oxford_flowers102_dataset_builder.py. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 50,
+      "before": "[50] Missouri Botanical Garden, “Plant Finder”. Truy cập 15/11/2026. https://www.missouribotanicalgarden.org/plantfinder/plantfindersearch.aspx  Hồ sơ đối chiếu ở Phụ lục A: https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?cv=5&isprofile=0&lo=1&taxonid=283036",
+      "after": "[50] Missouri Botanical Garden, “Plant Finder”. [Online]. Available: https://www.missouribotanicalgarden.org/plantfinder/plantfindersearch.aspx; https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?cv=5&isprofile=0&lo=1&taxonid=283036. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 51,
+      "before": "[51] Royal Horticultural Society, “Plants: Find a plant”. Truy cập 15/11/2026. https://www.rhs.org.uk/plants  Hồ sơ đối chiếu ở Phụ lục A: https://www.rhs.org.uk/plants/99748/oenothera-speciosa/details",
+      "after": "[51] Royal Horticultural Society, “Plants: Find a plant”. [Online]. Available: https://www.rhs.org.uk/plants; https://www.rhs.org.uk/plants/99748/oenothera-speciosa/details. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 52,
+      "before": "[52] eFloraofIndia, “Database of Plants of Indian Subcontinent”. Truy cập 15/11/2026. https://efloraofindia.com/  Hồ sơ đối chiếu ở Phụ lục A: https://efloraofindia.com/efi/paphiopedilum-micranthum/",
+      "after": "[52] eFloraofIndia, “Database of Plants of Indian Subcontinent”. [Online]. Available: https://efloraofindia.com/; https://efloraofindia.com/efi/paphiopedilum-micranthum/. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 53,
+      "before": "[53] Viet Nam Creatures, “Paphiopedilum Pfitzer – Đẹp như đôi hài của cô Tấm thuở xưa!”. Truy cập 15/11/2026. https://vncreatures.net/9153-2/",
+      "after": "[53] Viet Nam Creatures, “Paphiopedilum Pfitzer – Đẹp như đôi hài của cô Tấm thuở xưa!”. [Online]. Available: https://vncreatures.net/9153-2/. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 54,
+      "before": "[54] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Đan Mạch”. Truy cập 15/11/2026. https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2018.04.23%20-%2016_Dan%20Mach_16.04.2018.pdf",
+      "after": "[54] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Đan Mạch”. [Online]. Available: https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2018.04.23%20-%2016_Dan%20Mach_16.04.2018.pdf. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 55,
+      "before": "[55] Nguyễn Đức Huy, Nguyễn Thị Thanh Hồng, Bùi Phương Anh, “Phát hiện và xác định virus gây bệnh khảm lá rau diếp ở một số tỉnh đồng bằng sông Hồng,” Tạp chí Khoa học Nông nghiệp Việt Nam, tập 16, số 4, tr. 291–300, 2018. Truy cập 15/11/2026. https://tapchi.vnua.edu.vn/wp-content/uploads/2018/08/T%E1%BA%A1p-ch%C3%AD-s%E1%BB%91-4.291-3002.pdf",
+      "after": "[55] Đ. H. Nguyễn, T. H. Nguyễn, and P. A. Bùi, “Phát hiện và xác định virus gây bệnh khảm lá rau diếp ở một số tỉnh đồng bằng sông Hồng,” Tạp chí Khoa học Nông nghiệp Việt Nam, vol. 16, no. 4, pp. 291–300, 2018. [Online]. Available: https://tapchi.vnua.edu.vn/wp-content/uploads/2018/08/T%E1%BA%A1p-ch%C3%AD-s%E1%BB%91-4.291-3002.pdf. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 56,
+      "before": "[56] BotanyVN, “Cơ sở dữ liệu thực vật Việt Nam”. Truy cập 15/11/2026. https://www.botanyvn.com/  Hồ sơ đối chiếu ở Phụ lục A: https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Calendula+officinalis",
+      "after": "[56] BotanyVN, “Cơ sở dữ liệu thực vật Việt Nam”. [Online]. Available: https://www.botanyvn.com/; https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Calendula+officinalis. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 57,
+      "before": "[57] National Parks Board Singapore, “Flora & Fauna Web”. Truy cập 15/11/2026. https://www.nparks.gov.sg/florafaunaweb  Hồ sơ đối chiếu ở Phụ lục A: https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5881",
+      "after": "[57] National Parks Board Singapore, “Flora & Fauna Web”. [Online]. Available: https://www.nparks.gov.sg/florafaunaweb; https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5881. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 58,
+      "before": "[58] Viện Di truyền Nông nghiệp, “Danh mục các công trình công bố trên các tạp chí năm 2009”. Truy cập 15/11/2026. https://agi.gov.vn/vi/danh-muc-bai-bao-trong-nuoc/957/danh-muc-cac-cong-trinh-cong-bo-tren-cac-tap-chi-nam-2009",
+      "after": "[58] Viện Di truyền Nông nghiệp, “Danh mục các công trình công bố trên các tạp chí năm 2009”. [Online]. Available: https://agi.gov.vn/vi/danh-muc-bai-bao-trong-nuoc/957/danh-muc-cac-cong-trinh-cong-bo-tren-cac-tap-chi-nam-2009. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 59,
+      "before": "[59] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Nhật Bản”. Truy cập 15/11/2026. https://ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/36_Nhat%20Ban_18.3.2020.pdf",
+      "after": "[59] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Nhật Bản”. [Online]. Available: https://ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/36_Nhat%20Ban_18.3.2020.pdf. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 60,
+      "before": "[60] Đại học Y Dược Thành phố Hồ Chí Minh, “Ô đầu – Aconitum sp. – Ranunculaceae”. Truy cập 15/11/2026. https://mplant.ump.edu.vn/index.php/o-dau-aconitum-sp-ranunculaceae/",
+      "after": "[60] Đại học Y Dược Thành phố Hồ Chí Minh, “Ô đầu – Aconitum sp. – Ranunculaceae”. [Online]. Available: https://mplant.ump.edu.vn/index.php/o-dau-aconitum-sp-ranunculaceae/. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 61,
+      "before": "[61] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Hàn Quốc”. Truy cập 15/11/2026. https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02_Han%20Quoc.pdf",
+      "after": "[61] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Hàn Quốc”. [Online]. Available: https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02_Han%20Quoc.pdf. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 62,
+      "before": "[62] Tra cứu Dược liệu, “Cơ sở dữ liệu cây thuốc và dược liệu”. Truy cập 15/11/2026. https://tracuuduoclieu.vn/  Hồ sơ đối chiếu ở Phụ lục A: https://tracuuduoclieu.vn/khoan-dong-hoa.html",
+      "after": "[62] Tra cứu Dược liệu, “Cơ sở dữ liệu cây thuốc và dược liệu”. [Online]. Available: https://tracuuduoclieu.vn/; https://tracuuduoclieu.vn/khoan-dong-hoa.html. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 63,
+      "before": "[63] Royal Horticultural Society, “RHS Digital Collections”. Truy cập 15/11/2026. https://collections.rhs.org.uk/  Hồ sơ đối chiếu ở Phụ lục A: https://collections.rhs.org.uk/view/92492/cirsium-vulgare?limit=12&offset=39&q=must%2Cmetadata.Genus.en.keyword%2Cterm%2CCirsium",
+      "after": "[63] Royal Horticultural Society, “RHS Digital Collections”. [Online]. Available: https://collections.rhs.org.uk/; https://collections.rhs.org.uk/view/92492/cirsium-vulgare?limit=12&offset=39&q=must%2Cmetadata.Genus.en.keyword%2Cterm%2CCirsium. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 64,
+      "before": "[64] iFlora, “Plant fact sheets”. Truy cập 15/11/2026. https://www.i-flora.com/en/fact-sheets/  Hồ sơ đối chiếu ở Phụ lục A: https://www.i-flora.com/en/fact-sheets/phylogenetic-tree/art/show/trollius-europaeus.html",
+      "after": "[64] iFlora, “Plant fact sheets”. [Online]. Available: https://www.i-flora.com/en/fact-sheets/; https://www.i-flora.com/en/fact-sheets/phylogenetic-tree/art/show/trollius-europaeus.html. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 65,
+      "before": "[65] Phạm Thị Thanh Mai, “Diversity of Asteraceae medicinal plants in My Hiep commune, Cao Lanh district, Dong Thap province,” TNU Journal of Science and Technology, tập 230, số 01, tr. 404–411, 2025. Truy cập 15/11/2026. https://doi.org/10.34238/tnu-jst.10272",
+      "after": "[65] T. T. M. Phạm, “Diversity of Asteraceae medicinal plants in My Hiep commune, Cao Lanh district, Dong Thap province,” TNU Journal of Science and Technology, vol. 230, no. 01, pp. 404–411, 2025. [Online]. Available: https://doi.org/10.34238/tnu-jst.10272. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 66,
+      "before": "[66] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Hà Lan”. Truy cập 15/11/2026. https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02__Ha%20Lan.pdf",
+      "after": "[66] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Hà Lan”. [Online]. Available: https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02__Ha%20Lan.pdf. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 67,
+      "before": "[67] Đỗ Văn Hải, Hoàng Văn Hùng, Đàm Thị Hạnh, “Ứng dụng GIS và kỹ thuật AHP đánh giá thích hợp đất trồng cây dược liệu cát cánh tại tỉnh Lào Cai,” Tạp chí Khoa học Nông nghiệp Việt Nam, tập 22, số 10, tr. 1323–1336, 2024. Truy cập 15/11/2026. https://tapchi.vnua.edu.vn/wp-content/uploads/2024/10/tap-chi-so-10.8.pdf",
+      "after": "[67] V. H. Đỗ, V. H. Hoàng, and T. H. Đàm, “Ứng dụng GIS và kỹ thuật AHP đánh giá thích hợp đất trồng cây dược liệu cát cánh tại tỉnh Lào Cai,” Tạp chí Khoa học Nông nghiệp Việt Nam, vol. 22, no. 10, pp. 1323–1336, 2024. [Online]. Available: https://tapchi.vnua.edu.vn/wp-content/uploads/2024/10/tap-chi-so-10.8.pdf. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 68,
+      "before": "[68] The Jerusalem Botanical Gardens, “Garden Explorer: Plant collections”. Truy cập 15/11/2026. https://jbg.gardenexplorer.org/  Hồ sơ đối chiếu ở Phụ lục A: https://jbg.gardenexplorer.org/taxon-21493.aspx",
+      "after": "[68] The Jerusalem Botanical Gardens, “Garden Explorer: Plant collections”. [Online]. Available: https://jbg.gardenexplorer.org/; https://jbg.gardenexplorer.org/taxon-21493.aspx. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 69,
+      "before": "[69] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ New Zealand”. Truy cập 15/11/2026. https://hocxuatnhapkhau.com/wp-content/uploads/2024/11/34_new-zealand_24.2.2017.pdf",
+      "after": "[69] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ New Zealand”. [Online]. Available: https://hocxuatnhapkhau.com/wp-content/uploads/2024/11/34_new-zealand_24.2.2017.pdf. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 70,
+      "before": "[70] Royal Botanic Gardens, Kew, “Fire lily”. Truy cập 15/11/2026. https://www.kew.org/plants/fire-lily",
+      "after": "[70] Royal Botanic Gardens, Kew, “Fire lily”. [Online]. Available: https://www.kew.org/plants/fire-lily. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 71,
+      "before": "[71] North Carolina State University Extension, “Plant Toolbox”. Truy cập 15/11/2026. https://plants.ces.ncsu.edu/  Hồ sơ đối chiếu ở Phụ lục A: https://plants.ces.ncsu.edu/plants/celosia-argentea/",
+      "after": "[71] North Carolina State University Extension, “Plant Toolbox”. [Online]. Available: https://plants.ces.ncsu.edu/; https://plants.ces.ncsu.edu/plants/celosia-argentea/. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 72,
+      "before": "[72] Royal Botanic Gardens, Kew, “Medicinal Plant Names Services”. Truy cập 15/11/2026. https://mpns.science.kew.org/  Hồ sơ đối chiếu ở Phụ lục A: https://mpns.science.kew.org/mpns-portal/drugDetail?drugName=prince+of+wales+feathers",
+      "after": "[72] Royal Botanic Gardens, Kew, “Medicinal Plant Names Services”. [Online]. Available: https://mpns.science.kew.org/; https://mpns.science.kew.org/mpns-portal/drugDetail?drugName=prince+of+wales+feathers. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 73,
+      "before": "[73] Kwantlen Polytechnic University, “KPU Plant Database”. Truy cập 15/11/2026. https://plantdatabase.kpu.ca/  Hồ sơ đối chiếu ở Phụ lục A: https://plantdatabase.kpu.ca/Plant/eral",
+      "after": "[73] Kwantlen Polytechnic University, “KPU Plant Database”. [Online]. Available: https://plantdatabase.kpu.ca/; https://plantdatabase.kpu.ca/Plant/eral. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 74,
+      "before": "[74] Võ Minh Sơn, Phạm Hồng Ban, Lê Thị Hương, “Đa dạng loài và chi họ Gừng ở xã Bình Chuẩn, Nga My và Xiềng My thuộc Khu bảo tồn thiên nhiên Pù Huống, Nghệ An,” Tạp chí Khoa học Lâm nghiệp, số 2, tr. 3769–3774, 2015. Truy cập 15/11/2026. https://vafs.gov.vn/vn/wp-content/uploads/sites/2/2015/08/Tap-chi-KHLN-so-2_2015_bai-1-Vo-Minh-Son.pdf",
+      "after": "[74] M. S. Võ, H. B. Phạm, and T. H. Lê, “Đa dạng loài và chi họ Gừng ở xã Bình Chuẩn, Nga My và Xiềng My thuộc Khu bảo tồn thiên nhiên Pù Huống, Nghệ An,” Tạp chí Khoa học Lâm nghiệp, no. 2, pp. 3769–3774, 2015. [Online]. Available: https://vafs.gov.vn/vn/wp-content/uploads/sites/2/2015/08/Tap-chi-KHLN-so-2_2015_bai-1-Vo-Minh-Son.pdf. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 75,
+      "before": "[75] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Úc”. Truy cập 15/11/2026. https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/48_Uc_25.7.2019.pdf",
+      "after": "[75] Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Úc”. [Online]. Available: https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/48_Uc_25.7.2019.pdf. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 76,
+      "before": "[76] Đỗ Tất Lợi, “Thủy tiên”. Truy cập 15/11/2026. https://www.dotatloi.com/nhung-cay-thuoc-va-vi-thuoc-viet-nam/ket-qua-tra-cuu/thuy-tien",
+      "after": "[76] Đỗ Tất Lợi, “Thủy tiên”. [Online]. Available: https://www.dotatloi.com/nhung-cay-thuoc-va-vi-thuoc-viet-nam/ket-qua-tra-cuu/thuy-tien. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 77,
+      "before": "[77] Nguyễn Thị Hồng Nhung, Bùi Thị Hồng Nhụy, Bùi Thị Hồng, Đặng Văn Đông, “Kết quả tạo giống hoa lay ơn chất lượng cao và không bị khô đầu lá bằng lai hữu tính,” Tạp chí Khoa học và Công nghệ Nông nghiệp Việt Nam, số 05(126), 2021. Truy cập 15/11/2026. https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-10/tc1_3.pdf",
+      "after": "[77] T. H. N. Nguyễn, T. H. N. Bùi, T. H. Bùi, and V. Đ. Đặng, “Kết quả tạo giống hoa lay ơn chất lượng cao và không bị khô đầu lá bằng lai hữu tính,” Tạp chí Khoa học và Công nghệ Nông nghiệp Việt Nam, no. 05(126), 2021. [Online]. Available: https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-10/tc1_3.pdf. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 78,
+      "before": "[78] Floricode, “VBN codes: E-Barcodes”. Truy cập 15/11/2026. https://www.floricode.com/Portals/0/Downloads/VBN%20codes/E-Barcodes.pdf?ver=sohFrDHHGjoGRs8Dt8DzzQ%3D%3D",
+      "after": "[78] Floricode, “VBN codes: E-Barcodes”. [Online]. Available: https://www.floricode.com/Portals/0/Downloads/VBN%20codes/E-Barcodes.pdf?ver=sohFrDHHGjoGRs8Dt8DzzQ%3D%3D. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 79,
+      "before": "[79] Royal Botanic Gardens, Kew, “Plants of the World Online”. Truy cập 15/11/2026. https://powo.science.kew.org/  Hồ sơ đối chiếu ở Phụ lục A: https://powo.science.kew.org/taxon/283703-1",
+      "after": "[79] Royal Botanic Gardens, Kew, “Plants of the World Online”. [Online]. Available: https://powo.science.kew.org/; https://powo.science.kew.org/taxon/283703-1. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 80,
+      "before": "[80] Chi cục Kiểm lâm An Giang, “Hồ sơ loài số 2723 trong cơ sở dữ liệu thực vật”. Truy cập 15/11/2026. https://www.kiemlamangiang.gov.vn/index.php?id=2723&page=front&tuychon=chitietloai",
+      "after": "[80] Chi cục Kiểm lâm An Giang, “Hồ sơ loài số 2723 trong cơ sở dữ liệu thực vật”. [Online]. Available: https://www.kiemlamangiang.gov.vn/index.php?id=2723&page=front&tuychon=chitietloai. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 81,
+      "before": "[81] Bảo tàng Sinh học, Trường Đại học Đà Lạt, “Primula cardioeides W.W.Sm. & H.R.Fletcher 1942”. Truy cập 15/11/2026. https://museum.dlu.edu.vn/handle/2710/1301?locale=en",
+      "after": "[81] Bảo tàng Sinh học, Trường Đại học Đà Lạt, “Primula cardioeides W.W.Sm. & H.R.Fletcher 1942”. [Online]. Available: https://museum.dlu.edu.vn/handle/2710/1301?locale=en. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 82,
+      "before": "[82] Đinh Thái Hoàng, Nguyễn Thị Thanh Hải, “Đánh giá sinh trưởng, tiềm năng sinh khối và năng suất hạt của tập đoàn giống hướng dương nhập nội,” Tạp chí Khoa học Nông nghiệp Việt Nam, tập 22, số 2, tr. 158–167, 2024. Truy cập 15/11/2026. https://tapchi.vnua.edu.vn/wp-content/uploads/2024/02/tap-chi-so-2.2.pdf",
+      "after": "[82] T. H. Đinh and T. H. Nguyễn, “Đánh giá sinh trưởng, tiềm năng sinh khối và năng suất hạt của tập đoàn giống hướng dương nhập nội,” Tạp chí Khoa học Nông nghiệp Việt Nam, vol. 22, no. 2, pp. 158–167, 2024. [Online]. Available: https://tapchi.vnua.edu.vn/wp-content/uploads/2024/02/tap-chi-so-2.2.pdf. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 83,
+      "before": "[83] Phùng Thị Thanh Mai, “Nghiên cứu một số biện pháp kỹ thuật để hoàn thiện quy trình nhân nhanh trong nuôi cấy mô hoa phong lữ thảo”, Khóa luận tốt nghiệp, Trường Đại học Hùng Vương. Truy cập 15/11/2026. https://thuvien.hvu.edu.vn/KIPOSDATA1/TomTat/LuanVan_DeTai/7000_263201895151Phung_T_Thanh_Mai.pdf",
+      "after": "[83] T. T. M. Phùng, “Nghiên cứu một số biện pháp kỹ thuật để hoàn thiện quy trình nhân nhanh trong nuôi cấy mô hoa phong lữ thảo,” Khóa luận tốt nghiệp, Trường Đại học Hùng Vương, 2017. [Online]. Available: https://thuvien.hvu.edu.vn/KIPOSDATA1/TomTat/LuanVan_DeTai/7000_263201895151Phung_T_Thanh_Mai.pdf. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": true
+    },
+    {
+      "number": 84,
+      "before": "[84] University of California Botanical Garden at Berkeley, “Shrubby Poppies in California”. Truy cập 15/11/2026. https://botanicalgarden.berkeley.edu/learn/garden-stories/shrubby-poppies-in-california/",
+      "after": "[84] University of California Botanical Garden at Berkeley, “Shrubby Poppies in California”. [Online]. Available: https://botanicalgarden.berkeley.edu/learn/garden-stories/shrubby-poppies-in-california/. [Accessed: 15/11/2026].",
+      "online_reverified": false,
+      "metadata_correction": false
+    },
+    {
+      "number": 85,
+      "before": "[85] Nông Văn Duy và cộng sự, “Thành phần loài và hiện trạng bảo tồn chi Đỗ quyên (Rhododendron L.) ở Lâm Đồng,” Tạp chí Khoa học Lâm nghiệp, số 2, 2014. Truy cập 15/11/2026. https://vafs.gov.vn/wp-content/uploads/sites/2/2014/07/Nong-Van-Duy_Thanh-phan-loai...-chi-Do-quyen.pdf",
+      "after": "[85] V. D. Nông et al., “Thành phần loài và hiện trạng bảo tồn chi Đỗ quyên (Rhododendron L.) ở Lâm Đồng,” Tạp chí Khoa học Lâm nghiệp, no. 2, pp. 3334–3342, 2014. [Online]. Available: https://vjfs.vafs.gov.vn/js/article/download/115/105. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": true
+    },
+    {
+      "number": 86,
+      "before": "[86] Nguyễn Trường Duy, Nguyễn Quốc Bảo, Phạm Văn Ngọt và Đặng Văn Sơn, “Đa dạng hệ thực vật đất ngập nước tự nhiên vùng Đồng Tháp Mười,” HCMCOUJS – Kỹ thuật và Công nghệ, tập 18, số 1, tr. 34–44, 2023, doi: 10.46223/HCMCOUJS.tech.vi.18.1.2369.2023. Truy cập 20/11/2026. https://journalofscience.ou.edu.vn/index.php/tech-vi/article/download/2369/1874",
+      "after": "[86] T. D. Nguyễn, Q. B. Nguyễn, V. N. Phạm, and V. S. Đặng, “Đa dạng hệ thực vật đất ngập nước tự nhiên vùng Đồng Tháp Mười,” HCMCOUJS – Kỹ thuật và Công nghệ, vol. 18, no. 1, pp. 34–44, 2023, doi: 10.46223/HCMCOUJS.tech.vi.18.1.2369.2023. [Online]. Available: https://journalofscience.ou.edu.vn/index.php/tech-vi/article/download/2369/1874. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 87,
+      "before": "[87] Trần Đức Trung, Nguyễn Văn Viết và Bùi Quang Đãng, “Đánh giá đa dạng di truyền và cấu trúc quần thể chanh leo (Passiflora edulis Sim.) nhập nội bằng chỉ thị SRAP và ISSR,” Tạp chí Khoa học Nông nghiệp Việt Nam, tập 20, số 4, tr. 425–435, 2022. Truy cập 20/11/2026. https://tapchi.vnua.edu.vn/wp-content/uploads/2022/03/tap-chi-so-4.2.pdf",
+      "after": "[87] Đ. T. Trần, V. V. Nguyễn, and Q. Đ. Bùi, “Đánh giá đa dạng di truyền và cấu trúc quần thể chanh leo (Passiflora edulis Sim.) nhập nội bằng chỉ thị SRAP và ISSR,” Tạp chí Khoa học Nông nghiệp Việt Nam, vol. 20, no. 4, pp. 425–435, 2022. [Online]. Available: https://tapchi.vnua.edu.vn/wp-content/uploads/2022/03/tap-chi-so-4.2.pdf. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 88,
+      "before": "[88] Khoa Dược, Trường Đại học Tôn Đức Thắng, “Đại (Sứ)”. Truy cập 15/11/2026. https://pharmacy.tdtu.edu.vn/duoc-lieu/dai-su",
+      "after": "[88] Khoa Dược, Trường Đại học Tôn Đức Thắng, “Đại (Sứ)”. [Online]. Available: https://pharmacy.tdtu.edu.vn/duoc-lieu/dai-su. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 89,
+      "before": "[89] Trần Thị Ngọc Hải, “So sánh đặc điểm hình thái và giải phẫu loài Dâm bụt phù dung (Hibiscus mutabilis L.) và Dâm bụt rìa (Hibiscus schizopetalus Hook.f.) thuộc chi Dâm bụt Hibiscus – họ Bông (Malvaceae),” Tạp chí Khoa học và Công nghệ, Trường Đại học Nguyễn Tất Thành, số 18, 2022, doi: 10.55401/rxnh8g97. Truy cập 20/11/2026. https://jst.ntt.edu.vn/index.php/jst/article/download/91/55/1454",
+      "after": "[89] T. N. H. Trần, “So sánh đặc điểm hình thái và giải phẫu loài Dâm bụt phù dung (Hibiscus mutabilis L.) và Dâm bụt rìa (Hibiscus schizopetalus Hook.f.) thuộc chi Dâm bụt Hibiscus – họ Bông (Malvaceae),” Tạp chí Khoa học và Công nghệ, Trường Đại học Nguyễn Tất Thành, no. 18, pp. 44–57, 2022, doi: 10.55401/rxnh8g97. [Online]. Available: https://jst.ntt.edu.vn/index.php/jst/article/download/91/55/1454. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": true
+    },
+    {
+      "number": 90,
+      "before": "[90] Nguyễn Trọng Cần và cộng sự, “So sánh đặc điểm hình thái và sinh trưởng của các chi dong riềng (Cannaceae) ở một số tỉnh Đồng bằng sông Cửu Long,” Tạp chí Khoa học Trường Đại học Cần Thơ, số 33, tr. 21–28, 2014. Truy cập 20/11/2026. https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/1937",
+      "after": "[90] T. C. Nguyễn, M. C. Nguyễn, N. T. N. Lê, and A. T. Nguyễn, “So sánh đặc điểm hình thái và sinh trưởng của các chi dong riềng (Cannaceae) ở một số tỉnh Đồng bằng sông Cửu Long,” Tạp chí Khoa học Trường Đại học Cần Thơ, no. 33, pp. 21–28, 2014. [Online]. Available: https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/1937. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": true
+    },
+    {
+      "number": 91,
+      "before": "[91] Học viện Nông nghiệp Việt Nam, “Đánh giá đa dạng di truyền của chi lan huệ (Hippeastrum Herb.) ở Việt Nam bằng chỉ thị phân tử”. Truy cập 15/11/2026. https://qlkh.vnua.edu.vn/Chi-tiet-de-tai-4923.aspx",
+      "after": "[91] Học viện Nông nghiệp Việt Nam, “Đánh giá đa dạng di truyền của chi lan huệ (Hippeastrum Herb.) ở Việt Nam bằng chỉ thị phân tử”. [Online]. Available: https://qlkh.vnua.edu.vn/Chi-tiet-de-tai-4923.aspx. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 92,
+      "before": "[92] Bảo tàng Sinh học, Trường Đại học Đà Lạt, “Ruellia simplex C.Wright 1870”. Truy cập 15/11/2026. https://museum.dlu.edu.vn/handle/2710/1330",
+      "after": "[92] Bảo tàng Sinh học, Trường Đại học Đà Lạt, “Ruellia simplex C.Wright 1870”. [Online]. Available: https://museum.dlu.edu.vn/handle/2710/1330. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    },
+    {
+      "number": 93,
+      "before": "[93] V. Đ. Nguyễn, X. Q. Vũ và N. K. Ngô, “Lăng tiêu,” Cây hoa chữa bệnh (Hoa trị liệu pháp), Hà Nội: NXB Y học, 2005, tr. 172. Truy cập 20/11/2026. https://www.thuvienlamdong.org.vn/Files/Books/60422.pdf",
+      "after": "[93] V. Đ. Nguyễn, X. Q. Vũ, and N. K. Ngô, “Lăng tiêu,” Cây hoa chữa bệnh (Hoa trị liệu pháp), Hà Nội: NXB Y học, 2005, pp. 172. [Online]. Available: https://www.thuvienlamdong.org.vn/Files/Books/60422.pdf. [Accessed: 21/11/2026].",
+      "online_reverified": true,
+      "metadata_correction": false
+    }
+  ],
+  "scope": "P1 G01-G50 only",
+  "blue_action": "all 23 existing blue paragraphs retained unchanged",
+  "reference_50_status": "content not independently reverified; retained HT5 red comment",
+  "source_sha256": "342ce8ab45175de7a19e6ff0f11878893159ed36037b5a997d59874d7ac4548a",
+  "internal_qa_title_corrections": [
+    {
+      "number": 62,
+      "before": "Cơ sở dữ liệu cây thuốc and dược liệu",
+      "after": "Cơ sở dữ liệu cây thuốc và dược liệu"
+    },
+    {
+      "number": 82,
+      "before": "Đánh giá sinh trưởng, tiềm năng sinh khối và năng suất hạt của vol. đoàn giống hướng dương nhập nội,",
+      "after": "Đánh giá sinh trưởng, tiềm năng sinh khối và năng suất hạt của tập đoàn giống hướng dương nhập nội,"
+    }
+  ]
+}

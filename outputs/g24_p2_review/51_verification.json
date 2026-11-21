@@ -1,0 +1,1347 @@
+{
+  "version": "51",
+  "base_sha256": "43393a7857a6ff0de20ce97264eb8b82215977712bb6275d80abcf15f50ee019",
+  "output_sha256": "6a6721ad3a2061d09c6804a991ec7f1902bc8117b8380f475f61756fbf96eeed",
+  "formulas": 34,
+  "tables": 47,
+  "media_changed": [
+    "word/media/image19.png",
+    "word/media/image23.png",
+    "word/media/image24.png",
+    "word/media/image25.png",
+    "word/media/image20.png",
+    "word/media/image21.png",
+    "word/media/image22.png"
+  ],
+  "red_paragraphs": 89,
+  "blue_paragraphs": 23,
+  "colors_exactly_preserved": true,
+  "REF": 51,
+  "PAGEREF": 214,
+  "missing_targets": 0,
+  "locked_fields": 0,
+  "empty_results": 0,
+  "physical_pages": 168,
+  "pdf_errors": [],
+  "pagechecks": [
+    {
+      "target": "Truoc_205",
+      "label": "DANH MỤC HÌNH ẢNH",
+      "value": "xv",
+      "physical_page": 18
+    },
+    {
+      "target": "Truoc_227",
+      "label": "DANH MỤC BẢNG BIỂU",
+      "value": "xviii",
+      "physical_page": 21
+    },
+    {
+      "target": "Truoc_257",
+      "label": "DANH MỤC CÁC THUẬT NGỮ VIẾT TẮT",
+      "value": "xx",
+      "physical_page": 23
+    },
+    {
+      "target": "_Toc246113304",
+      "label": "CHƯƠNG 1 TỔNG QUAN VÀ ĐẶT VẤN ĐỀ",
+      "value": "4",
+      "physical_page": 28
+    },
+    {
+      "target": "_Toc246113305",
+      "label": "1.1 Bối cảnh và lý do chọn đề tài",
+      "value": "4",
+      "physical_page": 28
+    },
+    {
+      "target": "_Toc246113306",
+      "label": "1.2 Phát biểu bài toán và những thách thức",
+      "value": "5",
+      "physical_page": 29
+    },
+    {
+      "target": "_Toc246113307",
+      "label": "1.2.1 Đầu vào, đầu ra và giả định",
+      "value": "5",
+      "physical_page": 29
+    },
+    {
+      "target": "_Toc246113308",
+      "label": "1.2.2 Đặc điểm làm tăng độ khó",
+      "value": "6",
+      "physical_page": 30
+    },
+    {
+      "target": "_Toc246113309",
+      "label": "1.3 Mục tiêu và câu hỏi nghiên cứu",
+      "value": "7",
+      "physical_page": 31
+    },
+    {
+      "target": "_Toc246113310",
+      "label": "1.3.1 Mục tiêu nghiên cứu",
+      "value": "7",
+      "physical_page": 31
+    },
+    {
+      "target": "_Toc246113311",
+      "label": "1.3.2 Câu hỏi nghiên cứu và tiêu chí xem xét",
+      "value": "8",
+      "physical_page": 32
+    },
+    {
+      "target": "_Toc246113312",
+      "label": "1.4 Đối tượng và phạm vi nghiên cứu",
+      "value": "9",
+      "physical_page": 33
+    },
+    {
+      "target": "_Toc246113313",
+      "label": "1.4.1 Đối tượng nghiên cứu",
+      "value": "9",
+      "physical_page": 33
+    },
+    {
+      "target": "_Toc246113314",
+      "label": "1.4.2 Phạm vi nghiên cứu",
+      "value": "10",
+      "physical_page": 34
+    },
+    {
+      "target": "_Toc246113315",
+      "label": "1.5 Tổng quan các nghiên cứu liên quan",
+      "value": "11",
+      "physical_page": 35
+    },
+    {
+      "target": "_Toc246113316",
+      "label": "1.5.1 Cơ sở dữ liệu và lựa chọn hai công trình đối chiếu",
+      "value": "11",
+      "physical_page": 35
+    },
+    {
+      "target": "_Toc246113317",
+      "label": "1.5.2 Phương pháp của Jia và Firdaus",
+      "value": "11",
+      "physical_page": 35
+    },
+    {
+      "target": "_Toc246113318",
+      "label": "1.5.3 Đối chiếu mô hình, dữ liệu và cách đánh giá",
+      "value": "12",
+      "physical_page": 36
+    },
+    {
+      "target": "_Toc246113319",
+      "label": "1.5.4 Khoảng trống nghiên cứu và đóng góp của đề tài",
+      "value": "14",
+      "physical_page": 38
+    },
+    {
+      "target": "_Toc246113320",
+      "label": "1.6 Phương pháp nghiên cứu và định hướng thực nghiệm",
+      "value": "16",
+      "physical_page": 40
+    },
+    {
+      "target": "_Toc246113321",
+      "label": "1.6.1 Nghiên cứu tài liệu và tổ chức dữ liệu",
+      "value": "16",
+      "physical_page": 40
+    },
+    {
+      "target": "_Toc246113322",
+      "label": "1.6.2 So sánh mô hình và thí nghiệm ablation",
+      "value": "16",
+      "physical_page": 40
+    },
+    {
+      "target": "_Toc246113323",
+      "label": "1.6.3 Phân tích lỗi và kiểm thử ứng dụng",
+      "value": "17",
+      "physical_page": 41
+    },
+    {
+      "target": "_Toc246113324",
+      "label": "1.7 Ý nghĩa và bố cục khóa luận",
+      "value": "18",
+      "physical_page": 42
+    },
+    {
+      "target": "_Toc246113325",
+      "label": "1.7.1 Ý nghĩa khoa học và thực tiễn",
+      "value": "18",
+      "physical_page": 42
+    },
+    {
+      "target": "_Toc246113326",
+      "label": "1.7.2 Bố cục khóa luận",
+      "value": "18",
+      "physical_page": 42
+    },
+    {
+      "target": "_Toc246113327",
+      "label": "1.8 Tổng kết chương",
+      "value": "19",
+      "physical_page": 43
+    },
+    {
+      "target": "_Toc246113328",
+      "label": "CHƯƠNG 2 CƠ SỞ LÝ THUYẾT",
+      "value": "20",
+      "physical_page": 44
+    },
+    {
+      "target": "_Toc246113329",
+      "label": "2.1 Phân loại ảnh và học có giám sát",
+      "value": "20",
+      "physical_page": 44
+    },
+    {
+      "target": "_Toc246113330",
+      "label": "2.1.1 Biểu diễn ảnh và nhãn lớp",
+      "value": "20",
+      "physical_page": 44
+    },
+    {
+      "target": "_Toc246113331",
+      "label": "2.1.2 Phân loại tập đóng và dữ liệu ngoài phạm vi",
+      "value": "20",
+      "physical_page": 44
+    },
+    {
+      "target": "_Toc246113332",
+      "label": "2.2 Mạng nơ-ron tích chập",
+      "value": "20",
+      "physical_page": 44
+    },
+    {
+      "target": "_Toc246113333",
+      "label": "2.2.1 Phép tích chập và bản đồ đặc trưng",
+      "value": "20",
+      "physical_page": 44
+    },
+    {
+      "target": "_Toc246113334",
+      "label": "2.2.2 Hàm kích hoạt và lớp gộp",
+      "value": "21",
+      "physical_page": 45
+    },
+    {
+      "target": "_Toc246113335",
+      "label": "2.2.3 Chuẩn hóa theo lô và Dropout",
+      "value": "22",
+      "physical_page": 46
+    },
+    {
+      "target": "_Toc246113336",
+      "label": "2.2.4 Lớp phân loại và Softmax",
+      "value": "22",
+      "physical_page": 46
+    },
+    {
+      "target": "_Toc246113337",
+      "label": "2.3 Huấn luyện và kiểm soát quá khớp",
+      "value": "23",
+      "physical_page": 47
+    },
+    {
+      "target": "_Toc246113338",
+      "label": "2.3.1 Hàm mất mát và lan truyền ngược",
+      "value": "23",
+      "physical_page": 47
+    },
+    {
+      "target": "_Toc246113339",
+      "label": "2.3.2 Bộ tối ưu và tốc độ học",
+      "value": "23",
+      "physical_page": 47
+    },
+    {
+      "target": "_Toc246113340",
+      "label": "2.3.3 Quá khớp, dừng sớm và lưu checkpoint",
+      "value": "24",
+      "physical_page": 48
+    },
+    {
+      "target": "_Toc246113341",
+      "label": "2.4 Tiền xử lý và tăng cường dữ liệu",
+      "value": "24",
+      "physical_page": 48
+    },
+    {
+      "target": "_Toc246113342",
+      "label": "2.4.1 Biến đổi ảnh đầu vào",
+      "value": "24",
+      "physical_page": 48
+    },
+    {
+      "target": "_Toc246113343",
+      "label": "2.4.2 Tăng cường dữ liệu và bảo toàn nhãn",
+      "value": "25",
+      "physical_page": 49
+    },
+    {
+      "target": "_Toc246113344",
+      "label": "2.5 Học chuyển giao và EfficientNet-B0",
+      "value": "26",
+      "physical_page": 50
+    },
+    {
+      "target": "_Toc246113345",
+      "label": "2.5.1 Nguyên lý học chuyển giao",
+      "value": "26",
+      "physical_page": 50
+    },
+    {
+      "target": "_Toc246113346",
+      "label": "2.5.2 Cấu trúc và lựa chọn EfficientNet-B0",
+      "value": "26",
+      "physical_page": 50
+    },
+    {
+      "target": "_Toc246113347",
+      "label": "2.5.3 Điều chỉnh mô hình cho 102 lớp",
+      "value": "29",
+      "physical_page": 53
+    },
+    {
+      "target": "_Toc246113348",
+      "label": "2.6 Cơ sở đánh giá mô hình phân loại",
+      "value": "30",
+      "physical_page": 54
+    },
+    {
+      "target": "_Toc246113349",
+      "label": "2.6.1 Ma trận nhầm lẫn và Accuracy",
+      "value": "30",
+      "physical_page": 54
+    },
+    {
+      "target": "_Toc246113350",
+      "label": "2.6.2 Precision, Recall và F1-score",
+      "value": "31",
+      "physical_page": 55
+    },
+    {
+      "target": "_Toc246113351",
+      "label": "2.6.3 Top-5 Accuracy và tổng hợp nhiều seed",
+      "value": "32",
+      "physical_page": 56
+    },
+    {
+      "target": "_Toc246113352",
+      "label": "2.6.4 Chi phí suy luận và dung lượng triển khai",
+      "value": "32",
+      "physical_page": 56
+    },
+    {
+      "target": "_Toc246113353",
+      "label": "2.7 Giải thích dự đoán bằng Grad-CAM",
+      "value": "32",
+      "physical_page": 56
+    },
+    {
+      "target": "_Toc246113354",
+      "label": "2.7.1 Nguyên lý tạo bản đồ nhiệt",
+      "value": "32",
+      "physical_page": 56
+    },
+    {
+      "target": "_Toc246113355",
+      "label": "2.7.2 Tỷ lệ năng lượng trong vùng hoa và giới hạn",
+      "value": "33",
+      "physical_page": 57
+    },
+    {
+      "target": "_Toc246113356",
+      "label": "2.8 Độ tin cậy và cảnh báo đầu vào ngoài phạm vi",
+      "value": "34",
+      "physical_page": 58
+    },
+    {
+      "target": "_Toc246113357",
+      "label": "2.8.1 Điểm Softmax và ngưỡng cảnh báo",
+      "value": "34",
+      "physical_page": 58
+    },
+    {
+      "target": "_Toc246113358",
+      "label": "2.8.2 Lựa chọn ngưỡng và chỉ số cảnh báo",
+      "value": "34",
+      "physical_page": 58
+    },
+    {
+      "target": "_Toc246113359",
+      "label": "2.9 Tổng kết chương",
+      "value": "35",
+      "physical_page": 59
+    },
+    {
+      "target": "_Toc246113360",
+      "label": "CHƯƠNG 3 DỮ LIỆU VÀ PHƯƠNG PHÁP NGHIÊN CỨU",
+      "value": "36",
+      "physical_page": 60
+    },
+    {
+      "target": "_Toc246113361",
+      "label": "3.1 Quy trình nghiên cứu tổng thể",
+      "value": "36",
+      "physical_page": 60
+    },
+    {
+      "target": "_Toc246113362",
+      "label": "3.2 Bộ dữ liệu và phương pháp tổ chức dữ liệu",
+      "value": "37",
+      "physical_page": 61
+    },
+    {
+      "target": "_Toc246113363",
+      "label": "3.2.1 Bộ dữ liệu Oxford 102 Flowers",
+      "value": "37",
+      "physical_page": 61
+    },
+    {
+      "target": "_Toc246113364",
+      "label": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "value": "37",
+      "physical_page": 61
+    },
+    {
+      "target": "_Toc246113365",
+      "label": "3.2.3 Phương pháp phân chia dữ liệu",
+      "value": "40",
+      "physical_page": 64
+    },
+    {
+      "target": "_Toc246113366",
+      "label": "3.2.4 Vai trò của Train, Validation và Test",
+      "value": "40",
+      "physical_page": 64
+    },
+    {
+      "target": "_Toc246113367",
+      "label": "3.3 Tiền xử lý và tăng cường dữ liệu",
+      "value": "41",
+      "physical_page": 65
+    },
+    {
+      "target": "_Toc246113368",
+      "label": "3.3.1 Tiền xử lý ảnh",
+      "value": "41",
+      "physical_page": 65
+    },
+    {
+      "target": "_Toc246113369",
+      "label": "3.3.2 Chuẩn hóa đầu vào theo mô hình",
+      "value": "41",
+      "physical_page": 65
+    },
+    {
+      "target": "_Toc246113370",
+      "label": "3.3.3 Online Data Augmentation",
+      "value": "42",
+      "physical_page": 66
+    },
+    {
+      "target": "_Toc246113371",
+      "label": "3.3.4 Pipeline nạp dữ liệu",
+      "value": "43",
+      "physical_page": 67
+    },
+    {
+      "target": "_Toc246113372",
+      "label": "3.4 Xây dựng các mô hình",
+      "value": "43",
+      "physical_page": 67
+    },
+    {
+      "target": "_Toc246113373",
+      "label": "3.4.1 CNN tự xây dựng – M0",
+      "value": "43",
+      "physical_page": 67
+    },
+    {
+      "target": "_Toc246113374",
+      "label": "3.4.2 EfficientNet-B0 khởi tạo ngẫu nhiên – M1",
+      "value": "44",
+      "physical_page": 68
+    },
+    {
+      "target": "_Toc246113375",
+      "label": "3.4.3 EfficientNet-B0 pretrained ImageNet – M2",
+      "value": "44",
+      "physical_page": 68
+    },
+    {
+      "target": "_Toc246113376",
+      "label": "3.4.4 MobileNetV2 pretrained ImageNet – M3",
+      "value": "45",
+      "physical_page": 69
+    },
+    {
+      "target": "_Toc246113377",
+      "label": "3.4.5 Tổng hợp cấu hình mô hình",
+      "value": "45",
+      "physical_page": 69
+    },
+    {
+      "target": "_Toc246113378",
+      "label": "3.5 Quy trình huấn luyện và lựa chọn cấu hình",
+      "value": "46",
+      "physical_page": 70
+    },
+    {
+      "target": "_Toc246113379",
+      "label": "3.5.1 Thiết lập huấn luyện chung",
+      "value": "46",
+      "physical_page": 70
+    },
+    {
+      "target": "_Toc246113380",
+      "label": "3.5.2 Giai đoạn Feature Extraction",
+      "value": "47",
+      "physical_page": 71
+    },
+    {
+      "target": "_Toc246113381",
+      "label": "3.5.3 Giai đoạn Fine-tuning",
+      "value": "47",
+      "physical_page": 71
+    },
+    {
+      "target": "_Toc246113382",
+      "label": "3.5.4 Huấn luyện các mô hình khởi tạo ngẫu nhiên",
+      "value": "50",
+      "physical_page": 74
+    },
+    {
+      "target": "_Toc246113383",
+      "label": "3.5.5 Lựa chọn siêu tham số và checkpoint",
+      "value": "50",
+      "physical_page": 74
+    },
+    {
+      "target": "_Toc246113384",
+      "label": "3.5.6 Tính tái lập thực nghiệm",
+      "value": "50",
+      "physical_page": 74
+    },
+    {
+      "target": "_Toc246113385",
+      "label": "3.6 Thiết kế thực nghiệm và đánh giá phân loại",
+      "value": "51",
+      "physical_page": 75
+    },
+    {
+      "target": "_Toc246113386",
+      "label": "3.6.1 Tổng hợp các thí nghiệm",
+      "value": "51",
+      "physical_page": 75
+    },
+    {
+      "target": "_Toc246113387",
+      "label": "3.6.2 TN1 – So sánh mô hình và độ ổn định qua seed",
+      "value": "51",
+      "physical_page": 75
+    },
+    {
+      "target": "_Toc246113388",
+      "label": "3.6.3 TN2 – Ảnh hưởng của Online Data Augmentation",
+      "value": "52",
+      "physical_page": 76
+    },
+    {
+      "target": "_Toc246113389",
+      "label": "3.6.4 TN3 – Ảnh hưởng của phạm vi mở khóa backbone",
+      "value": "52",
+      "physical_page": 76
+    },
+    {
+      "target": "_Toc246113390",
+      "label": "3.6.5 Phân tích kết quả theo lớp và sai số",
+      "value": "53",
+      "physical_page": 77
+    },
+    {
+      "target": "_Toc246113391",
+      "label": "3.6.6 Chỉ số và nguyên tắc tổng hợp",
+      "value": "54",
+      "physical_page": 78
+    },
+    {
+      "target": "_Toc246113392",
+      "label": "3.7 Phân tích Grad-CAM và đánh giá cảnh báo ngoài danh mục",
+      "value": "54",
+      "physical_page": 78
+    },
+    {
+      "target": "_Toc246113393",
+      "label": "3.7.1 Thiết lập Grad-CAM",
+      "value": "54",
+      "physical_page": 78
+    },
+    {
+      "target": "_Toc246113394",
+      "label": "3.7.2 Đối chiếu với mặt nạ vùng hoa",
+      "value": "54",
+      "physical_page": 78
+    },
+    {
+      "target": "_Toc246113395",
+      "label": "3.7.3 Dữ liệu kiểm thử cảnh báo",
+      "value": "55",
+      "physical_page": 79
+    },
+    {
+      "target": "_Toc246113396",
+      "label": "3.7.4 So sánh MSP và energy",
+      "value": "55",
+      "physical_page": 79
+    },
+    {
+      "target": "_Toc246113397",
+      "label": "3.7.5 Chỉ số đánh giá cảnh báo",
+      "value": "56",
+      "physical_page": 80
+    },
+    {
+      "target": "_Toc246113398",
+      "label": "3.7.6 Luật cảnh báo tại ngưỡng cố định cho ứng dụng",
+      "value": "56",
+      "physical_page": 80
+    },
+    {
+      "target": "_Toc246113399",
+      "label": "3.8 Đóng gói mô hình và phương pháp đo hiệu năng",
+      "value": "57",
+      "physical_page": 81
+    },
+    {
+      "target": "_Toc246113400",
+      "label": "3.9 Tổng kết chương",
+      "value": "59",
+      "physical_page": 83
+    },
+    {
+      "target": "_Toc246113401",
+      "label": "CHƯƠNG 4 THỰC NGHIỆM VÀ PHÂN TÍCH KẾT QUẢ",
+      "value": "60",
+      "physical_page": 84
+    },
+    {
+      "target": "_Toc246113402",
+      "label": "4.1 Môi trường và cấu hình thực nghiệm",
+      "value": "60",
+      "physical_page": 84
+    },
+    {
+      "target": "_Toc246113403",
+      "label": "4.1.1 Môi trường thực nghiệm",
+      "value": "60",
+      "physical_page": 84
+    },
+    {
+      "target": "_Toc246113404",
+      "label": "4.1.2 Cấu hình huấn luyện",
+      "value": "60",
+      "physical_page": 84
+    },
+    {
+      "target": "_Toc246113405",
+      "label": "4.2 Kết quả trên Oxford 102 Flowers theo giao thức đánh giá của đề tài (RQ1)",
+      "value": "63",
+      "physical_page": 87
+    },
+    {
+      "target": "_Toc246113406",
+      "label": "4.2.1 Kết quả đánh giá các mô hình trên tập kiểm thử",
+      "value": "63",
+      "physical_page": 87
+    },
+    {
+      "target": "_Toc246113407",
+      "label": "4.2.2 Đánh giá mức độ ổn định qua các seed",
+      "value": "64",
+      "physical_page": 88
+    },
+    {
+      "target": "_Toc246113408",
+      "label": "4.2.3 Số tham số và thời gian suy luận",
+      "value": "70",
+      "physical_page": 94
+    },
+    {
+      "target": "_Toc246113409",
+      "label": "4.3 Thí nghiệm ablation (RQ2)",
+      "value": "71",
+      "physical_page": 95
+    },
+    {
+      "target": "_Toc246113410",
+      "label": "4.3.1 Ảnh hưởng của Data Augmentation",
+      "value": "71",
+      "physical_page": 95
+    },
+    {
+      "target": "_Toc246113411",
+      "label": "4.3.2 Ảnh hưởng của phạm vi Fine-tuning",
+      "value": "72",
+      "physical_page": 96
+    },
+    {
+      "target": "_Toc246113412",
+      "label": "4.3.3 Lựa chọn cấu hình huấn luyện",
+      "value": "73",
+      "physical_page": 97
+    },
+    {
+      "target": "_Toc246113413",
+      "label": "4.4 Phân tích kết quả theo lớp trên Oxford 102 Flowers (RQ3)",
+      "value": "74",
+      "physical_page": 98
+    },
+    {
+      "target": "_Toc246113414",
+      "label": "4.4.1 Kết quả Precision, Recall và F1-score theo lớp",
+      "value": "74",
+      "physical_page": 98
+    },
+    {
+      "target": "_Toc246113415",
+      "label": "4.4.2 Phân tích ma trận nhầm lẫn",
+      "value": "76",
+      "physical_page": 100
+    },
+    {
+      "target": "_Toc246113416",
+      "label": "4.4.3 Phân tích các trường hợp dự đoán sai",
+      "value": "78",
+      "physical_page": 102
+    },
+    {
+      "target": "_Toc246113417",
+      "label": "4.5 Grad-CAM và cảnh báo ảnh ngoài danh mục (RQ4)",
+      "value": "80",
+      "physical_page": 104
+    },
+    {
+      "target": "_Toc246113418",
+      "label": "4.5.1 Phân tích kết quả Grad-CAM",
+      "value": "80",
+      "physical_page": 104
+    },
+    {
+      "target": "_Toc246113419",
+      "label": "4.5.2 Kết quả đánh giá ảnh ngoài danh mục",
+      "value": "84",
+      "physical_page": 108
+    },
+    {
+      "target": "_Toc246113420",
+      "label": "4.5.3 Khả năng phân biệt theo AUROC và FPR95",
+      "value": "85",
+      "physical_page": 109
+    },
+    {
+      "target": "_Toc246113421",
+      "label": "4.5.4 Đánh giá cảnh báo tại ngưỡng cố định",
+      "value": "89",
+      "physical_page": 113
+    },
+    {
+      "target": "_Toc246113422",
+      "label": "4.5.5 Hạn chế trong phát hiện ảnh ngoài danh mục",
+      "value": "90",
+      "physical_page": 114
+    },
+    {
+      "target": "_Toc246113423",
+      "label": "4.6 Thảo luận",
+      "value": "90",
+      "physical_page": 114
+    },
+    {
+      "target": "_Toc246113424",
+      "label": "4.6.1 Hiệu năng và mức độ ổn định của EfficientNet-B0 (RQ1)",
+      "value": "90",
+      "physical_page": 114
+    },
+    {
+      "target": "_Toc246113425",
+      "label": "4.6.2 Ảnh hưởng của Data Augmentation và Fine-tuning (RQ2)",
+      "value": "91",
+      "physical_page": 115
+    },
+    {
+      "target": "_Toc246113426",
+      "label": "4.6.3 Các trường hợp nhầm lẫn giữa những lớp hoa (RQ3)",
+      "value": "91",
+      "physical_page": 115
+    },
+    {
+      "target": "_Toc246113427",
+      "label": "4.6.4 Khả năng giải thích dự đoán và phát hiện ảnh ngoài danh mục (RQ4)",
+      "value": "92",
+      "physical_page": 116
+    },
+    {
+      "target": "_Toc246113428",
+      "label": "4.6.5 Hạn chế của nghiên cứu",
+      "value": "92",
+      "physical_page": 116
+    },
+    {
+      "target": "_Toc246113429",
+      "label": "4.7 Tổng kết chương",
+      "value": "93",
+      "physical_page": 117
+    },
+    {
+      "target": "_Toc246113430",
+      "label": "CHƯƠNG 5 XÂY DỰNG VÀ KIỂM THỬ ỨNG DỤNG WEB",
+      "value": "94",
+      "physical_page": 118
+    },
+    {
+      "target": "_Toc246113431",
+      "label": "5.1 Phân tích yêu cầu",
+      "value": "94",
+      "physical_page": 118
+    },
+    {
+      "target": "_Toc246113432",
+      "label": "5.2 Kiến trúc hệ thống",
+      "value": "95",
+      "physical_page": 119
+    },
+    {
+      "target": "_Toc246113433",
+      "label": "5.3 Mô-đun suy luận và cảnh báo",
+      "value": "98",
+      "physical_page": 122
+    },
+    {
+      "target": "_Toc246113434",
+      "label": "5.4 Giao diện ứng dụng",
+      "value": "100",
+      "physical_page": 124
+    },
+    {
+      "target": "_Toc246113435",
+      "label": "5.5 Kiểm thử ứng dụng",
+      "value": "104",
+      "physical_page": 128
+    },
+    {
+      "target": "_Toc246113436",
+      "label": "5.6 Tổng kết chương",
+      "value": "107",
+      "physical_page": 131
+    },
+    {
+      "target": "_Toc246113437",
+      "label": "KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+      "value": "108",
+      "physical_page": 132
+    },
+    {
+      "target": "_Toc246113438",
+      "label": "1. Kết quả đạt được",
+      "value": "108",
+      "physical_page": 132
+    },
+    {
+      "target": "_Toc246113439",
+      "label": "2. Đóng góp của khóa luận",
+      "value": "109",
+      "physical_page": 133
+    },
+    {
+      "target": "_Toc246113440",
+      "label": "3. Hạn chế",
+      "value": "109",
+      "physical_page": 133
+    },
+    {
+      "target": "_Toc246113441",
+      "label": "4. Hướng phát triển",
+      "value": "109",
+      "physical_page": 133
+    },
+    {
+      "target": "_Toc246113442",
+      "label": "TÀI LIỆU THAM KHẢO",
+      "value": "111",
+      "physical_page": 135
+    },
+    {
+      "target": "_Toc246113443",
+      "label": "PHỤ LỤC A BẢNG ÁNH XẠ 102 LỚP HOA OXFORD 102",
+      "value": "125",
+      "physical_page": 149
+    },
+    {
+      "target": "_Toc246113444",
+      "label": "Hình 1.1. Minh họa sự đa dạng của ảnh hoa trong Oxford 102 Flowers. Nguồn: VGG Oxford [8].",
+      "value": "5",
+      "physical_page": 29
+    },
+    {
+      "target": "_Toc246113445",
+      "label": "Hình 1.2. Quy trình thực nghiệm và triển khai ứng dụng.",
+      "value": "16",
+      "physical_page": 40
+    },
+    {
+      "target": "_Toc246113446",
+      "label": "Hình 2.1. Hai ví dụ xử lý độc lập trên cùng ma trận đầu vào.",
+      "value": "22",
+      "physical_page": 46
+    },
+    {
+      "target": "_Toc246113447",
+      "label": "Hình 2.2. Ví dụ các phép biến đổi tăng cường từ cùng một ảnh huấn luyện.",
+      "value": "26",
+      "physical_page": 50
+    },
+    {
+      "target": "_Toc246113448",
+      "label": "Hình 2.3. Cấu trúc khối MBConv có SE. Phỏng theo [9], [38], [39].",
+      "value": "28",
+      "physical_page": 52
+    },
+    {
+      "target": "_Toc246113449",
+      "label": "Hình 2.4. Luồng xử lý của EfficientNet-B0 với đầu phân loại 102 lớp. Tổng hợp từ [9].",
+      "value": "29",
+      "physical_page": 53
+    },
+    {
+      "target": "_Toc246113450",
+      "label": "Hình 2.5. Sơ đồ tính Grad-CAM. Phỏng theo [41].",
+      "value": "33",
+      "physical_page": 57
+    },
+    {
+      "target": "_Toc246113451",
+      "label": "Hình 3.1. Quy trình tổ chức dữ liệu, lựa chọn cấu hình và đánh giá mô hình.",
+      "value": "36",
+      "physical_page": 60
+    },
+    {
+      "target": "_Toc246113452",
+      "label": "Hình 3.2. Hai giai đoạn huấn luyện mô hình pretrained và nguyên tắc lựa chọn checkpoint.",
+      "value": "48",
+      "physical_page": 72
+    },
+    {
+      "target": "_Toc246113453",
+      "label": "Hình 4.1. So sánh Accuracy và Macro-F1 trên tập kiểm thử của bốn mô hình (trung bình ± độ lệch chuẩn qua ba seed).",
+      "value": "64",
+      "physical_page": 88
+    },
+    {
+      "target": "_Toc246113454",
+      "label": "Hình 4.2. Accuracy của bốn mô hình theo ba seed huấn luyện.",
+      "value": "65",
+      "physical_page": 89
+    },
+    {
+      "target": "_Toc246113455",
+      "label": "Hình 4.3. Đường cong Loss và Accuracy của mô hình M1 với seed 42.",
+      "value": "66",
+      "physical_page": 90
+    },
+    {
+      "target": "_Toc246113456",
+      "label": "Hình 4.4. Đường cong Loss và Accuracy của mô hình M1 với seed 52.",
+      "value": "67",
+      "physical_page": 91
+    },
+    {
+      "target": "_Toc246113457",
+      "label": "Hình 4.5. Đường cong Loss và Accuracy của mô hình M1 với seed 62.",
+      "value": "68",
+      "physical_page": 92
+    },
+    {
+      "target": "_Toc246113458",
+      "label": "Hình 4.6. So sánh các chỉ số Validation của cấu hình A0 và A1 (trung bình ± độ lệch chuẩn).",
+      "value": "72",
+      "physical_page": 96
+    },
+    {
+      "target": "_Toc246113459",
+      "label": "Hình 4.7. So sánh các chỉ số Validation của FT1, FT2 và FT3 (trung bình ± độ lệch chuẩn). Mốc FT0 được báo cáo ở Bảng 4.10.",
+      "value": "73",
+      "physical_page": 97
+    },
+    {
+      "target": "_Toc246113460",
+      "label": "Hình 4.8. Recall trung bình của mười lớp hoa có Recall thấp nhất.",
+      "value": "76",
+      "physical_page": 100
+    },
+    {
+      "target": "_Toc246113461",
+      "label": "Hình 4.9. Ma trận nhầm lẫn chuẩn hóa của M2 trên tập kiểm thử (seed 42).",
+      "value": "77",
+      "physical_page": 101
+    },
+    {
+      "target": "_Toc246113462",
+      "label": "Hình 4.10. Mười cặp lớp hoa có số lần nhầm lẫn cao nhất của M2 qua ba seed.",
+      "value": "78",
+      "physical_page": 102
+    },
+    {
+      "target": "_Toc246113463",
+      "label": "Hình 4.11. Chín ảnh M2 dự đoán sai trên tập kiểm thử (seed 42) kèm tên hoa thực tế và dự đoán theo Phụ lục A.",
+      "value": "79",
+      "physical_page": 103
+    },
+    {
+      "target": "_Toc246113464",
+      "label": "Hình 4.12. Grad-CAM của chín ảnh dự đoán đúng (M2, seed 42): ảnh đầu vào sau tiền xử lý, bản đồ nhiệt và ảnh chồng, kèm tên lớp theo Phụ lục A. (a) Ba ảnh đầu.",
+      "value": "80",
+      "physical_page": 104
+    },
+    {
+      "target": "_Toc246113465",
+      "label": "Hình 4.13. Grad-CAM của chín ảnh dự đoán sai (M2, seed 42): ảnh đầu vào sau tiền xử lý, bản đồ nhiệt và ảnh chồng, kèm tên lớp theo Phụ lục A. (a) Ba ảnh đầu.",
+      "value": "82",
+      "physical_page": 106
+    },
+    {
+      "target": "_Toc246113466",
+      "label": "Hình 4.14. AUROC trung bình ± độ lệch chuẩn của MSP và điểm Energy (−E) trên hai nhóm ảnh ngoài danh mục (thang 0–1).",
+      "value": "86",
+      "physical_page": 110
+    },
+    {
+      "target": "_Toc246113467",
+      "label": "Hình 4.15. FPR95 trung bình ± độ lệch chuẩn của MSP và điểm Energy (−E) trên hai nhóm ảnh ngoài danh mục.",
+      "value": "86",
+      "physical_page": 110
+    },
+    {
+      "target": "_Toc246113468",
+      "label": "Hình 4.16. Phân bố điểm MSP của ảnh ID, Near-OOD và Far-OOD trên mô hình M2 với seed 42.",
+      "value": "87",
+      "physical_page": 111
+    },
+    {
+      "target": "_Toc246113469",
+      "label": "Hình 4.17. Phân bố điểm Energy (−E) của ảnh ID, Near-OOD và Far-OOD trên mô hình M2 với seed 42.",
+      "value": "87",
+      "physical_page": 111
+    },
+    {
+      "target": "_Toc246113470",
+      "label": "Hình 4.18. Đường ROC của MSP và điểm Energy (−E) khi so sánh ID với Far-OOD trên mô hình M2 với seed 42.",
+      "value": "88",
+      "physical_page": 112
+    },
+    {
+      "target": "_Toc246113471",
+      "label": "Hình 4.19. Đường ROC của MSP và điểm Energy (−E) khi so sánh ID với Near-OOD trên mô hình M2 với seed 42.",
+      "value": "88",
+      "physical_page": 112
+    },
+    {
+      "target": "_Toc246113472",
+      "label": "Hình 5.1. Các chức năng của người dùng trong bản demo",
+      "value": "95",
+      "physical_page": 119
+    },
+    {
+      "target": "_Toc246113473",
+      "label": "Hình 5.2. Kiến trúc ứng dụng Flask và các hiện vật suy luận",
+      "value": "96",
+      "physical_page": 120
+    },
+    {
+      "target": "_Toc246113474",
+      "label": "Hình 5.3. Trình tự xử lý một yêu cầu nhận diện",
+      "value": "97",
+      "physical_page": 121
+    },
+    {
+      "target": "_Toc246113475",
+      "label": "Hình 5.4. Trang chính của ứng dụng",
+      "value": "101",
+      "physical_page": 125
+    },
+    {
+      "target": "_Toc246113476",
+      "label": "Hình 5.5. Kết quả Top-5 trên một ảnh thuộc tập Test",
+      "value": "102",
+      "physical_page": 126
+    },
+    {
+      "target": "_Toc246113477",
+      "label": "Hình 5.6. Cảnh báo trên một ảnh không phải hoa",
+      "value": "103",
+      "physical_page": 127
+    },
+    {
+      "target": "_Toc246113478",
+      "label": "Hình 5.7. Thông báo lỗi khi nội dung tệp không phải ảnh",
+      "value": "104",
+      "physical_page": 128
+    },
+    {
+      "target": "_Toc246113479",
+      "label": "Bảng 1.1. Ánh xạ câu hỏi nghiên cứu và thực nghiệm",
+      "value": "8",
+      "physical_page": 32
+    },
+    {
+      "target": "_Toc246113480",
+      "label": "Bảng 1.2. So sánh các nghiên cứu liên quan và định hướng nghiên cứu của đề tài",
+      "value": "13",
+      "physical_page": 37
+    },
+    {
+      "target": "_Toc246113481",
+      "label": "Bảng 2.1. Ví dụ về các phép tăng cường dữ liệu",
+      "value": "25",
+      "physical_page": 49
+    },
+    {
+      "target": "_Toc246113482",
+      "label": "Bảng 2.2. Các stage của EfficientNet-B0",
+      "value": "27",
+      "physical_page": 51
+    },
+    {
+      "target": "_Toc246113483",
+      "label": "Bảng 2.3. Vai trò của các mô hình so sánh",
+      "value": "30",
+      "physical_page": 54
+    },
+    {
+      "target": "_Toc246113484",
+      "label": "Bảng 3.1. Cấu trúc danh sách quản lý dữ liệu.",
+      "value": "39",
+      "physical_page": 63
+    },
+    {
+      "target": "_Toc246113485",
+      "label": "Bảng 3.2. Phân bố ảnh Oxford 102 Flowers theo tập dữ liệu.",
+      "value": "40",
+      "physical_page": 64
+    },
+    {
+      "target": "_Toc246113486",
+      "label": "Bảng 3.3. Quy định xử lý giá trị điểm ảnh theo mô hình.",
+      "value": "41",
+      "physical_page": 65
+    },
+    {
+      "target": "_Toc246113487",
+      "label": "Bảng 3.4. Chính sách tăng cường dữ liệu A1 trong TN2.",
+      "value": "42",
+      "physical_page": 66
+    },
+    {
+      "target": "_Toc246113488",
+      "label": "Bảng 3.5. Kiến trúc CNN M0 và số tham số.",
+      "value": "43",
+      "physical_page": 67
+    },
+    {
+      "target": "_Toc246113489",
+      "label": "Bảng 3.6. Vai trò và nguyên tắc huấn luyện của các mô hình.",
+      "value": "45",
+      "physical_page": 69
+    },
+    {
+      "target": "_Toc246113490",
+      "label": "Bảng 3.7. Cấu hình huấn luyện dùng trong TN1.",
+      "value": "46",
+      "physical_page": 70
+    },
+    {
+      "target": "_Toc246113491",
+      "label": "Bảng 3.8. Ánh xạ thiết kế thực nghiệm với câu hỏi nghiên cứu.",
+      "value": "51",
+      "physical_page": 75
+    },
+    {
+      "target": "_Toc246113492",
+      "label": "Bảng 3.9. Các phạm vi fine-tuning đã đánh giá trong TN3.",
+      "value": "53",
+      "physical_page": 77
+    },
+    {
+      "target": "_Toc246113493",
+      "label": "Bảng 3.10. Dữ liệu đã sử dụng để đánh giá cảnh báo.",
+      "value": "55",
+      "physical_page": 79
+    },
+    {
+      "target": "_Toc246113494",
+      "label": "Bảng 3.11. Các thành phần lưu trữ phục vụ đánh giá và triển khai.",
+      "value": "57",
+      "physical_page": 81
+    },
+    {
+      "target": "_Toc246113495",
+      "label": "Bảng 4.1. Cấu hình phần cứng và phần mềm thực nghiệm",
+      "value": "60",
+      "physical_page": 84
+    },
+    {
+      "target": "_Toc246113496",
+      "label": "Bảng 4.2. Cấu hình huấn luyện của mô hình EfficientNet-B0",
+      "value": "60",
+      "physical_page": 84
+    },
+    {
+      "target": "_Toc246113497",
+      "label": "Bảng 4.3. Cấu hình huấn luyện các mô hình M0, M1 và M3",
+      "value": "61",
+      "physical_page": 85
+    },
+    {
+      "target": "_Toc246113498",
+      "label": "Bảng 4.4. Kết quả đánh giá các mô hình trên tập kiểm thử Oxford 102 Flowers",
+      "value": "63",
+      "physical_page": 87
+    },
+    {
+      "target": "_Toc246113499",
+      "label": "Bảng 4.5. Kết quả Accuracy của mô hình M2 theo từng seed",
+      "value": "64",
+      "physical_page": 88
+    },
+    {
+      "target": "_Toc246113500",
+      "label": "Bảng 4.6. Khoảng tin cậy 95% của Accuracy và Macro-F1 bằng bootstrap theo ảnh",
+      "value": "69",
+      "physical_page": 93
+    },
+    {
+      "target": "_Toc246113501",
+      "label": "Bảng 4.7. Kiểm định McNemar cho các cặp M2–M1 và M2–M3 trên 819 ảnh kiểm thử",
+      "value": "69",
+      "physical_page": 93
+    },
+    {
+      "target": "_Toc246113502",
+      "label": "Bảng 4.8. Số tham số, thời gian suy luận CPU và dung lượng tệp mô hình",
+      "value": "70",
+      "physical_page": 94
+    },
+    {
+      "target": "_Toc246113503",
+      "label": "Bảng 4.9. Kết quả so sánh hai cấu hình Data Augmentation",
+      "value": "71",
+      "physical_page": 95
+    },
+    {
+      "target": "_Toc246113504",
+      "label": "Bảng 4.10. Kết quả so sánh các cấu hình Fine-tuning",
+      "value": "72",
+      "physical_page": 96
+    },
+    {
+      "target": "_Toc246113505",
+      "label": "Bảng 4.11. Chỉ số macro của M2 trên tập kiểm thử qua ba seed",
+      "value": "74",
+      "physical_page": 98
+    },
+    {
+      "target": "_Toc246113506",
+      "label": "Bảng 4.12. Mười lớp hoa có Recall thấp nhất của mô hình M2",
+      "value": "75",
+      "physical_page": 99
+    },
+    {
+      "target": "_Toc246113507",
+      "label": "Bảng 4.13. Mười cặp lớp hoa có số lần nhầm lẫn cao nhất",
+      "value": "77",
+      "physical_page": 101
+    },
+    {
+      "target": "_Toc246113508",
+      "label": "Bảng 4.14. Các nhóm dữ liệu sử dụng trong đánh giá OOD",
+      "value": "84",
+      "physical_page": 108
+    },
+    {
+      "target": "_Toc246113509",
+      "label": "Bảng 4.15. Kết quả phát hiện ảnh ngoài danh mục bằng MSP và Energy",
+      "value": "85",
+      "physical_page": 109
+    },
+    {
+      "target": "_Toc246113510",
+      "label": "Bảng 4.16. Kết quả cảnh báo tại ngưỡng cố định (trung bình ± độ lệch chuẩn qua ba seed)",
+      "value": "89",
+      "physical_page": 113
+    },
+    {
+      "target": "_Toc246113511",
+      "label": "Bảng 5.1. Đặc tả API của ứng dụng",
+      "value": "97",
+      "physical_page": 121
+    },
+    {
+      "target": "_Toc246113512",
+      "label": "Bảng 5.2. Các ca kiểm thử chức năng",
+      "value": "104",
+      "physical_page": 128
+    },
+    {
+      "target": "_Toc246113513",
+      "label": "Bảng 5.3. Thời gian phản hồi của ứng dụng trên CPU (ms, N = 100)",
+      "value": "106",
+      "physical_page": 130
+    },
+    {
+      "target": "_Toc246113514",
+      "label": "Bảng A.1. Ánh xạ lớp và tên hiển thị của Oxford 102 Flowers",
+      "value": "125",
+      "physical_page": 149
+    }
+  ],
+  "all_pagerefs_verified": true,
+  "first_three_pagerefs": [
+    {
+      "target": "Truoc_205",
+      "label": "DANH MỤC HÌNH ẢNH",
+      "value": "xv",
+      "physical_page": 18
+    },
+    {
+      "target": "Truoc_227",
+      "label": "DANH MỤC BẢNG BIỂU",
+      "value": "xviii",
+      "physical_page": 21
+    },
+    {
+      "target": "Truoc_257",
+      "label": "DANH MỤC CÁC THUẬT NGỮ VIẾT TẮT",
+      "value": "xx",
+      "physical_page": 23
+    }
+  ],
+  "appendix_refs": [
+    {
+      "target": "_Toc246113443",
+      "label": "PHỤ LỤC A BẢNG ÁNH XẠ 102 LỚP HOA OXFORD 102",
+      "value": "125",
+      "physical_page": 149
+    },
+    {
+      "target": "_Toc246113514",
+      "label": "Bảng A.1. Ánh xạ lớp và tên hiển thị của Oxford 102 Flowers",
+      "value": "125",
+      "physical_page": 149
+    }
+  ]
+}

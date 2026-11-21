@@ -1,0 +1,668 @@
+{
+  "references_count": 93,
+  "references": {
+    "1": "J. Wäldchen và P. Mäder, “Plant Species Identification Using Computer Vision Techniques: A Systematic Literature Review,” Archives of Computational Methods in Engineering, tập 25, số 2, pp. 507–543, 2018. https://doi.org/10.1007/s11831-016-9206-z",
+    "2": "Pl@ntNet, “trang giới thiệu ứng dụng”. Truy cập 10/10/2026. https://plantnet.org/en/",
+    "3": "PictureThis, “trang giới thiệu ứng dụng”. Truy cập 10/10/2026. https://www.picturethisai.com/",
+    "4": "Google, “Google Lens”. Truy cập 10/10/2026. https://search.google/ways-to-search/lens/",
+    "5": "iNaturalist, “About”. Truy cập 10/10/2026. https://www.inaturalist.org/pages/about",
+    "6": "Trần Xuân Quý, Vũ Đình Hải, “Development of a CNN-Based Application for Identifying Common Flower Species in Vietnam,” ATAC 2024, tr. 47–52. ISBN 978-604-67-3280-8, 2024. https://atac2024.aiotlab.vn/Publish-ATAC-Proceedings-ISBN-978-604-67-3280-8.pdf",
+    "7": "Nguyễn Đức Tấn, Thái Thuận Thương, “Nhận dạng một số loại cây thuốc bằng mô hình Convolutional Neural Network (CNN) trên ứng dụng di động,” Tạp chí Khoa học Đại học Cần Thơ, tập 61, số 2, tr. 80–89, 2025. https://doi.org/10.22144/ctujos.2025.048",
+    "8": "Visual Geometry Group, University of Oxford, “102 Category Flower Dataset”, dữ liệu trực tuyến. Truy cập 10/10/2026. https://www.robots.ox.ac.uk/~vgg/data/flowers/102/",
+    "9": "M. Tan và Q. V. Le, “EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks,” Proceedings of the 36th International Conference on Machine Learning, tập 97, pp. 6105–6114, 2019. https://proceedings.mlr.press/v97/tan19a.html",
+    "10": "M.-E. Nilsback và A. Zisserman, “Automated Flower Classification over a Large Number of Classes,” Sixth Indian Conference on Computer Vision, Graphics & Image Processing, pp. 722–729, 2008. https://doi.org/10.1109/ICVGIP.2008.47",
+    "11": "M. Cıbuk, U. Budak, Y. Guo, M. C. Ince và A. Sengur, “Efficient deep features selections and classification for flower species recognition,” Measurement, tập 137, pp. 7–13, 2019. https://doi.org/10.1016/j.measurement.2019.01.041",
+    "12": "H. Hiary, H. Saadeh, M. Saadeh và M. Yaqub, “Flower classification using deep convolutional neural networks,” IET Computer Vision, tập 12, số 6, pp. 855–862, 2018. https://doi.org/10.1049/iet-cvi.2017.0155",
+    "13": "M. Zhang, H. Su và J. Wen, “Classification of flower image based on attention mechanism and multi-loss attention network,” Computer Communications, tập 179, pp. 307–317, 2021. https://doi.org/10.1016/j.comcom.2021.09.001",
+    "14": "J. A. Campos-Leal, I. F. Vega-Lopez, J. R. Lopez-Arellano, J. Cervantes-Canales và A. Yee-Rendon, “Analysis of the EfficientNet architectures for flower classification,” Telematics and Computing, CCIS 2250, pp. 105–115, 2024. https://doi.org/10.1007/978-3-031-77293-1_9",
+    "15": "L. Jia, H. Zhai, X. Yuan, Y. Jiang và J. Ding, “A Parallel Convolution and Decision Fusion-Based Flower Classification Method,” Mathematics, tập 10, số 15, bài 2767, 2022. https://doi.org/10.3390/math10152767",
+    "16": "A. I. Firdaus, D. O. Djoas, R. D. Saputra, I. Anggraeny và H. A. Ningsih, “Klasifikasi Jenis Bunga Menggunakan Algoritma Convolutional Neural Network (CNN),” Elkom: Jurnal Elektronika dan Komputer, tập 18, số 2, pp. 394–404, 2026. https://doi.org/10.51903/elkom.v18i2.3238",
+    "17": "TensorFlow Datasets, “oxford_flowers102”. Truy cập 15/11/2026. https://www.tensorflow.org/datasets/catalog/oxford_flowers102",
+    "18": "G. Rajkomar và S. Pudaruth, “A Mobile App for the Identification of Flowers Using Deep Learning,” International Journal of Advanced Computer Science and Applications, tập 14, số 5, pp. 76–102, 2023. https://doi.org/10.14569/IJACSA.2023.0140508",
+    "19": "I. Goodfellow, Y. Bengio và A. Courville, “Deep Learning”, MIT Press, Cambridge, Massachusetts, 2016. https://www.deeplearningbook.org/",
+    "20": "D. Hendrycks và K. Gimpel, “A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks,” International Conference on Learning Representations, 2017. https://arxiv.org/abs/1610.02136",
+    "21": "S. Ioffe và C. Szegedy, “Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,” Proceedings of the 32nd International Conference on Machine Learning, tập 37, pp. 448–456, 2015. https://proceedings.mlr.press/v37/ioffe15.html",
+    "22": "Keras, “Transfer learning & fine-tuning”, tài liệu trực tuyến. Truy cập 08/11/2026. https://keras.io/guides/transfer_learning/",
+    "23": "N. Srivastava, G. Hinton, A. Krizhevsky, I. Sutskever và R. Salakhutdinov, “Dropout: A Simple Way to Prevent Neural Networks from Overfitting,” Journal of Machine Learning Research, tập 15, số 56, pp. 1929–1958, 2014. https://jmlr.org/papers/v15/srivastava14a.html",
+    "24": "Keras, “Probabilistic losses”, tài liệu API, mục SparseCategoricalCrossentropy. Truy cập 08/11/2026. https://keras.io/api/losses/probabilistic_losses/",
+    "25": "D. P. Kingma và J. Ba, “Adam: A Method for Stochastic Optimization,” International Conference on Learning Representations, 2015. https://arxiv.org/abs/1412.6980",
+    "26": "I. Loshchilov và F. Hutter, “Decoupled Weight Decay Regularization,” International Conference on Learning Representations, 2019. https://openreview.net/forum?id=Bkg6RiCqY7",
+    "27": "Keras, “EfficientNet models”, tài liệu API. Truy cập 08/11/2026. https://keras.io/api/applications/efficientnet/efficientnet_models/",
+    "28": "Keras, “MobileNet preprocessing utilities”, tài liệu API, mục MobileNetV2 preprocess_input. Truy cập 08/11/2026. https://keras.io/api/applications/mobilenet/mobilenet_preprocessing/",
+    "29": "C. Shorten và T. M. Khoshgoftaar, “A survey on Image Data Augmentation for Deep Learning,” Journal of Big Data, tập 6, bài 60, 2019. https://doi.org/10.1186/s40537-019-0197-0",
+    "30": "H. Zhang, M. Cisse, Y. N. Dauphin và D. Lopez-Paz, “mixup: Beyond Empirical Risk Minimization,” ICLR, 2018. https://openreview.net/forum?id=r1Ddp1-Rb",
+    "31": "S. J. Pan và Q. Yang, “A survey on transfer learning,” IEEE Transactions on Knowledge and Data Engineering, tập 22, số 10, pp. 1345–1359, 2010. https://doi.org/10.1109/TKDE.2009.191",
+    "32": "A. S. Razavian, H. Azizpour, J. Sullivan và S. Carlsson, “CNN Features Off-the-Shelf: An Astounding Baseline for Recognition,” IEEE CVPR Workshops, 2014. https://openaccess.thecvf.com/content_cvpr_workshops_2014/W15/html/Razavian_CNN_Features_Off-the-Shelf_2014_CVPR_paper.html",
+    "33": "S. Kornblith, J. Shlens và Q. V. Le, “Do better ImageNet models transfer better?,” Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 2661–2671, 2019. https://doi.org/10.1109/CVPR.2019.00277",
+    "34": "M. Tan và Q. V. Le, “EfficientNetV2: Smaller Models and Faster Training,” ICML, PMLR 139, pp. 10096–10106, 2021. https://proceedings.mlr.press/v139/tan21a.html",
+    "35": "Z. Liu, H. Mao, C.-Y. Wu, C. Feichtenhofer, T. Darrell và S. Xie, “A ConvNet for the 2020s,” IEEE/CVF CVPR, pp. 11976–11986, 2022. https://openaccess.thecvf.com/content/CVPR2022/html/Liu_A_ConvNet_for_the_2020s_CVPR_2022_paper.html",
+    "36": "A. Dosovitskiy và cộng sự, “An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,” ICLR, 2021. https://openreview.net/forum?id=YicbFdNTTy",
+    "37": "A. Howard và cộng sự, “Searching for MobileNetV3,” IEEE/CVF ICCV, pp. 1314–1324, 2019. https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html",
+    "38": "M. Sandler, A. Howard, M. Zhu, A. Zhmoginov và L.-C. Chen, “MobileNetV2: Inverted Residuals and Linear Bottlenecks,” IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 4510–4520, 2018. https://doi.org/10.1109/CVPR.2018.00474",
+    "39": "J. Hu, L. Shen và G. Sun, “Squeeze-and-Excitation Networks,” IEEE/CVF CVPR, pp. 7132–7141, 2018. https://doi.org/10.1109/CVPR.2018.00745",
+    "40": "Scikit-learn developers, “Metrics and scoring: quantifying the quality of predictions”, tài liệu trực tuyến. Truy cập 08/11/2026. https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "41": "R. R. Selvaraju, M. Cogswell, A. Das, R. Vedantam, D. Parikh và D. Batra, “Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization,” IEEE International Conference on Computer Vision, pp. 618–626, 2017. https://doi.org/10.1109/ICCV.2017.74",
+    "42": "H. Wang, Z. Wang, M. Du, F. Yang, Z. Zhang, S. Ding, P. Mardziel và X. Hu, “Score-CAM: Score-Weighted Visual Explanations for Convolutional Neural Networks,” IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops, pp. 24–25, 2020. https://arxiv.org/abs/1910.01279",
+    "43": "M.-E. Nilsback và A. Zisserman, “Delving deeper into the whorl of flower segmentation,” Image and Vision Computing, tập 28, số 6, pp. 1049–1062, 2010. https://doi.org/10.1016/j.imavis.2009.10.001",
+    "44": "C. Guo, G. Pleiss, Y. Sun và K. Q. Weinberger, “On Calibration of Modern Neural Networks,” Proceedings of the 34th International Conference on Machine Learning, tập 70, pp. 1321–1330, 2017. https://proceedings.mlr.press/v70/guo17a.html",
+    "45": "W. Liu, X. Wang, J. Owens và Y. Li, “Energy-based Out-of-distribution Detection,” Advances in Neural Information Processing Systems, tập 33, pp. 21464–21475, 2020. https://proceedings.neurips.cc/paper_files/paper/2020/hash/f5496252609c43eb8a3d147ab9b9c006-Abstract.html",
+    "46": "Flower, “Colored Flower Dataset”, phiên bản 2, Roboflow Universe, 2025. Truy cập 14/11/2026. https://universe.roboflow.com/flower-xj2ye/colored-flower-1ysyq",
+    "47": "A. Krizhevsky, “Learning Multiple Layers of Features from Tiny Images”, báo cáo kỹ thuật, 2009. https://cave.cs.toronto.edu/kriz/learning-features-2009-TR.pdf",
+    "48": "Swaroop Kumar, “CIFAR-10 PNGs in folders”, bộ dữ liệu trên Kaggle. Truy cập 14/11/2026. https://www.kaggle.com/datasets/swaroopkml/cifar10-pngs-in-folders",
+    "49": "TensorFlow Datasets, “Mã nguồn oxford_flowers102_dataset_builder.py”. Truy cập 15/11/2026. https://github.com/tensorflow/datasets/blob/master/tensorflow_datasets/datasets/oxford_flowers102/oxford_flowers102_dataset_builder.py",
+    "50": "Missouri Botanical Garden, “Plant Finder”. Truy cập 15/11/2026. https://www.missouribotanicalgarden.org/plantfinder/plantfindersearch.aspx  Hồ sơ đối chiếu ở Phụ lục A: https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?cv=5&isprofile=0&lo=1&taxonid=283036",
+    "51": "Royal Horticultural Society, “Plants: Find a plant”. Truy cập 15/11/2026. https://www.rhs.org.uk/plants  Hồ sơ đối chiếu ở Phụ lục A: https://www.rhs.org.uk/plants/99748/oenothera-speciosa/details",
+    "52": "eFloraofIndia, “Database of Plants of Indian Subcontinent”. Truy cập 15/11/2026. https://efloraofindia.com/  Hồ sơ đối chiếu ở Phụ lục A: https://efloraofindia.com/efi/paphiopedilum-micranthum/",
+    "53": "Viet Nam Creatures, “Paphiopedilum Pfitzer – Đẹp như đôi hài của cô Tấm thuở xưa!”. Truy cập 15/11/2026. https://vncreatures.net/9153-2/",
+    "54": "Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Đan Mạch”. Truy cập 15/11/2026. https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2018.04.23%20-%2016_Dan%20Mach_16.04.2018.pdf",
+    "55": "Nguyễn Đức Huy, Nguyễn Thị Thanh Hồng, Bùi Phương Anh, “Phát hiện và xác định virus gây bệnh khảm lá rau diếp ở một số tỉnh đồng bằng sông Hồng,” Tạp chí Khoa học Nông nghiệp Việt Nam, tập 16, số 4, tr. 291–300, 2018. Truy cập 15/11/2026. https://tapchi.vnua.edu.vn/wp-content/uploads/2018/08/T%E1%BA%A1p-ch%C3%AD-s%E1%BB%91-4.291-3002.pdf",
+    "56": "BotanyVN, “Cơ sở dữ liệu thực vật Việt Nam”. Truy cập 15/11/2026. https://www.botanyvn.com/  Hồ sơ đối chiếu ở Phụ lục A: https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Calendula+officinalis",
+    "57": "National Parks Board Singapore, “Flora & Fauna Web”. Truy cập 15/11/2026. https://www.nparks.gov.sg/florafaunaweb  Hồ sơ đối chiếu ở Phụ lục A: https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5881",
+    "58": "Viện Di truyền Nông nghiệp, “Danh mục các công trình công bố trên các tạp chí năm 2009”. Truy cập 15/11/2026. https://agi.gov.vn/vi/danh-muc-bai-bao-trong-nuoc/957/danh-muc-cac-cong-trinh-cong-bo-tren-cac-tap-chi-nam-2009",
+    "59": "Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Nhật Bản”. Truy cập 15/11/2026. https://ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/36_Nhat%20Ban_18.3.2020.pdf",
+    "60": "Đại học Y Dược Thành phố Hồ Chí Minh, “Ô đầu – Aconitum sp. – Ranunculaceae”. Truy cập 15/11/2026. https://mplant.ump.edu.vn/index.php/o-dau-aconitum-sp-ranunculaceae/",
+    "61": "Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Hàn Quốc”. Truy cập 15/11/2026. https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02_Han%20Quoc.pdf",
+    "62": "Tra cứu Dược liệu, “Cơ sở dữ liệu cây thuốc và dược liệu”. Truy cập 15/11/2026. https://tracuuduoclieu.vn/  Hồ sơ đối chiếu ở Phụ lục A: https://tracuuduoclieu.vn/khoan-dong-hoa.html",
+    "63": "Royal Horticultural Society, “RHS Digital Collections”. Truy cập 15/11/2026. https://collections.rhs.org.uk/  Hồ sơ đối chiếu ở Phụ lục A: https://collections.rhs.org.uk/view/92492/cirsium-vulgare?limit=12&offset=39&q=must%2Cmetadata.Genus.en.keyword%2Cterm%2CCirsium",
+    "64": "iFlora, “Plant fact sheets”. Truy cập 15/11/2026. https://www.i-flora.com/en/fact-sheets/  Hồ sơ đối chiếu ở Phụ lục A: https://www.i-flora.com/en/fact-sheets/phylogenetic-tree/art/show/trollius-europaeus.html",
+    "65": "Phạm Thị Thanh Mai, “Diversity of Asteraceae medicinal plants in My Hiep commune, Cao Lanh district, Dong Thap province,” TNU Journal of Science and Technology, tập 230, số 01, tr. 404–411, 2025. Truy cập 15/11/2026. https://doi.org/10.34238/tnu-jst.10272",
+    "66": "Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Hà Lan”. Truy cập 15/11/2026. https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02__Ha%20Lan.pdf",
+    "67": "Đỗ Văn Hải, Hoàng Văn Hùng, Đàm Thị Hạnh, “Ứng dụng GIS và kỹ thuật AHP đánh giá thích hợp đất trồng cây dược liệu cát cánh tại tỉnh Lào Cai,” Tạp chí Khoa học Nông nghiệp Việt Nam, tập 22, số 10, tr. 1323–1336, 2024. Truy cập 15/11/2026. https://tapchi.vnua.edu.vn/wp-content/uploads/2024/10/tap-chi-so-10.8.pdf",
+    "68": "The Jerusalem Botanical Gardens, “Garden Explorer: Plant collections”. Truy cập 15/11/2026. https://jbg.gardenexplorer.org/  Hồ sơ đối chiếu ở Phụ lục A: https://jbg.gardenexplorer.org/taxon-21493.aspx",
+    "69": "Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ New Zealand”. Truy cập 15/11/2026. https://hocxuatnhapkhau.com/wp-content/uploads/2024/11/34_new-zealand_24.2.2017.pdf",
+    "70": "Royal Botanic Gardens, Kew, “Fire lily”. Truy cập 15/11/2026. https://www.kew.org/plants/fire-lily",
+    "71": "North Carolina State University Extension, “Plant Toolbox”. Truy cập 15/11/2026. https://plants.ces.ncsu.edu/  Hồ sơ đối chiếu ở Phụ lục A: https://plants.ces.ncsu.edu/plants/celosia-argentea/",
+    "72": "Royal Botanic Gardens, Kew, “Medicinal Plant Names Services”. Truy cập 15/11/2026. https://mpns.science.kew.org/  Hồ sơ đối chiếu ở Phụ lục A: https://mpns.science.kew.org/mpns-portal/drugDetail?drugName=prince+of+wales+feathers",
+    "73": "Kwantlen Polytechnic University, “KPU Plant Database”. Truy cập 15/11/2026. https://plantdatabase.kpu.ca/  Hồ sơ đối chiếu ở Phụ lục A: https://plantdatabase.kpu.ca/Plant/eral",
+    "74": "Võ Minh Sơn, Phạm Hồng Ban, Lê Thị Hương, “Đa dạng loài và chi họ Gừng ở xã Bình Chuẩn, Nga My và Xiềng My thuộc Khu bảo tồn thiên nhiên Pù Huống, Nghệ An,” Tạp chí Khoa học Lâm nghiệp, số 2, tr. 3769–3774, 2015. Truy cập 15/11/2026. https://vafs.gov.vn/vn/wp-content/uploads/sites/2/2015/08/Tap-chi-KHLN-so-2_2015_bai-1-Vo-Minh-Son.pdf",
+    "75": "Cục Bảo vệ thực vật, “Danh mục vật thể thuộc diện kiểm dịch thực vật được phép nhập khẩu từ Úc”. Truy cập 15/11/2026. https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/48_Uc_25.7.2019.pdf",
+    "76": "Đỗ Tất Lợi, “Thủy tiên”. Truy cập 15/11/2026. https://www.dotatloi.com/nhung-cay-thuoc-va-vi-thuoc-viet-nam/ket-qua-tra-cuu/thuy-tien",
+    "77": "Nguyễn Thị Hồng Nhung, Bùi Thị Hồng Nhụy, Bùi Thị Hồng, Đặng Văn Đông, “Kết quả tạo giống hoa lay ơn chất lượng cao và không bị khô đầu lá bằng lai hữu tính,” Tạp chí Khoa học và Công nghệ Nông nghiệp Việt Nam, số 05(126), 2021. Truy cập 15/11/2026. https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-10/tc1_3.pdf",
+    "78": "Floricode, “VBN codes: E-Barcodes”. Truy cập 15/11/2026. https://www.floricode.com/Portals/0/Downloads/VBN%20codes/E-Barcodes.pdf?ver=sohFrDHHGjoGRs8Dt8DzzQ%3D%3D",
+    "79": "Royal Botanic Gardens, Kew, “Plants of the World Online”. Truy cập 15/11/2026. https://powo.science.kew.org/  Hồ sơ đối chiếu ở Phụ lục A: https://powo.science.kew.org/taxon/283703-1",
+    "80": "Chi cục Kiểm lâm An Giang, “Hồ sơ loài số 2723 trong cơ sở dữ liệu thực vật”. Truy cập 15/11/2026. https://www.kiemlamangiang.gov.vn/index.php?id=2723&page=front&tuychon=chitietloai",
+    "81": "Bảo tàng Sinh học, Trường Đại học Đà Lạt, “Primula cardioeides W.W.Sm. & H.R.Fletcher 1942”. Truy cập 15/11/2026. https://museum.dlu.edu.vn/handle/2710/1301?locale=en",
+    "82": "Đinh Thái Hoàng, Nguyễn Thị Thanh Hải, “Đánh giá sinh trưởng, tiềm năng sinh khối và năng suất hạt của tập đoàn giống hướng dương nhập nội,” Tạp chí Khoa học Nông nghiệp Việt Nam, tập 22, số 2, tr. 158–167, 2024. Truy cập 15/11/2026. https://tapchi.vnua.edu.vn/wp-content/uploads/2024/02/tap-chi-so-2.2.pdf",
+    "83": "Phùng Thị Thanh Mai, “Nghiên cứu một số biện pháp kỹ thuật để hoàn thiện quy trình nhân nhanh trong nuôi cấy mô hoa phong lữ thảo”, Khóa luận tốt nghiệp, Trường Đại học Hùng Vương. Truy cập 15/11/2026. https://thuvien.hvu.edu.vn/KIPOSDATA1/TomTat/LuanVan_DeTai/7000_263201895151Phung_T_Thanh_Mai.pdf",
+    "84": "University of California Botanical Garden at Berkeley, “Shrubby Poppies in California”. Truy cập 15/11/2026. https://botanicalgarden.berkeley.edu/learn/garden-stories/shrubby-poppies-in-california/",
+    "85": "Nông Văn Duy và cộng sự, “Thành phần loài và hiện trạng bảo tồn chi Đỗ quyên (Rhododendron L.) ở Lâm Đồng,” Tạp chí Khoa học Lâm nghiệp, số 2, 2014. Truy cập 15/11/2026. https://vafs.gov.vn/wp-content/uploads/sites/2/2014/07/Nong-Van-Duy_Thanh-phan-loai...-chi-Do-quyen.pdf",
+    "86": "Nguyễn Trường Duy, Nguyễn Quốc Bảo, Phạm Văn Ngọt và Đặng Văn Sơn, “Đa dạng hệ thực vật đất ngập nước tự nhiên vùng Đồng Tháp Mười,” HCMCOUJS – Kỹ thuật và Công nghệ, tập 18, số 1, tr. 34–44, 2023, doi: 10.46223/HCMCOUJS.tech.vi.18.1.2369.2023. Truy cập 20/11/2026. https://journalofscience.ou.edu.vn/index.php/tech-vi/article/download/2369/1874",
+    "87": "Trần Đức Trung, Nguyễn Văn Viết và Bùi Quang Đãng, “Đánh giá đa dạng di truyền và cấu trúc quần thể chanh leo (Passiflora edulis Sim.) nhập nội bằng chỉ thị SRAP và ISSR,” Tạp chí Khoa học Nông nghiệp Việt Nam, tập 20, số 4, tr. 425–435, 2022. Truy cập 20/11/2026. https://tapchi.vnua.edu.vn/wp-content/uploads/2022/03/tap-chi-so-4.2.pdf",
+    "88": "Khoa Dược, Trường Đại học Tôn Đức Thắng, “Đại (Sứ)”. Truy cập 15/11/2026. https://pharmacy.tdtu.edu.vn/duoc-lieu/dai-su",
+    "89": "Trần Thị Ngọc Hải, “So sánh đặc điểm hình thái và giải phẫu loài Dâm bụt phù dung (Hibiscus mutabilis L.) và Dâm bụt rìa (Hibiscus schizopetalus Hook.f.) thuộc chi Dâm bụt Hibiscus – họ Bông (Malvaceae),” Tạp chí Khoa học và Công nghệ, Trường Đại học Nguyễn Tất Thành, số 18, 2022, doi: 10.55401/rxnh8g97. Truy cập 20/11/2026. https://jst.ntt.edu.vn/index.php/jst/article/download/91/55/1454",
+    "90": "Nguyễn Trọng Cần và cộng sự, “So sánh đặc điểm hình thái và sinh trưởng của các chi dong riềng (Cannaceae) ở một số tỉnh Đồng bằng sông Cửu Long,” Tạp chí Khoa học Trường Đại học Cần Thơ, số 33, tr. 21–28, 2014. Truy cập 20/11/2026. https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/1937",
+    "91": "Học viện Nông nghiệp Việt Nam, “Đánh giá đa dạng di truyền của chi lan huệ (Hippeastrum Herb.) ở Việt Nam bằng chỉ thị phân tử”. Truy cập 15/11/2026. https://qlkh.vnua.edu.vn/Chi-tiet-de-tai-4923.aspx",
+    "92": "Bảo tàng Sinh học, Trường Đại học Đà Lạt, “Ruellia simplex C.Wright 1870”. Truy cập 15/11/2026. https://museum.dlu.edu.vn/handle/2710/1330",
+    "93": "V. Đ. Nguyễn, X. Q. Vũ và N. K. Ngô, “Lăng tiêu,” Cây hoa chữa bệnh (Hoa trị liệu pháp), Hà Nội: NXB Y học, 2005, tr. 172. Truy cập 20/11/2026. https://www.thuvienlamdong.org.vn/Files/Books/60422.pdf"
+  },
+  "used_locations": {
+    "1": [
+      455
+    ],
+    "2": [
+      455
+    ],
+    "3": [
+      455
+    ],
+    "4": [
+      455
+    ],
+    "5": [
+      455
+    ],
+    "6": [
+      456
+    ],
+    "7": [
+      456
+    ],
+    "8": [
+      459,
+      527,
+      574,
+      620,
+      855,
+      882,
+      884
+    ],
+    "9": [
+      461,
+      633,
+      706,
+      708,
+      766,
+      767,
+      767,
+      769,
+      770,
+      784,
+      1053
+    ],
+    "10": [
+      527,
+      882
+    ],
+    "11": [
+      527
+    ],
+    "12": [
+      527
+    ],
+    "13": [
+      527
+    ],
+    "14": [
+      527
+    ],
+    "15": [
+      527,
+      529,
+      534,
+      538,
+      577
+    ],
+    "16": [
+      527,
+      531,
+      532,
+      534,
+      539
+    ],
+    "17": [
+      574,
+      884,
+      2247
+    ],
+    "18": [
+      585
+    ],
+    "19": [
+      621,
+      627,
+      629,
+      633,
+      656,
+      665,
+      666
+    ],
+    "20": [
+      624,
+      860,
+      1237
+    ],
+    "21": [
+      643,
+      645
+    ],
+    "22": [
+      645,
+      703,
+      1108,
+      1110,
+      1143
+    ],
+    "23": [
+      646
+    ],
+    "24": [
+      655
+    ],
+    "25": [
+      658
+    ],
+    "26": [
+      658
+    ],
+    "27": [
+      672,
+      787,
+      959,
+      973
+    ],
+    "28": [
+      672,
+      959
+    ],
+    "29": [
+      674,
+      692
+    ],
+    "30": [
+      674
+    ],
+    "31": [
+      702
+    ],
+    "32": [
+      702
+    ],
+    "33": [
+      702
+    ],
+    "34": [
+      706
+    ],
+    "35": [
+      706
+    ],
+    "36": [
+      706
+    ],
+    "37": [
+      706
+    ],
+    "38": [
+      766,
+      767,
+      769,
+      1056
+    ],
+    "39": [
+      766,
+      767,
+      769
+    ],
+    "40": [
+      816,
+      822,
+      826,
+      829
+    ],
+    "41": [
+      839,
+      842,
+      843,
+      853
+    ],
+    "42": [
+      855
+    ],
+    "43": [
+      855
+    ],
+    "44": [
+      862
+    ],
+    "45": [
+      868,
+      1237
+    ],
+    "46": [
+      1220,
+      1230,
+      1856
+    ],
+    "47": [
+      1220,
+      1233,
+      1859
+    ],
+    "48": [
+      1220
+    ],
+    "49": [
+      2247
+    ],
+    "50": [
+      2261
+    ],
+    "51": [
+      2262,
+      2280,
+      2289,
+      2298,
+      2307,
+      2325,
+      2334,
+      2343,
+      2352,
+      2361,
+      2370,
+      2389,
+      2407,
+      2416,
+      2425,
+      2444,
+      2453,
+      2462,
+      2480,
+      2489,
+      2508,
+      2517,
+      2526,
+      2535,
+      2544,
+      2553,
+      2562,
+      2598,
+      2599,
+      2608,
+      2617,
+      2618,
+      2627,
+      2636,
+      2646,
+      2655,
+      2673,
+      2683,
+      2692,
+      2701,
+      2710,
+      2719,
+      2728,
+      2737,
+      2756,
+      2765,
+      2774,
+      2783,
+      2784,
+      2793,
+      2802,
+      2811,
+      2820,
+      2821,
+      2830,
+      2839,
+      2857,
+      2866,
+      2875,
+      2876,
+      2885,
+      2894,
+      2895,
+      2904,
+      2914,
+      2923,
+      2932,
+      2941,
+      2950,
+      2951,
+      2960,
+      2978,
+      2996,
+      3024,
+      3033,
+      3042,
+      3043,
+      3061,
+      3070,
+      3079,
+      3098,
+      3107,
+      3116,
+      3143,
+      3152,
+      3180,
+      3189
+    ],
+    "52": [
+      2271
+    ],
+    "53": [
+      2273
+    ],
+    "54": [
+      2282,
+      2657,
+      2934,
+      3035
+    ],
+    "55": [
+      2291
+    ],
+    "56": [
+      2300,
+      2309,
+      2473,
+      2491,
+      2943,
+      2969,
+      2971,
+      2989,
+      3005,
+      3006,
+      3026,
+      3054,
+      3127,
+      3136
+    ],
+    "57": [
+      2316,
+      2471
+    ],
+    "58": [
+      2318
+    ],
+    "59": [
+      2327,
+      2546,
+      2564,
+      2730,
+      2832,
+      2905
+    ],
+    "60": [
+      2336
+    ],
+    "61": [
+      2354
+    ],
+    "62": [
+      2363,
+      2380,
+      2712,
+      3072,
+      3118,
+      3191
+    ],
+    "63": [
+      2379
+    ],
+    "64": [
+      2398
+    ],
+    "65": [
+      2409
+    ],
+    "66": [
+      2418,
+      2519,
+      2528,
+      2537,
+      2721
+    ],
+    "67": [
+      2427
+    ],
+    "68": [
+      2434
+    ],
+    "69": [
+      2436
+    ],
+    "70": [
+      2443
+    ],
+    "71": [
+      2498,
+      2580,
+      2589,
+      3097,
+      3171
+    ],
+    "72": [
+      2499
+    ],
+    "73": [
+      2571
+    ],
+    "74": [
+      2610
+    ],
+    "75": [
+      2629
+    ],
+    "76": [
+      2637
+    ],
+    "77": [
+      2648
+    ],
+    "78": [
+      2664
+    ],
+    "79": [
+      2674,
+      2747,
+      2987,
+      3015,
+      3052,
+      3088,
+      3125,
+      3134,
+      3161,
+      3162
+    ],
+    "80": [
+      2685
+    ],
+    "81": [
+      2738
+    ],
+    "82": [
+      2749
+    ],
+    "83": [
+      2758
+    ],
+    "84": [
+      2848
+    ],
+    "85": [
+      2916
+    ],
+    "86": [
+      2925
+    ],
+    "87": [
+      2962
+    ],
+    "88": [
+      2998
+    ],
+    "89": [
+      3017
+    ],
+    "90": [
+      3081
+    ],
+    "91": [
+      3090
+    ],
+    "92": [
+      3154
+    ],
+    "93": [
+      3182
+    ]
+  },
+  "unused": [],
+  "undefined": [],
+  "first_appearance_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93
+  ],
+  "sequential_first_appearance": true
+}

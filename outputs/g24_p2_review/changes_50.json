@@ -1,0 +1,49 @@
+{
+  "base_sha256": "bcd39371a220021cd2eccb18a5189592a6b62b2bdf05b7d49e80c7237b976a10",
+  "changes": [
+    {
+      "type": "reference",
+      "before": "[50] Missouri Botanical Garden, “Plant Finder”. [Online]. Available: https://www.missouribotanicalgarden.org/plantfinder/plantfindersearch.aspx; https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?cv=5&isprofile=0&lo=1&taxonid=283036. [Accessed: 15/11/2026].",
+      "after": "[50] Missouri Botanical Garden, “Oenothera speciosa – Plant Finder”. [Online]. Available: https://www.missouribotanicalgarden.org/plantfinder/plantfindersearch.aspx; https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?cv=5&isprofile=0&lo=1&taxonid=283036. [Accessed: 21/11/2026]."
+    },
+    {
+      "type": "reference",
+      "before": "[63] Royal Horticultural Society, “RHS Digital Collections”. [Online]. Available: https://collections.rhs.org.uk/; https://collections.rhs.org.uk/view/92492/cirsium-vulgare?limit=12&offset=39&q=must%2Cmetadata.Genus.en.keyword%2Cterm%2CCirsium. [Accessed: 15/11/2026].",
+      "after": "[63] Royal Horticultural Society, “Cirsium vulgare – spear thistle,” RHS Plant Profile. [Online]. Available: https://www.rhs.org.uk/plants/3847/cirsium-vulgare/details. [Accessed: 21/11/2026]."
+    },
+    {
+      "type": "reference",
+      "before": "[77] T. H. N. Nguyễn, T. H. N. Bùi, T. H. Bùi, and V. Đ. Đặng, “Kết quả tạo giống hoa lay ơn chất lượng cao và không bị khô đầu lá bằng lai hữu tính,” Tạp chí Khoa học và Công nghệ Nông nghiệp Việt Nam, no. 05(126), 2021. [Online]. Available: https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-10/tc1_3.pdf. [Accessed: 15/11/2026].",
+      "after": "[77] T. H. N. Nguyễn, T. H. N. Bùi, T. H. Bùi, and V. Đ. Đặng, “Kết quả tạo giống hoa lay ơn chất lượng cao và không bị khô đầu lá bằng lai hữu tính,” Tạp chí Khoa học và Công nghệ Nông nghiệp Việt Nam, no. 05(126), pp. 7–13, 2021. [Online]. Available: https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-10/tc2_3.pdf. [Accessed: 21/11/2026]."
+    },
+    {
+      "type": "reference",
+      "before": "[84] University of California Botanical Garden at Berkeley, “Shrubby Poppies in California”. [Online]. Available: https://botanicalgarden.berkeley.edu/learn/garden-stories/shrubby-poppies-in-california/. [Accessed: 15/11/2026].",
+      "after": "[84] S. Warsh, “Shrubby Poppies in California,” UC Botanical Garden at Berkeley, May 30, 2025. [Online]. Available: https://botanicalgarden.berkeley.edu/learn/garden-stories/shrubby-poppies-in-california/. [Accessed: 21/11/2026]."
+    },
+    {
+      "type": "appendix_source_hyperlink",
+      "label_before": "RHS Collections",
+      "label_after": "RHS Plants",
+      "before": "https://collections.rhs.org.uk/view/92492/cirsium-vulgare?limit=12&offset=39&q=must%2Cmetadata.Genus.en.keyword%2Cterm%2CCirsium",
+      "after": "https://www.rhs.org.uk/plants/3847/cirsium-vulgare/details"
+    },
+    {
+      "type": "appendix_source_hyperlink",
+      "label_before": "VAAS",
+      "label_after": "VAAS",
+      "before": "https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-10/tc1_3.pdf",
+      "after": "https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-10/tc2_3.pdf"
+    },
+    {
+      "type": "appendix_source_hyperlink",
+      "label_before": "VAFS",
+      "label_after": "VAFS",
+      "before": "https://vafs.gov.vn/wp-content/uploads/sites/2/2014/07/Nong-Van-Duy_Thanh-phan-loai...-chi-Do-quyen.pdf",
+      "after": "https://vjfs.vafs.gov.vn/js/article/download/115/105"
+    }
+  ],
+  "red_action": "All89 red paragraphs retained",
+  "blue_action": "All23 blue paragraphs retained",
+  "G24_status": "Source verification expanded; global closure pending unresolved evidence list"
+}

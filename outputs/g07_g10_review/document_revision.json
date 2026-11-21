@@ -1,0 +1,196 @@
+{
+  "source": "D:\\KHÓA LUẬN TỐT NGHIỆP\\41_BaoCaoKLTN_XuLy_G01_G10.docx",
+  "source_sha256": "1428058853cfece9a12c50c9cc58d68bbb507e9cafc809a7ccc0dd421065d847",
+  "source_unchanged": true,
+  "output": "D:\\KHÓA LUẬN TỐT NGHIỆP\\42_BaoCaoKLTN_HoanThien_G07_G10.docx",
+  "output_sha256": "ebee201d331ed135d76b2fe9902c5bf776ca6ce8a5e266605d193c3b53056ddd",
+  "scope": [
+    "G07",
+    "G10"
+  ],
+  "G04": "open; no global cleanup or final TOC update",
+  "G11": "not started; training algorithm and contributions 1–3 preserved",
+  "experimental_results_changed": false,
+  "changes": [
+    {
+      "old": "Ứng dụng dự kiến: tích hợp mô hình, chọn ngưỡng vận hành và kiểm thử riêng",
+      "new": "Ứng dụng Flask: tích hợp mô hình, ngưỡng cố định và kiểm thử cục bộ"
+    },
+    {
+      "old": "MT5. Thiết kế ứng dụng web cho phép tải ảnh và tra cứu Top-5. Tên hiển thị ưu tiên tiếng Việt đã đối chiếu, sau đó đến tên khoa học và nhãn tiếng Anh. Kiểm thử chức năng, cảnh báo và thời gian phản hồi thuộc giai đoạn triển khai.",
+      "new": "MT5. Xây dựng ứng dụng web Flask cho phép tải ảnh và trả về Top-5 lớp hoa với tên hiển thị ưu tiên tiếng Việt đã đối chiếu, sau đó đến tên khoa học và nhãn tiếng Anh; tích hợp cảnh báo tại ngưỡng cố định; kiểm thử chức năng, tính nhất quán suy luận và thời gian phản hồi. Kết quả triển khai và kiểm thử cục bộ được trình bày ở Chương 5."
+    },
+    {
+      "removed_resolved_duplicate": "Gợi ý viết lại: MT5. Xây dựng ứng dụng web (Flask) cho phép tải ảnh và trả về Top-5 loài hoa với tên hiển thị ưu tiên tiếng Việt đã đối chiếu, sau đó đến tên khoa học và nhãn tiếng Anh; tích hợp cảnh báo ảnh ngoài danh mục tại ngưỡng cố định; kiểm thử chức năng, tính nhất quán suy luận và thời gian phản hồi (Chương 5)."
+    },
+    {
+      "old": "Đề tài đóng góp một quy trình so sánh bốn mô hình trên cùng tập kiểm thử, kết quả khảo sát tăng cường dữ liệu và phạm vi tinh chỉnh, cùng phân tích theo lớp và các trường hợp dự đoán sai. Phần ứng dụng dự kiến tích hợp mô hình với bảng tên hiển thị, danh sách Top-5 và cơ chế cảnh báo ảnh ngoài danh mục.",
+      "new": "Đề tài đóng góp một quy trình so sánh bốn mô hình trên cùng tập kiểm thử, kết quả khảo sát tăng cường dữ liệu và phạm vi tinh chỉnh, cùng phân tích theo lớp và các trường hợp dự đoán sai. Mô hình M2 A1 + FT3 seed 42 đã được tích hợp vào bản demo Flask với bảng tên hiển thị, Top-5 và cảnh báo tại ngưỡng cố định; bằng chứng kiểm thử được trình bày trong Chương 5."
+    },
+    {
+      "old": "Đ4. Ứng dụng web nhận diện hoa có kiểm chứng. Mô hình được tích hợp vào ứng dụng Flask với bảng ánh xạ 102 lớp sang tên hiển thị tiếng Việt có nguồn đối chiếu (Phụ lục A). Ứng dụng được kiểm thử chức năng, kiểm tra nhất quán suy luận giữa web và môi trường huấn luyện theo (5.2) và đo thời gian phản hồi theo (5.1) (Thuật toán 5.1, Chương 5).",
+      "new": "Đ4. Ứng dụng web nhận diện hoa có kiểm chứng. Mô hình M2 được tích hợp vào Flask với bảng ánh xạ đủ 102 chỉ số lớp sang mã Oxford và tên hiển thị theo Phụ lục A. Tên hiển thị ưu tiên tiếng Việt đã đối chiếu, sau đó đến tên khoa học và nhãn tiếng Anh; thông tin chưa xác minh được ghi rõ. Ứng dụng có kiểm thử chức năng, đối chiếu Top-5 qua HTTP với notebook và đối chiếu toàn bộ 102 điểm tại mô-đun suy luận, đồng thời đo thời gian phản hồi cục bộ (Chương 5)."
+    },
+    {
+      "old": "Đối với ứng dụng web, quá trình kiểm thử dự kiến tập trung vào các chức năng chính gồm tải ảnh, xử lý ảnh đầu vào, dự đoán tên loài và hiển thị danh sách năm kết quả có điểm dự đoán cao nhất (Top-5). Ngoài các trường hợp ảnh hợp lệ, hệ thống sẽ được kiểm tra với tệp không đúng định dạng hoặc ảnh không thể đọc nhằm đánh giá khả năng xử lý lỗi và phản hồi thông báo phù hợp cho người dùng.",
+      "new": "Ứng dụng web đã được kiểm thử cục bộ với ảnh JPG, PNG, ảnh có EXIF xoay, kênh alpha và ảnh xám; đồng thời kiểm tra thiếu tệp, tệp quá cỡ và nội dung không giải mã được. Bảng 5.2 ghi kết quả mười ca kiểm thử; TC01 và TC02 đều trả Top-5 và không cảnh báo trên hai tệp mẫu đã chọn. Kết quả này không đồng nghĩa mọi ảnh thuộc danh mục đều không bị cảnh báo."
+    },
+    {
+      "old": "Nghiên cứu đánh giá xác suất Softmax lớn nhất (MSP) và điểm năng lượng để khảo sát khả năng phân biệt ảnh trong và ngoài danh mục. Khi triển khai ứng dụng, đề tài sẽ chọn phương pháp và ngưỡng cảnh báo, sau đó kiểm tra hiệu quả trên ảnh trong và ngoài danh mục.",
+      "new": "Nghiên cứu đánh giá xác suất Softmax lớn nhất (MSP) và điểm năng lượng để khảo sát khả năng phân biệt ảnh trong và ngoài danh mục. Bản demo dùng luật kết hợp với ngưỡng được cố định từ ID Validation của M2 seed 42; ảnh ngoài danh mục chỉ dùng đánh giá sau khi hiệu chỉnh. Kết quả cảnh báo tại ngưỡng cố định được trình bày ở mục 4.5.4 và cách tích hợp trong mục 5.3."
+    },
+    {
+      "old": "Thực nghiệm đã đo thời gian suy luận của mô hình trên CPU. Khi triển khai web, thời gian từ lúc nhận ảnh đến khi trả kết quả sẽ được đo riêng. Ngưỡng vận hành sẽ được chọn trên tập phát triển và được kiểm thử trên dữ liệu dành riêng cho bước đánh giá ứng dụng.",
+      "new": "Thời gian suy luận mô hình trên CPU trong Chương 4 được phân biệt với phép đo web ở Chương 5. Bản demo đã có 100 số đo HTTP localhost sau 10 yêu cầu khởi động, tách thời gian handler máy chủ và các bước xử lý. Ngưỡng cảnh báo chỉ được hiệu chỉnh trên ID Validation; nghiệm thu trên máy của thành viên khác chưa thực hiện."
+    },
+    {
+      "old": "Về mặt thực tiễn, đề tài hướng đến xây dựng ứng dụng web hỗ trợ nhận diện ảnh theo 102 lớp hoa, cung cấp kết quả dự đoán Top-5 và thông tin tham khảo về loài hoa. Việc kiểm thử chức năng và đánh giá thời gian phản hồi dự kiến góp phần xác định khả năng vận hành của hệ thống. Tuy nhiên, kết quả đánh giá trên Oxford 102 Flowers chỉ phản ánh chất lượng nhận diện trong phạm vi dữ liệu và điều kiện thực nghiệm tương ứng, chưa đủ cơ sở để khẳng định hiệu quả đối với mọi hình ảnh hoa được chụp trong thực tế tại Việt Nam.",
+      "new": "Về mặt thực tiễn, nhóm đã xây dựng bản demo Flask hỗ trợ nhận diện ảnh theo 102 lớp hoa, cung cấp Top-5 và tên tham khảo theo bảng đối chiếu. Kiểm thử chức năng, tính nhất quán và thời gian phản hồi cục bộ được trình bày ở Chương 5. Phạm vi này chưa bao gồm nghiệm thu trên máy khác hoặc đánh giá đại diện trên ảnh chụp thực tế."
+    },
+    {
+      "old": "Bản báo cáo hiện tại gồm bốn chương. Chương 1 trình bày bối cảnh, mục tiêu và phạm vi. Chương 2 trình bày cơ sở lý thuyết. Chương 3 mô tả dữ liệu và phương pháp thực nghiệm. Chương 4 trình bày kết quả và thảo luận. Thiết kế chi tiết, giao diện và kiểm thử ứng dụng sẽ được trình bày sau khi triển khai web.",
+      "new": "Ngoài các trang đầu, khóa luận gồm năm chương và phần kết luận. Chương 1 trình bày bối cảnh, bài toán, mục tiêu, nghiên cứu liên quan và đóng góp của nhóm. Chương 2 trình bày cơ sở lý thuyết. Chương 3 mô tả dữ liệu và phương pháp. Chương 4 trình bày thực nghiệm và phân tích kết quả. Chương 5 trình bày yêu cầu, kiến trúc, API, giao diện, suy luận và kiểm thử ứng dụng Flask. Phần Kết luận tổng hợp kết quả theo MT1–MT5, các đóng góp, hạn chế và hướng phát triển."
+    },
+    {
+      "removed_resolved_duplicate": "Gợi ý viết lại: Ngoài phần mở đầu, khóa luận gồm năm chương và phần kết luận. Chương 1 trình bày bối cảnh, bài toán, mục tiêu, câu hỏi nghiên cứu, các nghiên cứu liên quan và đóng góp của đề tài. Chương 2 trình bày cơ sở lý thuyết về CNN, học chuyển giao, EfficientNet-B0, các chỉ số đánh giá, Grad-CAM và cảnh báo ngoài danh mục. Chương 3 mô tả dữ liệu, quy trình huấn luyện hai giai đoạn (Thuật toán 3.1), thiết kế thực nghiệm và luật cảnh báo (Thuật toán 3.2). Chương 4 trình bày kết quả thực nghiệm và thảo luận theo RQ1–RQ4. Chương 5 trình bày thiết kế, xây dựng và kiểm thử ứng dụng web (Thuật toán 5.1). Phần Kết luận tổng hợp kết quả, đóng góp, hạn chế và hướng phát triển."
+    },
+    {
+      "old": "Nghiên cứu chọn M2 với cấu hình A1 + FT3 để phát triển ứng dụng. Gói triển khai dự kiến gồm checkpoint, bảng ánh xạ lớp và cấu hình tiền xử lý tương ứng.",
+      "new": "Bản demo sử dụng M2 A1 + FT3 seed 42, khôi phục từ checkpoint đã lưu và xuất thành artifacts/m2_seed42.keras. Gói suy luận gồm mô hình, labels.json, thresholds.json và mã tiền xử lý; tệp ngưỡng lưu mã băm SHA-256 của mô hình để kiểm tra tương thích khi khởi động. Việc đóng gói không huấn luyện lại M0–M3."
+    },
+    {
+      "old": "Sau khi có mô-đun suy luận web, đề tài sẽ đối chiếu tensor sau tiền xử lý, logits, thứ tự Top-5 và ánh xạ tên trên cùng các ảnh mẫu. Quyết định cảnh báo sẽ được kiểm tra sau khi chọn phương pháp và ngưỡng.",
+      "new": "Mô hình khôi phục đã được đối chiếu với logits TN4 trên 819 ảnh Test. Kiểm thử web tiếp tục đối chiếu thứ tự và điểm Top-5 qua HTTP trên 30 ảnh; toàn bộ 102 xác suất được kiểm tra riêng bằng hàm suy luận của web trong môi trường cục bộ. Đây là đối chiếu các điểm Softmax và thứ tự nhãn, không phải xác nhận đã so sánh trực tiếp mọi tensor trung gian hoặc toàn bộ logits qua API."
+    },
+    {
+      "old": "Kết quả hiệu năng hiện có là thời gian suy luận mô hình trên CPU. Sau khi tích hợp web, đề tài sẽ đo riêng thời gian phản hồi API và trình duyệt, đồng thời tách thời gian nạp mô hình lần đầu khỏi các lượt đã nạp.",
+      "new": "Hồ sơ hiệu năng có phép đo CPU của mô hình trong Chương 4 và phép đo bản demo cục bộ trong Chương 5. Với web, nhóm lưu 100 thời gian HTTP sau 10 yêu cầu khởi động, thời gian handler và các thành phần xử lý. Máy chủ nạp mô hình một lần; thời gian nạp lần đầu nằm ngoài phép đo. Trình duyệt chỉ có số đo minh họa, chưa có thống kê 100 lượt trình duyệt."
+    },
+    {
+      "old": "RQ4",
+      "new": "MT5"
+    },
+    {
+      "old": "Phân tích Grad-CAM trên ảnh minh họa và so sánh MSP với điểm Energy.",
+      "new": "Kiểm thử chức năng và đối chiếu suy luận web–notebook; đo thời gian phản hồi cục bộ."
+    },
+    {
+      "old": "Quan sát bản đồ nhiệt, AUROC và FPR95.",
+      "new": "Số ca đạt; Top-5 trùng thứ tự; sai lệch Softmax; trung bình, trung vị và phân vị 95% thời gian."
+    },
+    {
+      "old": "4.5 và 4.6.4",
+      "new": "Chương 5"
+    },
+    {
+      "old": "HTTP 200; Top-5 hợp lệ",
+      "new": "HTTP 200; Top-5 hợp lệ; không cảnh báo (warning=false)"
+    },
+    {
+      "old": "Ảnh JPG thuộc 102 lớp",
+      "new": "Ảnh JPG image_08125.jpg thuộc tập Test"
+    },
+    {
+      "old": "Top-5, không cảnh báo",
+      "new": "Top-5, không cảnh báo trên tệp mẫu này"
+    },
+    {
+      "old": "HTTP 200; Top-5 hợp lệ",
+      "new": "HTTP 200; Top-5 hợp lệ; không cảnh báo (warning=false)"
+    },
+    {
+      "old": "Ảnh PNG thuộc 102 lớp",
+      "new": "PNG chuyển từ ảnh TC01, giữ cùng điểm ảnh đã giải mã"
+    },
+    {
+      "old": "Top-5, không cảnh báo",
+      "new": "Top-5, không cảnh báo trên tệp mẫu này"
+    },
+    {
+      "old": "Bảng 5.2 tổng hợp các ca kiểm thử được chạy bằng tests/check_demo.py qua HTTP localhost. Ảnh EXIF được so sánh với ảnh có cùng điểm ảnh đã xoay thủ công; hai danh sách Top-5 trùng nhau. Hai ca OOD dùng các ảnh cụ thể được lưu tên trong hồ sơ kiểm thử. Mười ca này kiểm tra chức năng, không thay thế phép đánh giá độ nhạy của cảnh báo trên toàn bộ tập OOD.",
+      "new": "Bảng 5.2 tổng hợp các ca kiểm thử đã chạy bằng tests/check_demo.py qua HTTP localhost. TC01 dùng image_08125.jpg; TC02 là PNG chuyển từ ảnh TC01, không phải một ảnh độc lập. Hồ sơ web_tests.json ghi warning=false cho cả hai và mã kiểm thử đưa điều kiện không cảnh báo vào tiêu chí đạt. Ảnh EXIF được so với cùng điểm ảnh xoay thủ công. Các ca OOD dùng ảnh cụ thể để kiểm tra nhánh cảnh báo; mười ca chức năng không thay thế đánh giá OOD trên toàn tập."
+    },
+    {
+      "old": "Tính nhất quán được kiểm tra trên 30 ảnh Test, gồm 18 ảnh trong nhóm minh họa và 12 ảnh bổ sung. Top-5 qua HTTP khớp đúng thứ tự 30/30 ảnh với logits notebook TN4; sai lệch lớn nhất trên các điểm Top-5 là 0.000002861. Đối chiếu riêng toàn bộ 102 xác suất bằng mô hình đã xuất trong môi trường cục bộ có sai lệch lớn nhất 0.000002563. API phục vụ chỉ trả Top-5, vì vậy phép đo toàn bộ 102 điểm là kiểm tra cục bộ bổ sung, không được gọi là toàn bộ véc-tơ trả qua HTTP.",
+      "new": "Tính nhất quán được kiểm tra trên 30 ảnh Test, gồm 18 ảnh trong nhóm minh họa và 12 ảnh bổ sung. Top-5 qua HTTP khớp đúng thứ tự 30/30 ảnh với logits TN4; sai lệch điểm Top-5 lớn nhất là 0,000002861. Kiểm tra bổ sung bằng Predictor.infer, dùng đúng tf.function của bản web, đối chiếu toàn bộ 102 điểm và cho sai lệch tối đa 0,000002861. Kiểm tra mô hình cục bộ ở chế độ eager trước đó cho sai lệch 0,000002563. Ba kết quả có phạm vi khác nhau; API công khai chỉ trả Top-5."
+    },
+    {
+      "old": "Thời gian phía máy chủ được phân rã theo công thức (5.1). T_up ở đây là thời gian đọc trường multipart và nội dung tệp sau khi Flask nhận yêu cầu, không phải toàn bộ thời gian truyền qua mạng. T_dec gồm xác minh và giải mã bằng Pillow; với JPEG chuẩn, bước giải mã TensorFlow nằm trong phần T_pre để tái sử dụng đúng pipeline Test. T_inf đo gọi mô hình đến khi có logits; T_post đo Softmax, tra nhãn và dựng cấu trúc kết quả. T_resp là thời gian xử lý trong handler, chưa bao gồm truyền JSON và cập nhật trình duyệt.",
+      "new": "Công thức (5.1) mô tả gần đúng thời gian handler máy chủ bằng tổng các thành phần được ghi. T_up là thời gian đọc multipart trong handler, không phải toàn bộ thời gian truyền qua mạng. T_dec gồm xác minh và giải mã bằng Pillow; giải mã JPEG bằng TensorFlow được tính trong T_pre. T_inf đo gọi mô hình đến khi nhận logits; T_post gồm Softmax, tra nhãn và dựng kết quả. T_resp được đo riêng trong handler, có thêm chi phí điều phối Python nhỏ giữa các mốc đo, chưa gồm truyền JSON hoặc cập nhật giao diện. Do đó không dùng tổng các thành phần như một đẳng thức tuyệt đối với server_total."
+    },
+    {
+      "old": "Độ nhất quán được kiểm tra theo tiêu chí (5.2). Trên Top-5 do API trả, Δ = 0.000002861 < 10⁻⁴ và 30/30 danh sách trùng thứ tự. Kiểm tra toàn bộ 102 điểm trong mô hình cục bộ cho Δ = 0.000002563. Chưa trả toàn bộ 102 xác suất qua endpoint công khai.",
+      "new": "Công thức (5.2) áp dụng cho véc-tơ 102 điểm tại mô-đun suy luận: p_web được lấy từ Predictor.infer dùng tf.function, còn p_nb được tính từ logits TN4 trên cùng ảnh. Trên 30 ảnh, sai lệch tối đa là 0,000002861 < 10⁻⁴. Qua HTTP, kiểm tra độc lập xác nhận Top-5 trùng thứ tự 30/30 ảnh và sai lệch các điểm được trả tối đa 0,000002861. Không diễn giải phép kiểm tra mô-đun thành việc API đã trả và đối chiếu toàn bộ 102 điểm."
+    },
+    {
+      "old": "2: try xác minh nội dung ảnh; kiểm tra giới hạn điểm ảnh; xoay EXIF; chuyển RGB, ghép alpha lên nền trắng nếu cần",
+      "new": "2: try img ← giải mã F; kiểm tra định dạng và giới hạn điểm ảnh; xoay EXIF; chuyển RGB, ghép alpha trên nền trắng nếu cần"
+    },
+    {
+      "old": "9:k ← L.mã_Oxford[c]; thêm (L.tên_hiển_thị[k], L.tên_khoa_học[k], p_c) vào danh sách kết quả",
+      "new": "9: r ← L[c]; thêm (r.mã_Oxford, r.tên_hiển_thị, r.tên_khoa_học, p_c) vào Top-5"
+    },
+    {
+      "old": "11:return JSON {top1, top5, cảnh_báo = w, thông_báo, thời_gian_ms}",
+      "new": "11: return JSON {model_id, top1, top5, warning = w, message, scores, timings_ms}"
+    },
+    {
+      "equation": "(5.1)",
+      "change": "= to approximation symbol; no measurement changed"
+    },
+    {
+      "format": "Đ4: bold title only; normal body"
+    }
+  ],
+  "word_layout_verified": "scoped: modified G07 sections, Chapter 5, Conclusion; not final submission/global TOCs",
+  "layout_review": {
+    "pdf": "42_layout_checked.pdf",
+    "pdf_sha256": "ff132bfcb3704bda518a5b1744d12d7b0dff1eed52d4bdd153131000ee7899e4",
+    "pages": 159,
+    "chapter_5_physical_pages": [
+      113,
+      126
+    ],
+    "conclusion_physical_pages": [
+      127,
+      129
+    ],
+    "reviewed_physical_pages": [
+      27,
+      28,
+      29,
+      36,
+      37,
+      38,
+      39,
+      40,
+      77,
+      78,
+      79,
+      80,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129
+    ],
+    "text_changed_pages_vs_v2_within_reviewed_scope": [
+      36,
+      37
+    ],
+    "global_TOC_updated": false,
+    "source_41_unchanged": true
+  }
+}

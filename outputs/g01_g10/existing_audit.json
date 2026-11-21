@@ -1,0 +1,33 @@
+{
+  "hash": "dHash 64-bit",
+  "grayscale_resize": "9x8 LANCZOS",
+  "delta": 5,
+  "candidate_pairs": 6,
+  "candidate_test_images": 3,
+  "visual_review": {
+    "confirmed_near_duplicate": 6
+  },
+  "mcnemar": [
+    {
+      "seed": 42,
+      "only_m1_correct": 28,
+      "only_m2_correct": 17,
+      "p_two_sided": 0.1351564508456704,
+      "m2_minus_m1_pp": -1.3431013431013383
+    },
+    {
+      "seed": 52,
+      "only_m1_correct": 34,
+      "only_m2_correct": 16,
+      "p_two_sided": 0.015346677832630107,
+      "m2_minus_m1_pp": -2.19780219780219
+    },
+    {
+      "seed": 62,
+      "only_m1_correct": 19,
+      "only_m2_correct": 68,
+      "p_two_sided": 1.2351631890150023e-07,
+      "m2_minus_m1_pp": 5.982905982905984
+    }
+  ]
+}

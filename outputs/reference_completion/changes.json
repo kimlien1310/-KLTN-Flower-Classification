@@ -1,0 +1,243 @@
+{
+  "source_sha256": "bde4d6b84f2ba7b0bdaa24ac4c92c72bbe2cda8e91c934413f504cabe7308d53",
+  "baseline_hashes": {
+    "D:\\KHÓA LUẬN TỐT NGHIỆP\\47_BaoCaoKLTN_Sua_ThamChieu.docx": "bde4d6b84f2ba7b0bdaa24ac4c92c72bbe2cda8e91c934413f504cabe7308d53",
+    "D:\\KHÓA LUẬN TỐT NGHIỆP\\KET_QUA_SUA_THAM_CHIEU.md": "0c711173ad6fa3efb2c292c3f74b349c79196bf3586cb744bdc433b440a738d6",
+    "D:\\KHÓA LUẬN TỐT NGHIỆP\\46_BaoCaoKLTN_KeThua_G07_G10_KhacPhuc_P0.docx": "db59bd25a60f96df8e5cce74ed473a90f28a1a36422594dc5afbc3a85cc95391"
+  },
+  "removed": [
+    {
+      "id": "R013",
+      "p47": 893,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "Sau khi loại ba ảnh Test, số ảnh còn lại được thống kê theo class_id (chỉ số đầu ra 0–101, ánh xạ tại Phụ lục A). Mỗi dòng dưới đây liệt kê các lớp có cùng số ảnh.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R014",
+      "p47": 894,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "3 ảnh/lớp: 35.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R015",
+      "p47": 895,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "4 ảnh/lớp: 0, 10, 16, 19, 20, 21, 22, 25, 29, 30, 31, 42, 66, 69, 79, 95.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R016",
+      "p47": 896,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "5 ảnh/lớp: 1, 2, 4, 7, 8, 9, 13, 15, 27, 28, 36, 46, 58, 60, 61, 62, 63, 67, 68, 91.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R017",
+      "p47": 897,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "6 ảnh/lớp: 3, 14, 17, 34, 37, 39, 44, 47, 52, 65, 70, 86, 87, 99.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R018",
+      "p47": 898,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "7 ảnh/lớp: 23, 45, 53, 55, 57, 88, 93, 94, 101.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R019",
+      "p47": 899,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "8 ảnh/lớp: 11, 12, 24, 26, 32, 71, 92, 100.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R020",
+      "p47": 900,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "9 ảnh/lớp: 5, 6, 18, 48, 50, 51, 80, 85, 98.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R021",
+      "p47": 901,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "10 ảnh/lớp: 41, 64, 72, 81.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R022",
+      "p47": 902,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "11 ảnh/lớp: 33, 54, 59, 75, 76.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R023",
+      "p47": 903,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "12 ảnh/lớp: 56, 83.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R024",
+      "p47": 904,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "13 ảnh/lớp: 38, 40, 78, 84, 97.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R025",
+      "p47": 905,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "16 ảnh/lớp: 82, 89, 96.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R026",
+      "p47": 906,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "17 ảnh/lớp: 74.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R027",
+      "p47": 907,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "18 ảnh/lớp: 90.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R028",
+      "p47": 908,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "19 ảnh/lớp: 43.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R029",
+      "p47": 909,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "20 ảnh/lớp: 73.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R030",
+      "p47": 910,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "25 ảnh/lớp: 77.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R031",
+      "p47": 911,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "text": "26 ảnh/lớp: 49.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Danh sách số ảnh theo class_id; trường ở sau dấu kết câu, không thuộc một câu dẫn. Bảng 4.4 là bảng chỉ số mô hình, không phải bảng phân bố lớp.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R049",
+      "p47": 1434,
+      "section": "4.2.1 Kết quả đánh giá các mô hình trên tập kiểm thử",
+      "text": "Cột cuối báo cáo Accuracy trên 816 ảnh sau khi loại các mã 1676, 4737 và 5191 theo kết quả rà dHash. Các cột còn lại dùng đầy đủ 819 ảnh Test. Mọi giá trị là trung bình ± độ lệch chuẩn mẫu qua ba seed.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Đoạn chú giải ngay dưới Bảng 4.4; không có nhãn/câu dẫn chứa trường. Xóa trường rỗng không làm mất chú giải hoặc liên kết trong câu.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R050",
+      "p47": 1435,
+      "section": "4.2.1 Kết quả đánh giá các mô hình trên tập kiểm thử",
+      "text": "M1 seed 42 và 52 dừng sau 10 epoch không cải thiện MCA. Riêng seed 62 còn tính giảm Validation Loss khi hòa MCA là cải thiện. Bảng dùng kết quả của lần chạy gốc. Accuracy của M2 ít dao động hơn qua ba seed (SD 0,49 so với 4,48 điểm phần trăm).",
+      "action": "removed_empty_redundant_field",
+      "reason": "Đoạn chú giải ngay dưới Bảng 4.4; không có nhãn/câu dẫn chứa trường. Xóa trường rỗng không làm mất chú giải hoặc liên kết trong câu.",
+      "visible_text_preserved": true
+    },
+    {
+      "id": "R070",
+      "p47": 1903,
+      "section": "4.5.4 Đánh giá cảnh báo tại ngưỡng cố định",
+      "text": "Theo thứ tự seed 42, 52 và 62, ngưỡng MSP đơn lần lượt là 0,802294, 0,731925 và 0,696108. Ngưỡng Energy đơn là 3,501824, 3,278253 và 2,776173. Các cặp ngưỡng (MSP, Energy) của luật kết hợp lần lượt là (0,654928; 2,038614), (0,568113; 2,011471) và (0,540580; 1,252273). Số liệu trong bảng dùng ngưỡng trước khi làm tròn.",
+      "action": "removed_empty_redundant_field",
+      "reason": "Đoạn ngưỡng của §4.5.4 liên quan Bảng 4.16 đã được dẫn ở đoạn trước; trường rỗng Bang_4_4 ở cuối đoạn không phục vụ câu dẫn đó.",
+      "visible_text_preserved": true
+    }
+  ],
+  "moved": 0,
+  "unresolved": 0,
+  "new_pagerefs": [
+    {
+      "label": "DANH MỤC HÌNH ẢNH",
+      "target": "Truoc_205",
+      "old_static_page": "xii",
+      "field": "PAGEREF Truoc_205 \\* roman \\h",
+      "result": "xv",
+      "source": "Microsoft Word F9 on checking copy"
+    },
+    {
+      "label": "DANH MỤC BẢNG BIỂU",
+      "target": "Truoc_227",
+      "old_static_page": "xiv",
+      "field": "PAGEREF Truoc_227 \\* roman \\h",
+      "result": "xviii",
+      "source": "Microsoft Word F9 on checking copy"
+    },
+    {
+      "label": "DANH MỤC CÁC THUẬT NGỮ VIẾT TẮT",
+      "target": "Truoc_257",
+      "old_static_page": "xv",
+      "field": "PAGEREF Truoc_257 \\* roman \\h",
+      "result": "xx",
+      "source": "Microsoft Word F9 on checking copy"
+    }
+  ],
+  "preserved": {
+    "body_text": true,
+    "table_xml": true,
+    "math_xml": true,
+    "drawing_xml": true,
+    "other_zip_parts": true
+  }
+}

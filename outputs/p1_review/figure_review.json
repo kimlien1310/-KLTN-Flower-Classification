@@ -1,0 +1,191 @@
+[
+  {
+    "media": "word/media/image19.png",
+    "size_48": [
+      1080,
+      992
+    ],
+    "size_41": [
+      1385,
+      1273
+    ],
+    "resize_comparison": [
+      {
+        "resampler": "LANCZOS",
+        "mean_abs_pixel_error": 0.9110386371612549
+      },
+      {
+        "resampler": "BICUBIC",
+        "mean_abs_pixel_error": 0.5916554927825928
+      },
+      {
+        "resampler": "BILINEAR",
+        "mean_abs_pixel_error": 0.4673710763454437
+      }
+    ],
+    "visual_review": "All seven extracted images viewed in full; sample IDs, labels, heatmaps and overlays readable. Keep original media; no necessity to regenerate or replace identified.",
+    "action": "preserved"
+  },
+  {
+    "media": "word/media/image20.png",
+    "size_48": [
+      1176,
+      878
+    ],
+    "size_41": [
+      1423,
+      1063
+    ],
+    "resize_comparison": [
+      {
+        "resampler": "LANCZOS",
+        "mean_abs_pixel_error": 0.6795289516448975
+      },
+      {
+        "resampler": "BICUBIC",
+        "mean_abs_pixel_error": 0.46137571334838867
+      },
+      {
+        "resampler": "BILINEAR",
+        "mean_abs_pixel_error": 0.33081331849098206
+      }
+    ],
+    "visual_review": "All seven extracted images viewed in full; sample IDs, labels, heatmaps and overlays readable. Keep original media; no necessity to regenerate or replace identified.",
+    "action": "preserved"
+  },
+  {
+    "media": "word/media/image21.png",
+    "size_48": [
+      1176,
+      836
+    ],
+    "size_41": [
+      1530,
+      1088
+    ],
+    "resize_comparison": [
+      {
+        "resampler": "LANCZOS",
+        "mean_abs_pixel_error": 0.5115413069725037
+      },
+      {
+        "resampler": "BICUBIC",
+        "mean_abs_pixel_error": 0.3589042127132416
+      },
+      {
+        "resampler": "BILINEAR",
+        "mean_abs_pixel_error": 0.3661555051803589
+      }
+    ],
+    "visual_review": "All seven extracted images viewed in full; sample IDs, labels, heatmaps and overlays readable. Keep original media; no necessity to regenerate or replace identified.",
+    "action": "preserved"
+  },
+  {
+    "media": "word/media/image22.png",
+    "size_48": [
+      1176,
+      815
+    ],
+    "size_41": [
+      1490,
+      1033
+    ],
+    "resize_comparison": [
+      {
+        "resampler": "LANCZOS",
+        "mean_abs_pixel_error": 0.6756340265274048
+      },
+      {
+        "resampler": "BICUBIC",
+        "mean_abs_pixel_error": 0.4435948133468628
+      },
+      {
+        "resampler": "BILINEAR",
+        "mean_abs_pixel_error": 0.3448158800601959
+      }
+    ],
+    "visual_review": "All seven extracted images viewed in full; sample IDs, labels, heatmaps and overlays readable. Keep original media; no necessity to regenerate or replace identified.",
+    "action": "preserved"
+  },
+  {
+    "media": "word/media/image23.png",
+    "size_48": [
+      1126,
+      842
+    ],
+    "size_41": [
+      1422,
+      1063
+    ],
+    "resize_comparison": [
+      {
+        "resampler": "LANCZOS",
+        "mean_abs_pixel_error": 0.6118133664131165
+      },
+      {
+        "resampler": "BICUBIC",
+        "mean_abs_pixel_error": 0.41139501333236694
+      },
+      {
+        "resampler": "BILINEAR",
+        "mean_abs_pixel_error": 0.32223033905029297
+      }
+    ],
+    "visual_review": "All seven extracted images viewed in full; sample IDs, labels, heatmaps and overlays readable. Keep original media; no necessity to regenerate or replace identified.",
+    "action": "preserved"
+  },
+  {
+    "media": "word/media/image24.png",
+    "size_48": [
+      1176,
+      836
+    ],
+    "size_41": [
+      1528,
+      1087
+    ],
+    "resize_comparison": [
+      {
+        "resampler": "LANCZOS",
+        "mean_abs_pixel_error": 0.6513083577156067
+      },
+      {
+        "resampler": "BICUBIC",
+        "mean_abs_pixel_error": 0.41785842180252075
+      },
+      {
+        "resampler": "BILINEAR",
+        "mean_abs_pixel_error": 0.29700061678886414
+      }
+    ],
+    "visual_review": "All seven extracted images viewed in full; sample IDs, labels, heatmaps and overlays readable. Keep original media; no necessity to regenerate or replace identified.",
+    "action": "preserved"
+  },
+  {
+    "media": "word/media/image25.png",
+    "size_48": [
+      1176,
+      816
+    ],
+    "size_41": [
+      1491,
+      1034
+    ],
+    "resize_comparison": [
+      {
+        "resampler": "LANCZOS",
+        "mean_abs_pixel_error": 0.5749994516372681
+      },
+      {
+        "resampler": "BICUBIC",
+        "mean_abs_pixel_error": 0.3896051347255707
+      },
+      {
+        "resampler": "BILINEAR",
+        "mean_abs_pixel_error": 0.33247292041778564
+      }
+    ],
+    "visual_review": "All seven extracted images viewed in full; sample IDs, labels, heatmaps and overlays readable. Keep original media; no necessity to regenerate or replace identified.",
+    "action": "preserved"
+  }
+]

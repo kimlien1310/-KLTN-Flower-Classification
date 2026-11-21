@@ -1,0 +1,135 @@
+{
+  "cells_checked": 16,
+  "all_match": true,
+  "checks": [
+    {
+      "configuration": "FT0",
+      "metric": "val_accuracy",
+      "mean_percent": 95.48230000000001,
+      "sample_sd_pp": 0.2441999999999993,
+      "word_display": "95,48 ± 0,24",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT0",
+      "metric": "val_macro_f1",
+      "mean_percent": 95.34909999999998,
+      "sample_sd_pp": 0.05450247700792787,
+      "word_display": "95,35 ± 0,05",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT0",
+      "metric": "val_mca",
+      "mean_percent": 95.26766666666667,
+      "sample_sd_pp": 0.12688988664717898,
+      "word_display": "95,27 ± 0,13",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT0",
+      "metric": "val_top5",
+      "mean_percent": 99.18599999999999,
+      "sample_sd_pp": 0.18651083078469985,
+      "word_display": "99,19 ± 0,19",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT1",
+      "metric": "val_accuracy",
+      "mean_percent": 97.68009768009767,
+      "sample_sd_pp": 0.12210012210012167,
+      "word_display": "97,68 ± 0,12",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT1",
+      "metric": "val_macro_f1",
+      "mean_percent": 97.60446095101223,
+      "sample_sd_pp": 0.1453233536007418,
+      "word_display": "97,60 ± 0,15",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT1",
+      "metric": "val_mca",
+      "mean_percent": 97.49491860992498,
+      "sample_sd_pp": 0.2479358566630939,
+      "word_display": "97,49 ± 0,25",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT1",
+      "metric": "val_top5",
+      "mean_percent": 99.51159951159951,
+      "sample_sd_pp": 0.12210012210011456,
+      "word_display": "99,51 ± 0,12",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT2",
+      "metric": "val_accuracy",
+      "mean_percent": 97.92429792429793,
+      "sample_sd_pp": 0.24420024420024333,
+      "word_display": "97,92 ± 0,24",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT2",
+      "metric": "val_macro_f1",
+      "mean_percent": 97.75695283284067,
+      "sample_sd_pp": 0.177416139816656,
+      "word_display": "97,76 ± 0,18",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT2",
+      "metric": "val_mca",
+      "mean_percent": 97.65803588862532,
+      "sample_sd_pp": 0.1318441498107478,
+      "word_display": "97,66 ± 0,13",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT2",
+      "metric": "val_top5",
+      "mean_percent": 99.67439967439968,
+      "sample_sd_pp": 0.07049453836259141,
+      "word_display": "99,67 ± 0,07",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT3",
+      "metric": "val_accuracy",
+      "mean_percent": 98.20919820919819,
+      "sample_sd_pp": 0.18651101729571157,
+      "word_display": "98,21 ± 0,19",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT3",
+      "metric": "val_macro_f1",
+      "mean_percent": 98.06746399007294,
+      "sample_sd_pp": 0.20748126585739374,
+      "word_display": "98,07 ± 0,21",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT3",
+      "metric": "val_mca",
+      "mean_percent": 97.9969955090607,
+      "sample_sd_pp": 0.1175206662034861,
+      "word_display": "98,00 ± 0,12",
+      "matches_rounding": true
+    },
+    {
+      "configuration": "FT3",
+      "metric": "val_top5",
+      "mean_percent": 99.7964997964998,
+      "sample_sd_pp": 0.14098907672518282,
+      "word_display": "99,80 ± 0,14",
+      "matches_rounding": true
+    }
+  ],
+  "input_precision_note": "FT0 uses six-decimal notebook outputs; verification of displayed rounding, not fresh checkpoint inference."
+}

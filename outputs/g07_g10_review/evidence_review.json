@@ -1,0 +1,280 @@
+{
+  "reviewed_at_utc": "2026-11-20T15:06:20.406811+00:00",
+  "operation": "offline review of existing evidence; no training, inference, HTTP, or new timing measurement",
+  "scope": [
+    "G07",
+    "G10"
+  ],
+  "source_sha256": {
+    "41_BaoCaoKLTN_XuLy_G01_G10.docx": "1428058853cfece9a12c50c9cc58d68bbb507e9cafc809a7ccc0dd421065d847",
+    "outputs\\g01_g10\\web_tests.json": "1546f56b1ca0730b08c01b627de36ed960b528475e2371743d71d4e01166d1ba",
+    "outputs\\g01_g10\\http_timings.json": "b248e82e3086019fe857f24714f01d8a2c3723ed8d0b0662881ce86a879f73db",
+    "outputs\\g01_g10\\additional_tests.json": "6ce779109e7e20c1254f8059507a4c95fc16432cd4adba3c3866e7b150ac8973",
+    "outputs\\g01_g10\\model_verification.json": "46e006d96f918c982b7d853d5820743334550a64bd4cb2bc9e471ba7e92be3cc",
+    "artifacts\\thresholds.json": "d158c02fb551da64a6e14b6252b389d5201fab038dfb9dc3701793438372b418",
+    "artifacts\\m2_seed42.keras": "dbf1a10e33121aa134be0121b00bb62f4996b56bf2c0152fb6c9c07d42a2be9a",
+    "tests\\check_demo.py": "7ed04307f7f6b89e1b137a4b51fd9ebd24ed6aa67dca308db39401969bd3e682",
+    "tests\\check_additional.py": "44fd3daf18765bb3f98497282831b6d8415808a50464e9e081292086fa43070a",
+    "web\\app.py": "f11c0b760caf695f547bef5809b26fd5cdaf2ede07c1ee3527ff68023cba8c09",
+    "web\\inference.py": "0e3481f5333ff3ecb3028d9507c17c103e45429707d963dcb983a0e4b48a0209"
+  },
+  "source_files_unchanged": true,
+  "functional_cases": [
+    {
+      "case": "TC01",
+      "saved_http_status": 200,
+      "saved_passed": true,
+      "saved_warning": false,
+      "report_expected": "Top-5, không cảnh báo",
+      "report_actual": "HTTP 200; Top-5 hợp lệ",
+      "warning_false_explicitly_verified": true
+    },
+    {
+      "case": "TC02",
+      "saved_http_status": 200,
+      "saved_passed": true,
+      "saved_warning": false,
+      "report_expected": "Top-5, không cảnh báo",
+      "report_actual": "HTTP 200; Top-5 hợp lệ",
+      "warning_false_explicitly_verified": true
+    },
+    {
+      "case": "TC03",
+      "saved_http_status": 200,
+      "saved_passed": true,
+      "saved_warning": false,
+      "report_expected": "Ảnh đúng hướng, kết quả như ảnh đã xoay tay",
+      "report_actual": "HTTP 200; Top-5 hợp lệ",
+      "warning_false_explicitly_verified": null
+    },
+    {
+      "case": "TC04",
+      "saved_http_status": 200,
+      "saved_passed": true,
+      "saved_warning": false,
+      "report_expected": "Chuyển RGB, dự đoán bình thường",
+      "report_actual": "HTTP 200; Top-5 hợp lệ",
+      "warning_false_explicitly_verified": null
+    },
+    {
+      "case": "TC05",
+      "saved_http_status": 200,
+      "saved_passed": true,
+      "saved_warning": true,
+      "report_expected": "Chuyển RGB, dự đoán bình thường",
+      "report_actual": "HTTP 200; Top-5 hợp lệ; có cảnh báo",
+      "warning_false_explicitly_verified": null
+    },
+    {
+      "case": "TC06",
+      "saved_http_status": 200,
+      "saved_passed": true,
+      "saved_warning": true,
+      "report_expected": "Hiển thị cảnh báo",
+      "report_actual": "HTTP 200; Top-5 hợp lệ; có cảnh báo",
+      "warning_false_explicitly_verified": null
+    },
+    {
+      "case": "TC07",
+      "saved_http_status": 200,
+      "saved_passed": true,
+      "saved_warning": true,
+      "report_expected": "Hiển thị cảnh báo",
+      "report_actual": "HTTP 200; Top-5 hợp lệ; có cảnh báo",
+      "warning_false_explicitly_verified": null
+    },
+    {
+      "case": "TC08",
+      "saved_http_status": 422,
+      "saved_passed": true,
+      "saved_warning": null,
+      "report_expected": "Lỗi 422 “Không đọc được ảnh”",
+      "report_actual": "HTTP 422; Thông báo lỗi JSON",
+      "warning_false_explicitly_verified": null
+    },
+    {
+      "case": "TC09",
+      "saved_http_status": 400,
+      "saved_passed": true,
+      "saved_warning": null,
+      "report_expected": "Lỗi 400 về dung lượng",
+      "report_actual": "HTTP 400; Thông báo lỗi JSON",
+      "warning_false_explicitly_verified": null
+    },
+    {
+      "case": "TC10",
+      "saved_http_status": 400,
+      "saved_passed": true,
+      "saved_warning": null,
+      "report_expected": "Lỗi 400 yêu cầu chọn ảnh",
+      "report_actual": "HTTP 400; Thông báo lỗi JSON",
+      "warning_false_explicitly_verified": null
+    }
+  ],
+  "consistency": {
+    "http_top5_images": 30,
+    "http_top5_matches": 30,
+    "http_top5_max_delta": 2.86102294921875e-06,
+    "local_eager_all102_max_delta": 2.562999725341797e-06,
+    "local_compiled_all102": {
+      "images": 30,
+      "top5_order_matches": 30,
+      "max_softmax_delta": 2.86102294921875e-06,
+      "scope": "local Predictor.infer using the same tf.function as the server; not a full-vector HTTP response"
+    },
+    "note": "HTTP returns Top-5 only; full 102-vector evidence is local serving-module evidence."
+  },
+  "benchmark": {
+    "raw_records": 100,
+    "warmup_recorded": 10,
+    "stored_summary_matches_raw": {
+      "http_loopback_ms": {
+        "mean": true,
+        "median": true,
+        "p95": true
+      },
+      "decode": {
+        "mean": true,
+        "median": true,
+        "p95": true
+      },
+      "inference": {
+        "mean": true,
+        "median": true,
+        "p95": true
+      },
+      "postprocess": {
+        "mean": true,
+        "median": true,
+        "p95": true
+      },
+      "preprocess": {
+        "mean": true,
+        "median": true,
+        "p95": true
+      },
+      "receive": {
+        "mean": true,
+        "median": true,
+        "p95": true
+      },
+      "server_total": {
+        "mean": true,
+        "median": true,
+        "p95": true
+      }
+    },
+    "table_5_3": [
+      {
+        "component": "T_up + T_dec",
+        "recorded": [
+          "9.024",
+          "8.032",
+          "15.528"
+        ],
+        "recomputed_3_decimals": [
+          "9.024",
+          "8.032",
+          "15.528"
+        ],
+        "match": true
+      },
+      {
+        "component": "T_pre",
+        "recorded": [
+          "10.498",
+          "9.742",
+          "14.012"
+        ],
+        "recomputed_3_decimals": [
+          "10.498",
+          "9.742",
+          "14.012"
+        ],
+        "match": true
+      },
+      {
+        "component": "T_inf",
+        "recorded": [
+          "38.368",
+          "36.406",
+          "45.472"
+        ],
+        "recomputed_3_decimals": [
+          "38.368",
+          "36.406",
+          "45.472"
+        ],
+        "match": true
+      },
+      {
+        "component": "T_post",
+        "recorded": [
+          "2.075",
+          "2.006",
+          "3.264"
+        ],
+        "recomputed_3_decimals": [
+          "2.075",
+          "2.006",
+          "3.264"
+        ],
+        "match": true
+      },
+      {
+        "component": "T_resp (5.1)",
+        "recorded": [
+          "59.989",
+          "57.856",
+          "75.206"
+        ],
+        "recomputed_3_decimals": [
+          "59.989",
+          "57.856",
+          "75.206"
+        ],
+        "match": true
+      }
+    ],
+    "unallocated_handler_overhead_ms": {
+      "mean": 0.02524901181459427,
+      "median": 0.024199718609452248,
+      "p95": 0.03832005895674228
+    },
+    "note": "Handler server_total contains small Python/bookkeeping intervals outside the five timed parts; equation must include overhead or be described as approximate."
+  },
+  "g07_requirements": {
+    "chapter5_present": true,
+    "conclusion_present": true,
+    "contributions_present": {
+      "Đ1": true,
+      "Đ2": true,
+      "Đ3": true,
+      "Đ4": true
+    },
+    "algorithms_present": {
+      "3.1": true,
+      "3.2": true,
+      "5.1": true
+    },
+    "equations_present_as_omml": {
+      "(3.1)": true,
+      "(3.2)": true,
+      "(3.3)": true,
+      "(3.4)": true,
+      "(3.5)": true,
+      "(5.1)": true,
+      "(5.2)": true
+    },
+    "stale_application_descriptions": [
+      "Đề tài đóng góp một quy trình so sánh bốn mô hình trên cùng tập kiểm thử, kết quả khảo sát tăng cường dữ liệu và phạm vi tinh chỉnh, cùng phân tích theo lớp và các trường hợp dự đoán sai. Phần ứng dụng dự kiến tích hợp mô hình với bảng tên hiển thị, danh sách Top-5 và cơ chế cảnh báo ảnh ngoài danh mục.",
+      "Đối với ứng dụng web, quá trình kiểm thử dự kiến tập trung vào các chức năng chính gồm tải ảnh, xử lý ảnh đầu vào, dự đoán tên loài và hiển thị danh sách năm kết quả có điểm dự đoán cao nhất (Top-5). Ngoài các trường hợp ảnh hợp lệ, hệ thống sẽ được kiểm tra với tệp không đúng định dạng hoặc ảnh không thể đọc nhằm đánh giá khả năng xử lý lỗi và phản hồi thông báo phù hợp cho người dùng.",
+      "Bản báo cáo hiện tại gồm bốn chương. Chương 1 trình bày bối cảnh, mục tiêu và phạm vi. Chương 2 trình bày cơ sở lý thuyết. Chương 3 mô tả dữ liệu và phương pháp thực nghiệm. Chương 4 trình bày kết quả và thảo luận. Thiết kế chi tiết, giao diện và kiểm thử ứng dụng sẽ được trình bày sau khi triển khai web.",
+      "Nghiên cứu chọn M2 với cấu hình A1 + FT3 để phát triển ứng dụng. Gói triển khai dự kiến gồm checkpoint, bảng ánh xạ lớp và cấu hình tiền xử lý tương ứng.",
+      "Sau khi có mô-đun suy luận web, đề tài sẽ đối chiếu tensor sau tiền xử lý, logits, thứ tự Top-5 và ánh xạ tên trên cùng các ảnh mẫu. Quyết định cảnh báo sẽ được kiểm tra sau khi chọn phương pháp và ngưỡng.",
+      "Kết quả hiệu năng hiện có là thời gian suy luận mô hình trên CPU. Sau khi tích hợp web, đề tài sẽ đo riêng thời gian phản hồi API và trình duyệt, đồng thời tách thời gian nạp mô hình lần đầu khỏi các lượt đã nạp."
+    ]
+  },
+  "errors": [],
+  "all_existing_numeric_checks_passed": true
+}

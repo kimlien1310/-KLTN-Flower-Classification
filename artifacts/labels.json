@@ -1,0 +1,920 @@
+[
+  {
+    "class_id": 0,
+    "oxford_id": 1,
+    "display_name": "pink primrose",
+    "english_name": "pink primrose",
+    "scientific_name": null,
+    "vietnamese_name": null,
+    "status": "Nhãn còn mơ hồ – giữ tiếng Anh · Chưa chốt"
+  },
+  {
+    "class_id": 1,
+    "oxford_id": 10,
+    "display_name": "Echinops spp.",
+    "english_name": "globe thistle",
+    "scientific_name": "Echinops spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 2,
+    "oxford_id": 100,
+    "display_name": "Gaillardia spp.",
+    "english_name": "blanket flower",
+    "scientific_name": "Gaillardia spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 3,
+    "oxford_id": 101,
+    "display_name": "Mỹ châu lăng tiêu",
+    "english_name": "trumpet creeper",
+    "scientific_name": "Campsis radicans",
+    "vietnamese_name": "Mỹ châu lăng tiêu",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 4,
+    "oxford_id": 102,
+    "display_name": "Rẻ quạt; xạ can",
+    "english_name": "blackberry lily",
+    "scientific_name": "Iris domestica; đồng nghĩa: Belamcanda chinensis",
+    "vietnamese_name": "Rẻ quạt; xạ can",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 5,
+    "oxford_id": 11,
+    "display_name": "Mõm sói",
+    "english_name": "snapdragon",
+    "scientific_name": "Antirrhinum majus",
+    "vietnamese_name": "Mõm sói",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 6,
+    "oxford_id": 12,
+    "display_name": "Khoản đông hoa",
+    "english_name": "colt's foot",
+    "scientific_name": "Tussilago farfara",
+    "vietnamese_name": "Khoản đông hoa",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 7,
+    "oxford_id": 13,
+    "display_name": "Protea cynaroides",
+    "english_name": "king protea",
+    "scientific_name": "Protea cynaroides",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 8,
+    "oxford_id": 14,
+    "display_name": "Cirsium vulgare",
+    "english_name": "spear thistle",
+    "scientific_name": "Cirsium vulgare",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 9,
+    "oxford_id": 15,
+    "display_name": "Iris pseudacorus",
+    "english_name": "yellow iris",
+    "scientific_name": "Iris pseudacorus",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 10,
+    "oxford_id": 16,
+    "display_name": "Trollius spp.",
+    "english_name": "globe-flower",
+    "scientific_name": "Trollius spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 11,
+    "oxford_id": 17,
+    "display_name": "Cúc tím",
+    "english_name": "purple coneflower",
+    "scientific_name": "Echinacea purpurea",
+    "vietnamese_name": "Cúc tím",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 12,
+    "oxford_id": 18,
+    "display_name": "Thủy tiên (Alstroemeria)",
+    "english_name": "peruvian lily",
+    "scientific_name": "Alstroemeria spp. / các giống lai",
+    "vietnamese_name": "Thủy tiên (Alstroemeria)",
+    "status": "Có tên Việt – mức chi/nhóm · Chi/nhóm lai"
+  },
+  {
+    "class_id": 13,
+    "oxford_id": 19,
+    "display_name": "Cát cánh",
+    "english_name": "balloon flower",
+    "scientific_name": "Platycodon grandiflorus",
+    "vietnamese_name": "Cát cánh",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 14,
+    "oxford_id": 2,
+    "display_name": "Lan hài lá cứng",
+    "english_name": "hard-leaved pocket orchid",
+    "scientific_name": "Paphiopedilum micranthum",
+    "vietnamese_name": "Lan hài lá cứng",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 15,
+    "oxford_id": 20,
+    "display_name": "Vân môn trắng",
+    "english_name": "giant white arum lily",
+    "scientific_name": "Zantedeschia aethiopica",
+    "vietnamese_name": "Vân môn trắng",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 16,
+    "oxford_id": 21,
+    "display_name": "fire lily",
+    "english_name": "fire lily",
+    "scientific_name": null,
+    "vietnamese_name": null,
+    "status": "Nhãn còn mơ hồ – giữ tiếng Anh · Chưa chốt"
+  },
+  {
+    "class_id": 17,
+    "oxford_id": 22,
+    "display_name": "Scabiosa spp.",
+    "english_name": "pincushion flower",
+    "scientific_name": "Scabiosa spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 18,
+    "oxford_id": 23,
+    "display_name": "Fritillaria spp.",
+    "english_name": "fritillary",
+    "scientific_name": "Fritillaria spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 19,
+    "oxford_id": 24,
+    "display_name": "Riềng tía; sẹ đỏ",
+    "english_name": "red ginger",
+    "scientific_name": "Alpinia purpurata",
+    "vietnamese_name": "Riềng tía; sẹ đỏ",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 20,
+    "oxford_id": 25,
+    "display_name": "Muscari spp.",
+    "english_name": "grape hyacinth",
+    "scientific_name": "Muscari spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 21,
+    "oxford_id": 26,
+    "display_name": "Hồng anh",
+    "english_name": "corn poppy",
+    "scientific_name": "Papaver rhoeas",
+    "vietnamese_name": "Hồng anh",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 22,
+    "oxford_id": 27,
+    "display_name": "prince of wales feathers",
+    "english_name": "prince of wales feathers",
+    "scientific_name": null,
+    "vietnamese_name": null,
+    "status": "Nhãn còn mơ hồ – giữ tiếng Anh · Chưa chốt"
+  },
+  {
+    "class_id": 23,
+    "oxford_id": 28,
+    "display_name": "Gentiana acaulis",
+    "english_name": "stemless gentian",
+    "scientific_name": "Gentiana acaulis",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 24,
+    "oxford_id": 29,
+    "display_name": "Atisô",
+    "english_name": "artichoke",
+    "scientific_name": "Cynara cardunculus Scolymus Group; đồng nghĩa: Cynara scolymus",
+    "vietnamese_name": "Atisô",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 25,
+    "oxford_id": 3,
+    "display_name": "Hoa chuông",
+    "english_name": "canterbury bells",
+    "scientific_name": "Campanula medium",
+    "vietnamese_name": "Hoa chuông",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 26,
+    "oxford_id": 30,
+    "display_name": "Cẩm chướng (sweet william)",
+    "english_name": "sweet william",
+    "scientific_name": "Dianthus barbatus",
+    "vietnamese_name": "Cẩm chướng (sweet william)",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 27,
+    "oxford_id": 31,
+    "display_name": "Cẩm chướng (carnation)",
+    "english_name": "carnation",
+    "scientific_name": "Dianthus caryophyllus",
+    "vietnamese_name": "Cẩm chướng (carnation)",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 28,
+    "oxford_id": 32,
+    "display_name": "Thanh trúc",
+    "english_name": "garden phlox",
+    "scientific_name": "Phlox paniculata",
+    "vietnamese_name": "Thanh trúc",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 29,
+    "oxford_id": 33,
+    "display_name": "Nigella damascena",
+    "english_name": "love in the mist",
+    "scientific_name": "Nigella damascena",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 30,
+    "oxford_id": 34,
+    "display_name": "Sao nhái",
+    "english_name": "mexican aster",
+    "scientific_name": "Cosmos bipinnatus",
+    "vietnamese_name": "Sao nhái",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 31,
+    "oxford_id": 35,
+    "display_name": "Eryngium alpinum",
+    "english_name": "alpine sea holly",
+    "scientific_name": "Eryngium alpinum",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 32,
+    "oxford_id": 36,
+    "display_name": "Cattleya labiata",
+    "english_name": "ruby-lipped cattleya",
+    "scientific_name": "Cattleya labiata",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 33,
+    "oxford_id": 37,
+    "display_name": "Nerine bowdenii",
+    "english_name": "cape flower",
+    "scientific_name": "Nerine bowdenii",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 34,
+    "oxford_id": 38,
+    "display_name": "great masterwort",
+    "english_name": "great masterwort",
+    "scientific_name": null,
+    "vietnamese_name": null,
+    "status": "Nhãn còn mơ hồ – giữ tiếng Anh · Chưa chốt"
+  },
+  {
+    "class_id": 35,
+    "oxford_id": 39,
+    "display_name": "Nghệ lá từ cô",
+    "english_name": "siam tulip",
+    "scientific_name": "Curcuma alismatifolia",
+    "vietnamese_name": "Nghệ lá từ cô",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 36,
+    "oxford_id": 4,
+    "display_name": "Đậu thơm",
+    "english_name": "sweet pea",
+    "scientific_name": "Lathyrus odoratus",
+    "vietnamese_name": "Đậu thơm",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 37,
+    "oxford_id": 40,
+    "display_name": "Helleborus spp. (nhóm Lenten rose)",
+    "english_name": "lenten rose",
+    "scientific_name": "Helleborus spp. (nhóm Lenten rose)",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi/nhóm lai"
+  },
+  {
+    "class_id": 38,
+    "oxford_id": 41,
+    "display_name": "Đồng tiền",
+    "english_name": "barbeton daisy",
+    "scientific_name": "Gerbera jamesonii",
+    "vietnamese_name": "Đồng tiền",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 39,
+    "oxford_id": 42,
+    "display_name": "Narcissus spp.",
+    "english_name": "daffodil",
+    "scientific_name": "Narcissus spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 40,
+    "oxford_id": 43,
+    "display_name": "Lay ơn",
+    "english_name": "sword lily",
+    "scientific_name": "Gladiolus spp.",
+    "vietnamese_name": "Lay ơn",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 41,
+    "oxford_id": 44,
+    "display_name": "Trạng nguyên",
+    "english_name": "poinsettia",
+    "scientific_name": "Euphorbia pulcherrima",
+    "vietnamese_name": "Trạng nguyên",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 42,
+    "oxford_id": 45,
+    "display_name": "Eustoma russellianum 'Bolero Deep Blue'",
+    "english_name": "bolero deep blue",
+    "scientific_name": "Eustoma russellianum 'Bolero Deep Blue'",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Giống cây trồng"
+  },
+  {
+    "class_id": 43,
+    "oxford_id": 46,
+    "display_name": "Erysimum × cheiri",
+    "english_name": "wallflower",
+    "scientific_name": "Erysimum × cheiri",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 44,
+    "oxford_id": 47,
+    "display_name": "Cúc vạn thọ",
+    "english_name": "marigold",
+    "scientific_name": "Tagetes spp.",
+    "vietnamese_name": "Cúc vạn thọ",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 45,
+    "oxford_id": 48,
+    "display_name": "Ranunculus spp.",
+    "english_name": "buttercup",
+    "scientific_name": "Ranunculus spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 46,
+    "oxford_id": 49,
+    "display_name": "Leucanthemum vulgare",
+    "english_name": "oxeye daisy",
+    "scientific_name": "Leucanthemum vulgare",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 47,
+    "oxford_id": 5,
+    "display_name": "Cúc kim tiền; hoa xu xi",
+    "english_name": "english marigold",
+    "scientific_name": "Calendula officinalis",
+    "vietnamese_name": "Cúc kim tiền; hoa xu xi",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 48,
+    "oxford_id": 50,
+    "display_name": "Bồ công anh thấp",
+    "english_name": "common dandelion",
+    "scientific_name": "Taraxacum officinale",
+    "vietnamese_name": "Bồ công anh thấp",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 49,
+    "oxford_id": 51,
+    "display_name": "Dạ yến thảo",
+    "english_name": "petunia",
+    "scientific_name": "Petunia spp.",
+    "vietnamese_name": "Dạ yến thảo",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 50,
+    "oxford_id": 52,
+    "display_name": "Hoa bướm",
+    "english_name": "wild pansy",
+    "scientific_name": "Viola tricolor",
+    "vietnamese_name": "Hoa bướm",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 51,
+    "oxford_id": 53,
+    "display_name": "Primula spp.",
+    "english_name": "primula",
+    "scientific_name": "Primula spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 52,
+    "oxford_id": 54,
+    "display_name": "Hướng dương",
+    "english_name": "sunflower",
+    "scientific_name": "Helianthus annuus",
+    "vietnamese_name": "Hướng dương",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 53,
+    "oxford_id": 55,
+    "display_name": "Phong lữ thảo",
+    "english_name": "pelargonium",
+    "scientific_name": "Pelargonium spp.",
+    "vietnamese_name": "Phong lữ thảo",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 54,
+    "oxford_id": 56,
+    "display_name": "Dahlia 'Bishop of Llandaff'",
+    "english_name": "bishop of llandaff",
+    "scientific_name": "Dahlia 'Bishop of Llandaff'",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Giống cây trồng"
+  },
+  {
+    "class_id": 55,
+    "oxford_id": 57,
+    "display_name": "Oenothera lindheimeri (đồng nghĩa: Gaura lindheimeri)",
+    "english_name": "gaura",
+    "scientific_name": "Oenothera lindheimeri (đồng nghĩa: Gaura lindheimeri)",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 56,
+    "oxford_id": 58,
+    "display_name": "Geranium spp.",
+    "english_name": "geranium",
+    "scientific_name": "Geranium spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 57,
+    "oxford_id": 59,
+    "display_name": "Dahlia spp. (orange dahlia)",
+    "english_name": "orange dahlia",
+    "scientific_name": "Dahlia spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi, nhãn màu"
+  },
+  {
+    "class_id": 58,
+    "oxford_id": 6,
+    "display_name": "Loa kèn vằn",
+    "english_name": "tiger lily",
+    "scientific_name": "Lilium lancifolium",
+    "vietnamese_name": "Loa kèn vằn",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 59,
+    "oxford_id": 60,
+    "display_name": "Dahlia spp. (pink-yellow dahlia?)",
+    "english_name": "pink-yellow dahlia?",
+    "scientific_name": "Dahlia spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi, nhãn màu"
+  },
+  {
+    "class_id": 60,
+    "oxford_id": 61,
+    "display_name": "Cautleya spicata",
+    "english_name": "cautleya spicata",
+    "scientific_name": "Cautleya spicata",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 61,
+    "oxford_id": 62,
+    "display_name": "Anemone spp. (nhóm Japanese anemone)",
+    "english_name": "japanese anemone",
+    "scientific_name": "Anemone spp. (nhóm Japanese anemone)",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi/nhóm lai"
+  },
+  {
+    "class_id": 62,
+    "oxford_id": 63,
+    "display_name": "Cúc kim quang",
+    "english_name": "black-eyed susan",
+    "scientific_name": "Rudbeckia hirta",
+    "vietnamese_name": "Cúc kim quang",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 63,
+    "oxford_id": 64,
+    "display_name": "Convolvulus cneorum",
+    "english_name": "silverbush",
+    "scientific_name": "Convolvulus cneorum",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 64,
+    "oxford_id": 65,
+    "display_name": "Eschscholzia californica",
+    "english_name": "californian poppy",
+    "scientific_name": "Eschscholzia californica",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 65,
+    "oxford_id": 66,
+    "display_name": "Osteospermum spp.",
+    "english_name": "osteospermum",
+    "scientific_name": "Osteospermum spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 66,
+    "oxford_id": 67,
+    "display_name": "Crocus vernus",
+    "english_name": "spring crocus",
+    "scientific_name": "Crocus vernus",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 67,
+    "oxford_id": 68,
+    "display_name": "Iris spp. (nhóm bearded iris)",
+    "english_name": "bearded iris",
+    "scientific_name": "Iris spp. (nhóm bearded iris)",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi/nhóm lai"
+  },
+  {
+    "class_id": 68,
+    "oxford_id": 69,
+    "display_name": "Anemone spp.",
+    "english_name": "windflower",
+    "scientific_name": "Anemone spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 69,
+    "oxford_id": 7,
+    "display_name": "Lan hồ điệp",
+    "english_name": "moon orchid",
+    "scientific_name": "Phalaenopsis amabilis",
+    "vietnamese_name": "Lan hồ điệp",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 70,
+    "oxford_id": 70,
+    "display_name": "tree poppy",
+    "english_name": "tree poppy",
+    "scientific_name": null,
+    "vietnamese_name": null,
+    "status": "Nhãn còn mơ hồ – giữ tiếng Anh · Chưa chốt"
+  },
+  {
+    "class_id": 71,
+    "oxford_id": 71,
+    "display_name": "Gazania spp.",
+    "english_name": "gazania",
+    "scientific_name": "Gazania spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 72,
+    "oxford_id": 72,
+    "display_name": "Đỗ quyên (azalea)",
+    "english_name": "azalea",
+    "scientific_name": "Rhododendron spp. (nhóm azalea)",
+    "vietnamese_name": "Đỗ quyên (azalea)",
+    "status": "Có tên Việt – mức chi/nhóm · Chi/nhóm lai"
+  },
+  {
+    "class_id": 73,
+    "oxford_id": 73,
+    "display_name": "Súng",
+    "english_name": "water lily",
+    "scientific_name": "Nymphaea spp.",
+    "vietnamese_name": "Súng",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 74,
+    "oxford_id": 74,
+    "display_name": "Hoa hồng",
+    "english_name": "rose",
+    "scientific_name": "Rosa spp.",
+    "vietnamese_name": "Hoa hồng",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 75,
+    "oxford_id": 75,
+    "display_name": "Cà độc dược lùn",
+    "english_name": "thorn apple",
+    "scientific_name": "Datura stramonium",
+    "vietnamese_name": "Cà độc dược lùn",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 76,
+    "oxford_id": 76,
+    "display_name": "Ipomoea spp.",
+    "english_name": "morning glory",
+    "scientific_name": "Ipomoea spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 77,
+    "oxford_id": 77,
+    "display_name": "Lạc tiên",
+    "english_name": "passion flower",
+    "scientific_name": "Passiflora spp.",
+    "vietnamese_name": "Lạc tiên",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 78,
+    "oxford_id": 78,
+    "display_name": "Sen",
+    "english_name": "lotus",
+    "scientific_name": "Nelumbo nucifera",
+    "vietnamese_name": "Sen",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 79,
+    "oxford_id": 79,
+    "display_name": "Tricyrtis spp.",
+    "english_name": "toad lily",
+    "scientific_name": "Tricyrtis spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 80,
+    "oxford_id": 8,
+    "display_name": "Thiên điểu",
+    "english_name": "bird of paradise",
+    "scientific_name": "Strelitzia reginae",
+    "vietnamese_name": "Thiên điểu",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 81,
+    "oxford_id": 80,
+    "display_name": "Môn hồng; vĩ hoa",
+    "english_name": "anthurium",
+    "scientific_name": "Anthurium spp.",
+    "vietnamese_name": "Môn hồng; vĩ hoa",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 82,
+    "oxford_id": 81,
+    "display_name": "Đại (frangipani)",
+    "english_name": "frangipani",
+    "scientific_name": "Plumeria rubra",
+    "vietnamese_name": "Đại; sứ",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 83,
+    "oxford_id": 82,
+    "display_name": "Clematis spp.",
+    "english_name": "clematis",
+    "scientific_name": "Clematis spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 84,
+    "oxford_id": 83,
+    "display_name": "Dâm bụt",
+    "english_name": "hibiscus",
+    "scientific_name": "Hibiscus spp.",
+    "vietnamese_name": "Dâm bụt",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 85,
+    "oxford_id": 84,
+    "display_name": "Hoa bồ câu",
+    "english_name": "columbine",
+    "scientific_name": "Aquilegia spp.",
+    "vietnamese_name": "Hoa bồ câu",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 86,
+    "oxford_id": 85,
+    "display_name": "Hoa sứ (Adenium)",
+    "english_name": "desert-rose",
+    "scientific_name": "Adenium obesum",
+    "vietnamese_name": "Hoa sứ (Adenium)",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 87,
+    "oxford_id": 86,
+    "display_name": "Malva spp. (nhóm tree mallow; tên cũ Lavatera)",
+    "english_name": "tree mallow",
+    "scientific_name": "Malva spp. (nhóm tree mallow; tên cũ Lavatera)",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi/nhóm lai"
+  },
+  {
+    "class_id": 88,
+    "oxford_id": 87,
+    "display_name": "Mộc lan",
+    "english_name": "magnolia",
+    "scientific_name": "Magnolia spp.",
+    "vietnamese_name": "Mộc lan",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 89,
+    "oxford_id": 88,
+    "display_name": "Cyclamen spp.",
+    "english_name": "cyclamen",
+    "scientific_name": "Cyclamen spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 90,
+    "oxford_id": 89,
+    "display_name": "Cải xoong",
+    "english_name": "watercress",
+    "scientific_name": "Nasturtium officinale",
+    "vietnamese_name": "Cải xoong",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 91,
+    "oxford_id": 9,
+    "display_name": "Ô đầu",
+    "english_name": "monkshood",
+    "scientific_name": "Aconitum spp.",
+    "vietnamese_name": "Ô đầu",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 92,
+    "oxford_id": 90,
+    "display_name": "Dong riềng (Canna)",
+    "english_name": "canna lily",
+    "scientific_name": "Canna spp. / các giống lai",
+    "vietnamese_name": "Dong riềng (Canna)",
+    "status": "Có tên Việt – mức chi/nhóm · Chi/nhóm lai"
+  },
+  {
+    "class_id": 93,
+    "oxford_id": 91,
+    "display_name": "Lan huệ",
+    "english_name": "hippeastrum",
+    "scientific_name": "Hippeastrum spp.",
+    "vietnamese_name": "Lan huệ",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 94,
+    "oxford_id": 92,
+    "display_name": "bee balm",
+    "english_name": "bee balm",
+    "scientific_name": null,
+    "vietnamese_name": null,
+    "status": "Nhãn còn mơ hồ – giữ tiếng Anh · Chưa chốt"
+  },
+  {
+    "class_id": 95,
+    "oxford_id": 93,
+    "display_name": "Tillandsia recurvata",
+    "english_name": "ball moss",
+    "scientific_name": "Tillandsia recurvata",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể"
+  },
+  {
+    "class_id": 96,
+    "oxford_id": 94,
+    "display_name": "Dương địa hoàng",
+    "english_name": "foxglove",
+    "scientific_name": "Digitalis purpurea",
+    "vietnamese_name": "Dương địa hoàng",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 97,
+    "oxford_id": 95,
+    "display_name": "Hoa giấy",
+    "english_name": "bougainvillea",
+    "scientific_name": "Bougainvillea spp.",
+    "vietnamese_name": "Hoa giấy",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 98,
+    "oxford_id": 96,
+    "display_name": "Trà (Camellia)",
+    "english_name": "camellia",
+    "scientific_name": "Camellia spp.",
+    "vietnamese_name": "Trà (Camellia)",
+    "status": "Có tên Việt – mức chi/nhóm · Chi"
+  },
+  {
+    "class_id": 99,
+    "oxford_id": 97,
+    "display_name": "Malva spp.",
+    "english_name": "mallow",
+    "scientific_name": "Malva spp.",
+    "vietnamese_name": null,
+    "status": "Chưa chốt tên Việt · Chi"
+  },
+  {
+    "class_id": 100,
+    "oxford_id": 98,
+    "display_name": "Chiều tím",
+    "english_name": "mexican petunia",
+    "scientific_name": "Ruellia simplex",
+    "vietnamese_name": "Chiều tím",
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể"
+  },
+  {
+    "class_id": 101,
+    "oxford_id": 99,
+    "display_name": "bromelia",
+    "english_name": "bromelia",
+    "scientific_name": null,
+    "vietnamese_name": null,
+    "status": "Nhãn còn mơ hồ – giữ tiếng Anh · Chưa chốt"
+  }
+]

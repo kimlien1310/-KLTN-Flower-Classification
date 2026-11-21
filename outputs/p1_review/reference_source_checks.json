@@ -1,0 +1,152 @@
+{
+  "sources": [
+    {
+      "reference": 16,
+      "url": "https://journal.stekom.ac.id/index.php/elkom/article/view/3238",
+      "finding": "Authors and DOI match. Article published 2026-01-19; issue is labelled 2025. Retain publication year 2026.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 17,
+      "url": "https://www.tensorflow.org/datasets/catalog/oxford_flowers102",
+      "finding": "Official TFDS catalog. Source for comparison only; not checkpoint class order.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 18,
+      "url": "https://thesai.org/Downloads/Volume14No5/Paper_8-A_Mobile_App_for_the_Identification_of_Flowers_Using_Deep_Learning.pdf",
+      "finding": "Primary article PDF, 27 pages; names/title and 2023 agree.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 49,
+      "url": "https://github.com/tensorflow/datasets/blob/master/tensorflow_datasets/datasets/oxford_flowers102/oxford_flowers102_dataset_builder.py",
+      "finding": "Official source file reachable. Not the Hugging Face checkpoint label order.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 51,
+      "url": "https://www.rhs.org.uk/plants/99748/oenothera-speciosa/details",
+      "finding": "RHS profile Oenothera speciosa; example profile only, not verification of all RHS taxa.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 52,
+      "url": "https://efloraofindia.com/efi/paphiopedilum-micranthum/",
+      "finding": "Primary site indexed content verifies Paphiopedilum micranthum and hard-leaved pocket orchid.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 53,
+      "url": "https://vncreatures.net/9153-2/",
+      "finding": "Primary article title reachable; preserves source attribution.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 60,
+      "url": "https://mplant.ump.edu.vn/index.php/o-dau-aconitum-sp-ranunculaceae/",
+      "finding": "Primary indexed page identifies O dau with Aconitum; no medical claims adopted.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 66,
+      "url": "https://www.ppd.gov.vn/FileUpload/Documents/Ki%E1%BB%83m%20d%E1%BB%8Bch%20TV/2019.12.02__Ha%20Lan.pdf",
+      "finding": "Official source PDF; named plants used at source's taxonomic scope only.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 82,
+      "url": "https://tapchi.vnua.edu.vn/wp-content/uploads/2024/02/tap-chi-so-2.2.pdf",
+      "finding": "Primary paper: Dinh Thai Hoang, Nguyen Thi Thanh Hai; 22(2), 158-167, 2024.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 83,
+      "url": "https://thuvien.hvu.edu.vn/KIPOSDATA1/TomTat/LuanVan_DeTai/7000_263201895151Phung_T_Thanh_Mai.pdf",
+      "finding": "Primary thesis summary cover confirms Phung Thi Thanh Mai and year 2017; Pelargonium named on printed p1.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 85,
+      "url": "https://vjfs.vafs.gov.vn/js/article/download/115/105",
+      "finding": "Primary paper confirms Nong Van Duy et al., no2, pp3334-3342, 2014; Rhododendron / Do quyen. Old filename really contains literal ellipsis; failed access was not proof of truncation.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 86,
+      "url": "https://journalofscience.ou.edu.vn/index.php/tech-vi/article/download/2369/1874",
+      "finding": "Primary article authors/title/DOI/year agree; genus-level name correspondence retained.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 87,
+      "url": "https://tapchi.vnua.edu.vn/wp-content/uploads/2022/03/tap-chi-so-4.2.pdf",
+      "finding": "Primary article confirms authors, 20(4), 425-435, 2022; Passiflora / lac tien named in introduction.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 88,
+      "url": "https://pharmacy.tdtu.edu.vn/duoc-lieu/dai-su",
+      "finding": "Primary page identifies Dai/Su with Plumeria rubra; no new taxon claim for Oxford photos.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 89,
+      "url": "https://jst.ntt.edu.vn/index.php/jst/article/download/91/55/1454",
+      "finding": "Primary article confirms Tran Thi Ngoc Hai; no18, pp44-57, 2022, DOI10.55401/rxnh8g97.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 90,
+      "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/1937",
+      "finding": "Primary record confirms four authors, no33, pp21-28, 2014 and Canna / dong rieng.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 91,
+      "url": "https://qlkh.vnua.edu.vn/Chi-tiet-de-tai-4923.aspx",
+      "finding": "Primary project record reachable; Hippeastrum / lan hue and project 2011-2014. Do not infer publication year from project dates.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 92,
+      "url": "https://museum.dlu.edu.vn/handle/2710/1330",
+      "finding": "Primary indexed item gives Ruellia simplex / Chieu tim. Direct fetch failed but indexed primary content readable.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 93,
+      "url": "https://www.thuvienlamdong.org.vn/Files/Books/60422.pdf",
+      "finding": "Primary library scan readable through indexed result. Cover verifies authors/publisher/2005; printed p172 lists Campsis radicans as My chau Lang tieu.",
+      "checked_date": "2026-11-21",
+      "status": "verified_at_described_scope"
+    },
+    {
+      "reference": 50,
+      "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?cv=5&isprofile=0&lo=1&taxonid=283036",
+      "finding": "Direct fetch failed502 and exact-URL primary-domain search empty; retain without claiming content reverified.",
+      "checked_date": "2026-11-21",
+      "status": "unverified"
+    }
+  ],
+  "limitation": "Only the listed sources were reopened or read through their primary-site indexed content. Other existing references are syntax/citation checked, not claimed independently reverified online in this run."
+}

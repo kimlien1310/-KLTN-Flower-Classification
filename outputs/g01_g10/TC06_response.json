@@ -1,0 +1,79 @@
+{
+  "message": "Ảnh có thể nằm ngoài danh mục hoặc kết quả chưa đủ tin cậy. Bạn có thể thử ảnh rõ bông hoa hơn.",
+  "model_id": "M2_A1_FT3_seed42",
+  "scores": {
+    "energy": 1.556321620941162,
+    "msp": 0.9164645671844482
+  },
+  "timings_ms": {
+    "decode": 1.1408999562263489,
+    "inference": 31.975500285625458,
+    "postprocess": 1.1970996856689453,
+    "preprocess": 4.695399664342403,
+    "receive": 1.5632999129593372,
+    "server_total": 40.59190023690462
+  },
+  "top1": {
+    "class_id": 90,
+    "display_name": "Cải xoong",
+    "english_name": "watercress",
+    "oxford_id": 89,
+    "scientific_name": "Nasturtium officinale",
+    "score": 0.9164645671844482,
+    "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể",
+    "vietnamese_name": "Cải xoong"
+  },
+  "top5": [
+    {
+      "class_id": 90,
+      "display_name": "Cải xoong",
+      "english_name": "watercress",
+      "oxford_id": 89,
+      "scientific_name": "Nasturtium officinale",
+      "score": 0.9164645671844482,
+      "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể",
+      "vietnamese_name": "Cải xoong"
+    },
+    {
+      "class_id": 54,
+      "display_name": "Dahlia 'Bishop of Llandaff'",
+      "english_name": "bishop of llandaff",
+      "oxford_id": 56,
+      "scientific_name": "Dahlia 'Bishop of Llandaff'",
+      "score": 0.03328726813197136,
+      "status": "Chưa chốt tên Việt · Giống cây trồng",
+      "vietnamese_name": null
+    },
+    {
+      "class_id": 47,
+      "display_name": "Cúc kim tiền; hoa xu xi",
+      "english_name": "english marigold",
+      "oxford_id": 5,
+      "scientific_name": "Calendula officinalis",
+      "score": 0.023179465904831886,
+      "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể",
+      "vietnamese_name": "Cúc kim tiền; hoa xu xi"
+    },
+    {
+      "class_id": 72,
+      "display_name": "Đỗ quyên (azalea)",
+      "english_name": "azalea",
+      "oxford_id": 72,
+      "scientific_name": "Rhododendron spp. (nhóm azalea)",
+      "score": 0.013461523689329624,
+      "status": "Có tên Việt – mức chi/nhóm · Chi/nhóm lai",
+      "vietnamese_name": "Đỗ quyên (azalea)"
+    },
+    {
+      "class_id": 26,
+      "display_name": "Cẩm chướng (sweet william)",
+      "english_name": "sweet william",
+      "oxford_id": 30,
+      "scientific_name": "Dianthus barbatus",
+      "score": 0.009555505588650703,
+      "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể",
+      "vietnamese_name": "Cẩm chướng (sweet william)"
+    }
+  ],
+  "warning": true
+}

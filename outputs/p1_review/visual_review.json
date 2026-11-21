@@ -1,0 +1,17 @@
+{
+  "pdf": "49_word_review_final.pdf",
+  "physical_pages": 169,
+  "rendered_pages": 169,
+  "renderer": "Microsoft Word PDF export, then bundled Poppler at 100 dpi using relative paths",
+  "overview_contact_sheets_viewed": [1,2,3,4,5,6,7,8,9],
+  "individual_pages_viewed": [11,27,28,63,64,65,104,105,106,107,108,144,147,148,149,150],
+  "findings": [
+    "Updated G14 paragraph and class distribution read without clipping or overlap; flow to Table3.1 and next subsection preserved.",
+    "Exact restored G13 and retained HT5 visible; budget rows Chapter1-4 remain visible in original colors.",
+    "Original titles62/82 visible correctly; references83/85/89/90 show sourced metadata; active hyperlinks remain.",
+    "Figure4.11-4.13 images and continuation captions display; no image replacement or fresh gradient verification performed.",
+    "AppendixA begins on printed126; caption is TableA.1. First three TOC Roman values visible as xv/xviii/xx.",
+    "Existing justified URL spacing and uneven whitespace persist. These are transferred to P2, not normalized in P1."
+  ],
+  "limits": "Overview coverage is not a full text or 100-percent-zoom reinspection of every unchanged page. This QA addresses P1 changes and preservation; it does not certify final P2 typography or completion of G51-113."
+}

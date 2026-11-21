@@ -1,0 +1,1049 @@
+{
+  "source": "D:\\KHÓA LUẬN TỐT NGHIỆP\\46_BaoCaoKLTN_KeThua_G07_G10_KhacPhuc_P0.docx",
+  "source_sha256": "db59bd25a60f96df8e5cce74ed473a90f28a1a36422594dc5afbc3a85cc95391",
+  "output_sha256": "5f1af526c3603338878a0e9680dbc3ffc066c0a5444741e2a3ab7f678657d6aa",
+  "missing_occurrences_before": 73,
+  "missing_targets_before": 32,
+  "restored_bookmarks": 32,
+  "repaired_live": 51,
+  "pending_empty_locked": 22,
+  "inventory": [
+    {
+      "id": "R001",
+      "p46": 460,
+      "section": "1.1 Bối cảnh và lý do chọn đề tài",
+      "target": "Hinh_1_1",
+      "code": " REF Hinh_1_1 \\h ",
+      "cache46": "1.1",
+      "context": "Hình 1.1 minh họa sự đa dạng về hình dạng, màu sắc và điều kiện chụp trong bộ dữ liệu. Các cặp loài thường bị nhầm lẫn sẽ được xác định thông qua ma trận nhầm lẫn và phân tích kết quả trên tập kiểm thử, thay vì suy luận từ hình minh họa.",
+      "status": "repaired_live",
+      "target_p46": 459
+    },
+    {
+      "id": "R002",
+      "p46": 519,
+      "section": "1.4.2 Phạm vi nghiên cứu",
+      "target": "Bang_3_2",
+      "code": " REF Bang_3_2 \\h ",
+      "cache46": "3.2",
+      "context": "Đề tài sử dụng 8.189 ảnh thuộc 102 lớp của Oxford 102 Flowers và bộ chia phân tầng 80/10/10 với seed 42. Danh sách ảnh của từng tập được giữ cố định qua các thí nghiệm. Các seed huấn luyện được thiết lập riêng. Số ảnh thực tế trong từng tập được trình bày ở Bảng 3.2.",
+      "status": "repaired_live",
+      "target_p46": 928
+    },
+    {
+      "id": "R003",
+      "p46": 535,
+      "section": "1.5.3 Đối chiếu mô hình, dữ liệu và cách đánh giá",
+      "target": "Bang_1_2",
+      "code": " REF Bang_1_2 \\h ",
+      "cache46": "1.2",
+      "context": "Để làm rõ sự tương đồng và khác biệt giữa các nghiên cứu, Bảng 1.2 tổng hợp những đặc điểm chính về bộ dữ liệu, kiến trúc mô hình, phương pháp huấn luyện và cách đánh giá. Việc đối chiếu này nhằm xác định cơ sở kế thừa và định hướng phát triển của đề tài, thay vì sử dụng các kết quả đã công bố để kết luận trực tiếp về mức độ vượt trội giữa các phương pháp.",
+      "status": "repaired_live",
+      "target_p46": 536
+    },
+    {
+      "id": "R004",
+      "p46": 589,
+      "section": "1.6.1 Nghiên cứu tài liệu và tổ chức dữ liệu",
+      "target": "Hinh_1_2",
+      "code": " REF Hinh_1_2 \\h ",
+      "cache46": "1.2",
+      "context": "Quy trình tổng thể được trình bày ở Hình 1.2 kết nối dữ liệu, huấn luyện, đánh giá, giải thích và triển khai.",
+      "status": "repaired_live",
+      "target_p46": 595
+    },
+    {
+      "id": "R005",
+      "p46": 672,
+      "section": "2.4.1 Biến đổi ảnh đầu vào",
+      "target": "Bang_3_3",
+      "code": " REF Bang_3_3 \\h ",
+      "cache46": "3.3",
+      "context": "EfficientNet-B0 trong Keras tích hợp lớp Rescaling và nhận tensor điểm ảnh trong miền [0, 255] [27]. MobileNetV2 dùng hàm preprocess_input để chuyển giá trị điểm ảnh về [−1, 1] [28]. Bảng 3.3 tổng hợp cách chuẩn hóa theo từng mô hình.",
+      "status": "repaired_live",
+      "target_p46": 960
+    },
+    {
+      "id": "R006",
+      "p46": 675,
+      "section": "2.4.2 Tăng cường dữ liệu và bảo toàn nhãn",
+      "target": "Bang_2_1",
+      "code": " REF Bang_2_1 \\h ",
+      "cache46": "2.1",
+      "context": "Bảng 2.1 minh họa các phép biến đổi dùng trong phân loại ảnh hoa. ",
+      "status": "repaired_live",
+      "target_p46": 676
+    },
+    {
+      "id": "R007",
+      "p46": 699,
+      "section": "2.4.2 Tăng cường dữ liệu và bảo toàn nhãn",
+      "target": "Bang_3_4",
+      "code": " REF Bang_3_4 \\h ",
+      "cache46": "3.4",
+      "context": "Trong TN2, A0 và A1 dùng chung bộ chia dữ liệu và thiết lập huấn luyện. A0 sử dụng tiền xử lý xác định, còn A1 bổ sung các phép biến đổi ngẫu nhiên trong Bảng 3.4.",
+      "status": "repaired_live",
+      "target_p46": 977
+    },
+    {
+      "id": "R008",
+      "p46": 765,
+      "section": "2.5.2 Cấu trúc và lựa chọn EfficientNet-B0",
+      "target": "Bang_2_2",
+      "code": " REF Bang_2_2 \\h ",
+      "cache46": "2.2",
+      "context": "Bảng 2.2 ghi kích thước đầu ra và bước trượt của khối đầu tiên tại mỗi stage. Các khối lặp tiếp theo dùng bước trượt bằng 1. GAP tạo véc-tơ 1.280 phần tử từ đầu ra 7 × 7 × 1.280 của backbone.",
+      "status": "repaired_live",
+      "target_p46": 709
+    },
+    {
+      "id": "R009",
+      "p46": 785,
+      "section": "2.5.2 Cấu trúc và lựa chọn EfficientNet-B0",
+      "target": "Hinh_2_4",
+      "code": " REF Hinh_2_4 \\h ",
+      "cache46": "2.4",
+      "context": "Hình 2.4 biểu diễn đường đi từ ảnh đầu vào đến 102 logits. Bảng 2.2 ghi số khối, bước trượt và kích thước bản đồ đặc trưng tại từng giai đoạn.",
+      "status": "repaired_live",
+      "target_p46": 784
+    },
+    {
+      "id": "R010",
+      "p46": 785,
+      "section": "2.5.2 Cấu trúc và lựa chọn EfficientNet-B0",
+      "target": "Bang_2_2",
+      "code": " REF Bang_2_2 \\h ",
+      "cache46": "2.2",
+      "context": "Hình 2.4 biểu diễn đường đi từ ảnh đầu vào đến 102 logits. Bảng 2.2 ghi số khối, bước trượt và kích thước bản đồ đặc trưng tại từng giai đoạn.",
+      "status": "repaired_live",
+      "target_p46": 709
+    },
+    {
+      "id": "R011",
+      "p46": 789,
+      "section": "2.5.3 Điều chỉnh mô hình cho 102 lớp",
+      "target": "Bang_3_5",
+      "code": " REF Bang_3_5 \\h ",
+      "cache46": "3.5",
+      "context": "CNN đối chứng M0 dùng bốn khối Conv2D–ReLU–Max Pooling, với số bộ lọc lần lượt là 32, 64, 128 và 256. Sau khối cuối, GAP tạo véc-tơ 256 phần tử cho đầu Dropout và Dense 102 đơn vị. Bảng 3.5 trình bày cấu trúc và số tham số theo từng lớp.",
+      "status": "repaired_live",
+      "target_p46": 1010
+    },
+    {
+      "id": "R012",
+      "p46": 812,
+      "section": "2.5.3 Điều chỉnh mô hình cho 102 lớp",
+      "target": "Bang_3_5",
+      "code": " REF Bang_3_5 \\h ",
+      "cache46": "3.5",
+      "context": "Theo cấu trúc tại Bảng 3.5, M0 có 414.630 tham số. Với 4 byte cho mỗi tham số FP32, dung lượng lý thuyết của trọng số là khoảng 1,58 MiB. M1 và M2 có cùng tổng số tham số khi dùng cùng đầu phân loại. Số tham số được cập nhật trong huấn luyện phụ thuộc vào các lớp được mở khóa ở mỗi giai đoạn.",
+      "status": "repaired_live",
+      "target_p46": 1010
+    },
+    {
+      "id": "R013",
+      "p46": 893,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "Sau khi loại ba ảnh Test, số ảnh còn lại được thống kê theo class_id (chỉ số đầu ra 0–101, ánh xạ tại Phụ lục A). Mỗi dòng dưới đây liệt kê các lớp có cùng số ảnh.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R014",
+      "p46": 894,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "3 ảnh/lớp: 35.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R015",
+      "p46": 895,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "4 ảnh/lớp: 0, 10, 16, 19, 20, 21, 22, 25, 29, 30, 31, 42, 66, 69, 79, 95.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R016",
+      "p46": 896,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "5 ảnh/lớp: 1, 2, 4, 7, 8, 9, 13, 15, 27, 28, 36, 46, 58, 60, 61, 62, 63, 67, 68, 91.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R017",
+      "p46": 897,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "6 ảnh/lớp: 3, 14, 17, 34, 37, 39, 44, 47, 52, 65, 70, 86, 87, 99.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R018",
+      "p46": 898,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "7 ảnh/lớp: 23, 45, 53, 55, 57, 88, 93, 94, 101.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R019",
+      "p46": 899,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "8 ảnh/lớp: 11, 12, 24, 26, 32, 71, 92, 100.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R020",
+      "p46": 900,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "9 ảnh/lớp: 5, 6, 18, 48, 50, 51, 80, 85, 98.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R021",
+      "p46": 901,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "10 ảnh/lớp: 41, 64, 72, 81.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R022",
+      "p46": 902,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "11 ảnh/lớp: 33, 54, 59, 75, 76.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R023",
+      "p46": 903,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "12 ảnh/lớp: 56, 83.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R024",
+      "p46": 904,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "13 ảnh/lớp: 38, 40, 78, 84, 97.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R025",
+      "p46": 905,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "16 ảnh/lớp: 82, 89, 96.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R026",
+      "p46": 906,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "17 ảnh/lớp: 74.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R027",
+      "p46": 907,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "18 ảnh/lớp: 90.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R028",
+      "p46": 908,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "19 ảnh/lớp: 43.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R029",
+      "p46": 909,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "20 ảnh/lớp: 73.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R030",
+      "p46": 910,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "25 ảnh/lớp: 77.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R031",
+      "p46": 911,
+      "section": "3.2.2 Kiểm tra và tổ chức dữ liệu",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "26 ảnh/lớp: 49.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R032",
+      "p46": 927,
+      "section": "3.2.3 Phương pháp phân chia dữ liệu",
+      "target": "Bang_3_2",
+      "code": " REF Bang_3_2 \\h ",
+      "cache46": "3.2",
+      "context": "Bộ dữ liệu được chia phân tầng theo nhãn lớp với seed cố định 42. Bước đầu dành 6.551 ảnh cho tập huấn luyện. Trong 1.638 ảnh còn lại, 819 ảnh được dùng để xác thực và 819 ảnh được dùng để kiểm thử. Bộ chia lưu trong split_seed42.npz được sử dụng xuyên suốt các thí nghiệm. Bảng 3.2 trình bày tổng theo tập. Số ảnh của cả 102 lớp trong từng tập cần được trích từ manifest để lập biểu đồ phân bố.",
+      "status": "repaired_live",
+      "target_p46": 928
+    },
+    {
+      "id": "R033",
+      "p46": 949,
+      "section": "3.2.3 Phương pháp phân chia dữ liệu",
+      "target": "Bang_3_2",
+      "code": " REF Bang_3_2 \\h ",
+      "cache46": "3.2",
+      "context": "Bảng 3.2 trình bày số ảnh và tỷ lệ làm tròn của từng tập. Cùng một bộ chia được sử dụng cho cả ba seed huấn luyện.",
+      "status": "repaired_live",
+      "target_p46": 928
+    },
+    {
+      "id": "R034",
+      "p46": 959,
+      "section": "3.3.2 Chuẩn hóa đầu vào theo mô hình",
+      "target": "Bang_3_3",
+      "code": " REF Bang_3_3 \\h ",
+      "cache46": "3.3",
+      "context": "Các mô hình dùng cùng kích thước không gian nhưng có cách đưa giá trị điểm ảnh vào mạng khác nhau. Theo tài liệu Keras, EfficientNet có xử lý Rescaling trong mô hình, còn MobileNetV2 sử dụng hàm preprocess_input tương ứng [27], [28]. Bảng 3.3 quy định miền đầu vào cho phương án triển khai bằng Keras.",
+      "status": "repaired_live",
+      "target_p46": 960
+    },
+    {
+      "id": "R035",
+      "p46": 976,
+      "section": "3.3.3 Online Data Augmentation",
+      "target": "Bang_3_4",
+      "code": " REF Bang_3_4 \\h ",
+      "cache46": "3.4",
+      "context": "Thí nghiệm TN2 khảo sát ảnh hưởng của tăng cường dữ liệu trực tuyến thông qua hai cấu hình A0 và A1. Với A0, ảnh huấn luyện được cắt giữa về kích thước 224 × 224 pixel. Với A1, ảnh huấn luyện được cắt ngẫu nhiên về cùng kích thước. Các phép biến đổi tiếp theo được trình bày trong Bảng 3.4.",
+      "status": "repaired_live",
+      "target_p46": 977
+    },
+    {
+      "id": "R036",
+      "p46": 1006,
+      "section": "3.3.4 Pipeline nạp dữ liệu",
+      "target": "Bang_3_7",
+      "code": " REF Bang_3_7 \\h ",
+      "cache46": "3.7",
+      "context": "Bảng 3.7 ghi cấu hình tăng cường dữ liệu theo từng mô hình của TN1. Thứ tự phép biến đổi trước chuẩn hóa nêu ở đây được mô tả cho pipeline TN2 của M2. Khi tái lập M0, M1 và M3, cần sử dụng cấu hình nạp ảnh tương ứng của mỗi lần chạy.",
+      "status": "repaired_live",
+      "target_p46": 1086
+    },
+    {
+      "id": "R037",
+      "p46": 1051,
+      "section": "3.4.2 EfficientNet-B0 khởi tạo ngẫu nhiên – M1",
+      "target": "Hinh_4_3",
+      "code": " REF Hinh_4_3 \\h ",
+      "cache46": "4.3",
+      "context": "Quá trình học của M1 được theo dõi qua Loss và Accuracy trên tập huấn luyện và tập xác thực. Đường cong theo epoch của ba seed được trình bày tại Hình 4.3 đến Hình 4.5.",
+      "status": "repaired_live",
+      "target_p46": 1461
+    },
+    {
+      "id": "R038",
+      "p46": 1051,
+      "section": "3.4.2 EfficientNet-B0 khởi tạo ngẫu nhiên – M1",
+      "target": "Hinh_4_5",
+      "code": " REF Hinh_4_5 \\h ",
+      "cache46": "4.5",
+      "context": "Quá trình học của M1 được theo dõi qua Loss và Accuracy trên tập huấn luyện và tập xác thực. Đường cong theo epoch của ba seed được trình bày tại Hình 4.3 đến Hình 4.5.",
+      "status": "repaired_live",
+      "target_p46": 1469
+    },
+    {
+      "id": "R039",
+      "p46": 1083,
+      "section": "3.5.1 Thiết lập huấn luyện chung",
+      "target": "Bang_4_1",
+      "code": " REF Bang_4_1 \\h ",
+      "cache46": "",
+      "context": "Đầu ra sys.version lưu trong notebook huấn luyện VER4.ipynb ghi Python 3.13.16. Trong cùng phiên Kaggle, TensorFlow 2.21.0 nhận diện hai thiết bị GPU. Bảng 4.1 trình bày cấu hình thực nghiệm.",
+      "status": "repaired_live",
+      "target_p46": 1293,
+      "action": "Di chuyển REF rỗng vào số 4.1 đã có trong câu dẫn Bảng 4.1."
+    },
+    {
+      "id": "R040",
+      "p46": 1085,
+      "section": "3.5.1 Thiết lập huấn luyện chung",
+      "target": "Bang_3_7",
+      "code": " REF Bang_3_7 \\h ",
+      "cache46": "3.7",
+      "context": "Bảng 3.7 tổng hợp cấu hình dùng để đánh giá TN1. Đầu phân loại xuất logits và hàm mất mát dùng SparseCategoricalCrossentropy với from_logits=True. Ba seed huấn luyện là 42, 52 và 62 trên cùng bộ chia seed 42.",
+      "status": "repaired_live",
+      "target_p46": 1086
+    },
+    {
+      "id": "R041",
+      "p46": 1105,
+      "section": "3.5.1 Thiết lập huấn luyện chung",
+      "target": "Bang_3_7",
+      "code": " REF Bang_3_7 \\h ",
+      "cache46": "3.7",
+      "context": "MCA được tính trên tập xác thực vào cuối mỗi epoch để theo dõi dừng sớm và lựa chọn checkpoint. Bảng 3.7 trình bày giới hạn epoch và các thiết lập chung. Cấu hình dừng sớm theo từng lần chạy M1 được nêu ở mục 4.1.2.",
+      "status": "repaired_live",
+      "target_p46": 1086
+    },
+    {
+      "id": "R042",
+      "p46": 1112,
+      "section": "3.5.3 Giai đoạn Fine-tuning",
+      "target": "Bang_3_9",
+      "code": " REF Bang_3_9 \\h ",
+      "cache46": "3.9",
+      "context": "Checkpoint sau tinh chỉnh được chọn theo kết quả trên tập xác thực, có xét cả checkpoint giai đoạn trích xuất đặc trưng. Bảng 3.9 trình bày phạm vi mở khóa. Tổng số tham số toàn mô hình được báo cáo ở Bảng 4.8.",
+      "status": "repaired_live",
+      "target_p46": 1187
+    },
+    {
+      "id": "R043",
+      "p46": 1112,
+      "section": "3.5.3 Giai đoạn Fine-tuning",
+      "target": "Bang_4_8",
+      "code": " REF Bang_4_8 \\h ",
+      "cache46": "4.8",
+      "context": "Checkpoint sau tinh chỉnh được chọn theo kết quả trên tập xác thực, có xét cả checkpoint giai đoạn trích xuất đặc trưng. Bảng 3.9 trình bày phạm vi mở khóa. Tổng số tham số toàn mô hình được báo cáo ở Bảng 4.8.",
+      "status": "repaired_live",
+      "target_p46": 1593
+    },
+    {
+      "id": "R044",
+      "p46": 1183,
+      "section": "3.6.3 TN2 – Ảnh hưởng của Online Data Augmentation",
+      "target": "Bang_3_4",
+      "code": " REF Bang_3_4 \\h ",
+      "cache46": "3.4",
+      "context": "TN2 so sánh A0 (cắt giữa, không tăng cường ngẫu nhiên) và A1 (cắt ngẫu nhiên và các phép biến đổi ở Bảng 3.4). Cả hai dùng M2 với lịch Feature Extraction và FT1, tức mở block7 và top_conv ở giai đoạn tinh chỉnh.",
+      "status": "repaired_live",
+      "target_p46": 977
+    },
+    {
+      "id": "R045",
+      "p46": 1239,
+      "section": "3.7.4 So sánh MSP và energy",
+      "target": "Hinh_4_16",
+      "code": " REF Hinh_4_16 \\h ",
+      "cache46": "4.16",
+      "context": "Phân bố điểm được minh họa bằng histogram mật độ chồng của ảnh ID, Near-OOD và Far-OOD đối với từng phương pháp. Đường ROC của MSP và Energy được vẽ riêng khi so sánh ID với Near-OOD và khi so sánh ID với Far-OOD. Các biểu đồ sử dụng mô hình M2 với seed 42 và được trình bày tại Hình 4.16–4.19.",
+      "status": "repaired_live",
+      "target_p46": 1893
+    },
+    {
+      "id": "R046",
+      "p46": 1239,
+      "section": "3.7.4 So sánh MSP và energy",
+      "target": "Hinh_4_19",
+      "code": " REF Hinh_4_19 \\h ",
+      "cache46": "4.19",
+      "context": "Phân bố điểm được minh họa bằng histogram mật độ chồng của ảnh ID, Near-OOD và Far-OOD đối với từng phương pháp. Đường ROC của MSP và Energy được vẽ riêng khi so sánh ID với Near-OOD và khi so sánh ID với Far-OOD. Các biểu đồ sử dụng mô hình M2 với seed 42 và được trình bày tại Hình 4.16–4.19.",
+      "status": "repaired_live",
+      "target_p46": 1899
+    },
+    {
+      "id": "R047",
+      "p46": 1285,
+      "section": "3.8 Đóng gói mô hình và phương pháp đo hiệu năng",
+      "target": "Bang_4_8",
+      "code": " REF Bang_4_8 \\h ",
+      "cache46": "4.8",
+      "context": "Phép đo thời gian suy luận chạy trên CPU của môi trường Kaggle với checkpoint seed 42, tensor 224 × 224 × 3 và kích thước lô bằng 1. Mỗi mô hình có 15 lượt khởi động, sau đó đo 100 lượt. Bảng 4.8 báo cáo trung bình và độ lệch chuẩn. Mẫu CPU, số luồng TensorFlow được cấu hình và chế độ gọi mô hình chưa được ghi chi tiết trong báo cáo. Kết quả phản ánh tốc độ trong môi trường đo này.",
+      "status": "repaired_live",
+      "target_p46": 1593
+    },
+    {
+      "id": "R048",
+      "p46": 1286,
+      "section": "3.8 Đóng gói mô hình và phương pháp đo hiệu năng",
+      "target": "Bang_4_8",
+      "code": " REF Bang_4_8 \\h ",
+      "cache46": "4.8",
+      "context": "Dung lượng tệp mô hình được đo cho M2 và M3 từ các checkpoint seed 42 dùng trong phép đo CPU. Cả hai mô hình được xuất ở định dạng .keras với cùng thiết lập lưu, không kèm trạng thái bộ tối ưu. Dung lượng được tính bằng số byte của tệp chia cho 1.048.576 và biểu diễn theo MiB. Tệp mô hình M2 có dung lượng 16,764 MiB và tệp mô hình M3 có dung lượng 9,688 MiB. Kết quả so sánh cùng thời gian suy luận CPU được trình bày trong Bảng 4.8.",
+      "status": "repaired_live",
+      "target_p46": 1593
+    },
+    {
+      "id": "R049",
+      "p46": 1434,
+      "section": "4.2.1 Kết quả đánh giá các mô hình trên tập kiểm thử",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "Cột cuối báo cáo Accuracy trên 816 ảnh sau khi loại các mã 1676, 4737 và 5191 theo kết quả rà dHash. Các cột còn lại dùng đầy đủ 819 ảnh Test. Mọi giá trị là trung bình ± độ lệch chuẩn mẫu qua ba seed.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R050",
+      "p46": 1435,
+      "section": "4.2.1 Kết quả đánh giá các mô hình trên tập kiểm thử",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "M1 seed 42 và 52 dừng sau 10 epoch không cải thiện MCA. Riêng seed 62 còn tính giảm Validation Loss khi hòa MCA là cải thiện. Bảng dùng kết quả của lần chạy gốc. Accuracy của M2 ít dao động hơn qua ba seed (SD 0,49 so với 4,48 điểm phần trăm).",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R051",
+      "p46": 1442,
+      "section": "4.2.2 Đánh giá mức độ ổn định qua các seed",
+      "target": "Bang_4_5",
+      "code": " REF Bang_4_5 \\h ",
+      "cache46": "4.5",
+      "context": "Kết quả đánh giá mô hình M2 theo ba seed được trình bày tại Bảng 4.5.",
+      "status": "repaired_live",
+      "target_p46": 1443
+    },
+    {
+      "id": "R052",
+      "p46": 1458,
+      "section": "4.2.2 Đánh giá mức độ ổn định qua các seed",
+      "target": "Hinh_4_3",
+      "code": " REF Hinh_4_3 \\h ",
+      "cache46": "4.3",
+      "context": "Hình 4.3 đến Hình 4.5 trình bày đường cong hàm mất mát và độ chính xác của M1 trên tập huấn luyện và tập xác thực. Checkpoint được chọn theo MCA trên tập xác thực.",
+      "status": "repaired_live",
+      "target_p46": 1461
+    },
+    {
+      "id": "R053",
+      "p46": 1458,
+      "section": "4.2.2 Đánh giá mức độ ổn định qua các seed",
+      "target": "Hinh_4_5",
+      "code": " REF Hinh_4_5 \\h ",
+      "cache46": "4.5",
+      "context": "Hình 4.3 đến Hình 4.5 trình bày đường cong hàm mất mát và độ chính xác của M1 trên tập huấn luyện và tập xác thực. Checkpoint được chọn theo MCA trên tập xác thực.",
+      "status": "repaired_live",
+      "target_p46": 1469
+    },
+    {
+      "id": "R054",
+      "p46": 1472,
+      "section": "4.2.2 Đánh giá mức độ ổn định qua các seed",
+      "target": "Bang_4_6",
+      "code": " REF Bang_4_6 \\h ",
+      "cache46": "4.6",
+      "context": "Bảng 4.6 trình bày khoảng tin cậy 95% bootstrap theo ảnh của Accuracy và Macro-F1, tính riêng theo mô hình và seed. Bảng 4.11 trình bày khoảng tin cậy 95% theo t-Student qua ba seed của Macro-Precision, Macro-Recall và Macro-F1 cho M2.",
+      "status": "repaired_live",
+      "target_p46": 1473
+    },
+    {
+      "id": "R055",
+      "p46": 1472,
+      "section": "4.2.2 Đánh giá mức độ ổn định qua các seed",
+      "target": "Bang_4_11",
+      "code": " REF Bang_4_11 \\h ",
+      "cache46": "4.11",
+      "context": "Bảng 4.6 trình bày khoảng tin cậy 95% bootstrap theo ảnh của Accuracy và Macro-F1, tính riêng theo mô hình và seed. Bảng 4.11 trình bày khoảng tin cậy 95% theo t-Student qua ba seed của Macro-Precision, Macro-Recall và Macro-F1 cho M2.",
+      "status": "repaired_live",
+      "target_p46": 1684
+    },
+    {
+      "id": "R056",
+      "p46": 1614,
+      "section": "4.2.3 Số tham số và thời gian suy luận",
+      "target": "Bang_4_8",
+      "code": " REF Bang_4_8 \\h ",
+      "cache46": "4.8",
+      "context": "Kết quả tại Bảng 4.8 cho thấy M0 có thời gian suy luận thấp nhất, đạt 19,583 ms/ảnh, trong khi M3 đạt 28,793 ms/ảnh. Hai mô hình EfficientNet-B0 là M1 và M2 có cùng số tham số và thời gian suy luận tương đối gần nhau, lần lượt đạt 43,761 và 43,654 ms/ảnh. So với M3, M2 cần thêm 14,861 ms/ảnh nhưng đạt Accuracy trung bình cao hơn 2,32 điểm phần trăm. Kết quả thể hiện sự đánh đổi giữa thời gian xử lý và hiệu năng phân loại. Phép đo sử dụng mô hình seed 42 trên CPU, ảnh đầu vào 224 × 224 × 3, batch size bằng 1, sau 15 lượt khởi động và 100 lượt đo; không bao gồm thời gian đọc ảnh hoặc tiền xử lý bên ngoài mô hình. Tệp .keras của M2 và M3 có dung lượng lần lượt là 16,764 MiB và 9,688 MiB. Tệp M2 lớn hơn khoảng 7,08 MiB theo các giá trị trong Bảng 4.8. Trong điều kiện thực nghiệm của đề tài, lựa chọn M2 cho ứng dụng ưu tiên Accuracy cao hơn, với chi phí là thời gian suy luận CPU dài hơn và dung lượng tệp lớn hơn.",
+      "status": "repaired_live",
+      "target_p46": 1593
+    },
+    {
+      "id": "R057",
+      "p46": 1614,
+      "section": "4.2.3 Số tham số và thời gian suy luận",
+      "target": "Bang_4_8",
+      "code": " REF Bang_4_8 \\h ",
+      "cache46": "4.8",
+      "context": "Kết quả tại Bảng 4.8 cho thấy M0 có thời gian suy luận thấp nhất, đạt 19,583 ms/ảnh, trong khi M3 đạt 28,793 ms/ảnh. Hai mô hình EfficientNet-B0 là M1 và M2 có cùng số tham số và thời gian suy luận tương đối gần nhau, lần lượt đạt 43,761 và 43,654 ms/ảnh. So với M3, M2 cần thêm 14,861 ms/ảnh nhưng đạt Accuracy trung bình cao hơn 2,32 điểm phần trăm. Kết quả thể hiện sự đánh đổi giữa thời gian xử lý và hiệu năng phân loại. Phép đo sử dụng mô hình seed 42 trên CPU, ảnh đầu vào 224 × 224 × 3, batch size bằng 1, sau 15 lượt khởi động và 100 lượt đo; không bao gồm thời gian đọc ảnh hoặc tiền xử lý bên ngoài mô hình. Tệp .keras của M2 và M3 có dung lượng lần lượt là 16,764 MiB và 9,688 MiB. Tệp M2 lớn hơn khoảng 7,08 MiB theo các giá trị trong Bảng 4.8. Trong điều kiện thực nghiệm của đề tài, lựa chọn M2 cho ứng dụng ưu tiên Accuracy cao hơn, với chi phí là thời gian suy luận CPU dài hơn và dung lượng tệp lớn hơn.",
+      "status": "repaired_live",
+      "target_p46": 1593
+    },
+    {
+      "id": "R058",
+      "p46": 1637,
+      "section": "4.3.1 Ảnh hưởng của Data Augmentation",
+      "target": "Hinh_4_6",
+      "code": " REF Hinh_4_6 \\h ",
+      "cache46": "4.6",
+      "context": "A1 đạt Accuracy trung bình 97,68 ± 0,12% trên tập xác thực, cao hơn A0 khoảng 0,45 điểm phần trăm. Macro-F1 tăng 0,66 điểm phần trăm. A1 cũng có MCA cao hơn. Top-5 Accuracy trung bình của A0 đạt 99,76%, so với 99,51% ở A1. Hình 4.6 minh họa thêm độ biến động qua ba seed.",
+      "status": "repaired_live",
+      "target_p46": 1639
+    },
+    {
+      "id": "R059",
+      "p46": 1641,
+      "section": "4.3.2 Ảnh hưởng của phạm vi Fine-tuning",
+      "target": "Bang_4_10",
+      "code": " REF Bang_4_10 \\h ",
+      "cache46": "4.10",
+      "context": "TN3 so sánh ba phạm vi mở khóa FT1–FT3 cho EfficientNet-B0 pretrained ImageNet trên cùng tập xác thực và ba seed huấn luyện. FT0 là mốc checkpoint sau trích xuất đặc trưng, trước khi tinh chỉnh. Bảng 4.10 ghi cả mốc FT0. Hình 4.7 tập trung vào ba nhánh tinh chỉnh.",
+      "status": "repaired_live",
+      "target_p46": 1642
+    },
+    {
+      "id": "R060",
+      "p46": 1641,
+      "section": "4.3.2 Ảnh hưởng của phạm vi Fine-tuning",
+      "target": "Hinh_4_7",
+      "code": " REF Hinh_4_7 \\h ",
+      "cache46": "4.7",
+      "context": "TN3 so sánh ba phạm vi mở khóa FT1–FT3 cho EfficientNet-B0 pretrained ImageNet trên cùng tập xác thực và ba seed huấn luyện. FT0 là mốc checkpoint sau trích xuất đặc trưng, trước khi tinh chỉnh. Bảng 4.10 ghi cả mốc FT0. Hình 4.7 tập trung vào ba nhánh tinh chỉnh.",
+      "status": "repaired_live",
+      "target_p46": 1677
+    },
+    {
+      "id": "R061",
+      "p46": 1770,
+      "section": "4.4.1 Kết quả Precision, Recall và F1-score theo lớp",
+      "target": "Bang_4_12",
+      "code": " REF Bang_4_12 \\h ",
+      "cache46": "4.12",
+      "context": "Bảng 4.12 trình bày Precision, Recall và F1-score trung bình của từng lớp qua ba seed; số ảnh Test là số ảnh thực tế của lớp trong bộ chia cố định (không cộng ba lần). Lớp 32 – Thanh trúc có 5 ảnh Test và Recall 46,67%; lớp 96 – Trà (Camellia) có 9 ảnh Test và Recall 55,56%. Ở các lớp chỉ có 4–9 ảnh Test, một dự đoán sai có thể làm tỷ lệ Recall thay đổi lớn. Những lớp đồng hạng Recall được sắp theo mã lớp tăng dần trong bảng kết quả được xuất lại.",
+      "status": "repaired_live",
+      "target_p46": 1701
+    },
+    {
+      "id": "R062",
+      "p46": 1772,
+      "section": "4.4.2 Phân tích ma trận nhầm lẫn",
+      "target": "Bang_4_13",
+      "code": " REF Bang_4_13 \\h ",
+      "cache46": "4.13",
+      "context": "Ma trận nhầm lẫn của M2 với seed 42 được xây dựng từ 819 ảnh kiểm thử thuộc 102 lớp. Ma trận được chuẩn hóa theo hàng. Hàng là lớp thật và cột là lớp dự đoán. Các trục dùng chỉ số đầu ra 0–101. Bảng 4.13 trình bày các cặp nhầm lẫn theo mã Oxford. Phụ lục A cung cấp bảng tra cứu giữa hai cách đánh số.",
+      "status": "repaired_live",
+      "target_p46": 1775
+    },
+    {
+      "id": "R063",
+      "p46": 1823,
+      "section": "4.4.2 Phân tích ma trận nhầm lẫn",
+      "target": "Bang_4_13",
+      "code": " REF Bang_4_13 \\h ",
+      "cache46": "4.13",
+      "context": "Bảng 4.13 và Hình 4.10 cho thấy ba cặp đứng đầu có 8, 6 và 4 lượt nhầm. Bảy cặp còn lại trong bảng đều có 3 lượt nhầm. Các cặp đồng hạng được sắp theo mã Oxford của lớp thực tế, sau đó theo mã Oxford của lớp dự đoán.",
+      "status": "repaired_live",
+      "target_p46": 1775
+    },
+    {
+      "id": "R064",
+      "p46": 1823,
+      "section": "4.4.2 Phân tích ma trận nhầm lẫn",
+      "target": "Hinh_4_10",
+      "code": " REF Hinh_4_10 \\h ",
+      "cache46": "4.10",
+      "context": "Bảng 4.13 và Hình 4.10 cho thấy ba cặp đứng đầu có 8, 6 và 4 lượt nhầm. Bảy cặp còn lại trong bảng đều có 3 lượt nhầm. Các cặp đồng hạng được sắp theo mã Oxford của lớp thực tế, sau đó theo mã Oxford của lớp dự đoán.",
+      "status": "repaired_live",
+      "target_p46": 1822
+    },
+    {
+      "id": "R065",
+      "p46": 1825,
+      "section": "4.4.3 Phân tích các trường hợp dự đoán sai",
+      "target": "Hinh_4_11",
+      "code": " REF Hinh_4_11 \\h ",
+      "cache46": "4.11",
+      "context": "Hình 4.11 trình bày chín ảnh M2 dự đoán sai với seed 42. Ảnh được ghép theo mã mẫu của TN1. Nhãn thực tế và nhãn dự đoán được chuyển từ chỉ số lớp của mô hình sang mã Oxford để tra tên theo Phụ lục A.",
+      "status": "repaired_live",
+      "target_p46": 1827
+    },
+    {
+      "id": "R066",
+      "p46": 1828,
+      "section": "4.4.3 Phân tích các trường hợp dự đoán sai",
+      "target": "Hinh_4_11",
+      "code": " REF Hinh_4_11 \\h ",
+      "cache46": "4.11",
+      "context": "Trong Hình 4.11, ảnh 07096 có nhãn thực tế là Chiều tím và được dự đoán thành Dạ yến thảo. Ảnh 06177 có nhãn thực tế là Cyclamen spp. và được dự đoán thành Sen. Những trường hợp này minh họa các lỗi cụ thể của M2 trên tập kiểm thử. Phần Grad-CAM ở mục 4.5 trình bày các vùng kích hoạt tương ứng với lớp được dự đoán.",
+      "status": "repaired_live",
+      "target_p46": 1827
+    },
+    {
+      "id": "R067",
+      "p46": 1837,
+      "section": "4.5.1 Phân tích kết quả Grad-CAM",
+      "target": "Hinh_4_12",
+      "code": " REF Hinh_4_12 \\h ",
+      "cache46": "4.12",
+      "context": "Hình 4.12 (b). Sáu ảnh tiếp theo.",
+      "status": "repaired_live",
+      "target_p46": 1834
+    },
+    {
+      "id": "R068",
+      "p46": 1843,
+      "section": "4.5.1 Phân tích kết quả Grad-CAM",
+      "target": "Hinh_4_13",
+      "code": " REF Hinh_4_13 \\h ",
+      "cache46": "4.13",
+      "context": "Hình 4.13 (b). Sáu ảnh tiếp theo.",
+      "status": "repaired_live",
+      "target_p46": 1840
+    },
+    {
+      "id": "R069",
+      "p46": 1863,
+      "section": "4.5.3 Khả năng phân biệt theo AUROC và FPR95",
+      "target": "Bang_4_15",
+      "code": " REF Bang_4_15 \\h ",
+      "cache46": "4.15",
+      "context": "Kết quả của MSP và điểm Energy (−E) được tổng hợp qua ba seed, dưới dạng trung bình ± độ lệch chuẩn. Biểu đồ AUROC dùng thang 0–1. Bảng 4.15 và biểu đồ FPR95 trình bày theo phần trăm.",
+      "status": "repaired_live",
+      "target_p46": 1864
+    },
+    {
+      "id": "R070",
+      "p46": 1903,
+      "section": "4.5.4 Đánh giá cảnh báo tại ngưỡng cố định",
+      "target": "Bang_4_4",
+      "code": " REF Bang_4_4 \\h ",
+      "cache46": "",
+      "context": "Theo thứ tự seed 42, 52 và 62, ngưỡng MSP đơn lần lượt là 0,802294, 0,731925 và 0,696108. Ngưỡng Energy đơn là 3,501824, 3,278253 và 2,776173. Các cặp ngưỡng (MSP, Energy) của luật kết hợp lần lượt là (0,654928; 2,038614), (0,568113; 2,011471) và (0,540580; 1,252273). Số liệu trong bảng dùng ngưỡng trước khi làm tròn.",
+      "status": "pending_empty_locked",
+      "target_p46": 1403
+    },
+    {
+      "id": "R071",
+      "p46": 1945,
+      "section": "4.6.3 Các trường hợp nhầm lẫn giữa những lớp hoa (RQ3)",
+      "target": "Hinh_4_11",
+      "code": " REF Hinh_4_11 \\h ",
+      "cache46": "4.11",
+      "context": "Ba cặp nhầm lẫn nhiều nhất được tổng hợp từ ba seed. Trà (Camellia) được dự đoán thành Malva spp. 8 lượt, Mõm sói thành Đậu thơm 6 lượt và Cyclamen spp. thành Sen 4 lượt. Hình 4.11 minh họa chín trường hợp sai với tên lớp theo Phụ lục A.",
+      "status": "repaired_live",
+      "target_p46": 1827
+    },
+    {
+      "id": "R072",
+      "p46": 1948,
+      "section": "4.6.4 Khả năng giải thích dự đoán và phát hiện ảnh ngoài danh mục (RQ4)",
+      "target": "Hinh_4_12",
+      "code": " REF Hinh_4_12 \\h ",
+      "cache46": "4.12",
+      "context": "TN4 sử dụng Grad-CAM tại lớp top_activation của M2 seed 42 trên 18 ảnh Test, gồm chín ảnh đúng và chín ảnh sai. Các bản đồ nhiệt ở Hình 4.12 và Hình 4.13 được tính lại trên chính ảnh đầu vào sau tiền xử lý. Cả 18 dự đoán khớp với kết quả TN1 đã lưu. Tên lớp hiển thị theo Phụ lục A. Ở một số ảnh dự đoán đúng, vùng kích hoạt cao tập trung trên bộ phận nổi bật của hoa; ở các trường hợp sai, mô hình vẫn có thể tập trung vào hoa nhưng đưa ra nhãn không chính xác hoặc phân bố kích hoạt sang những chi tiết khác. Grad-CAM giúp quan sát vùng ảnh ảnh hưởng đến điểm số dự đoán, nhưng chưa cung cấp thước đo định lượng về độ phù hợp với vùng hoa.",
+      "status": "repaired_live",
+      "target_p46": 1834
+    },
+    {
+      "id": "R073",
+      "p46": 1948,
+      "section": "4.6.4 Khả năng giải thích dự đoán và phát hiện ảnh ngoài danh mục (RQ4)",
+      "target": "Hinh_4_13",
+      "code": " REF Hinh_4_13 \\h ",
+      "cache46": "4.13",
+      "context": "TN4 sử dụng Grad-CAM tại lớp top_activation của M2 seed 42 trên 18 ảnh Test, gồm chín ảnh đúng và chín ảnh sai. Các bản đồ nhiệt ở Hình 4.12 và Hình 4.13 được tính lại trên chính ảnh đầu vào sau tiền xử lý. Cả 18 dự đoán khớp với kết quả TN1 đã lưu. Tên lớp hiển thị theo Phụ lục A. Ở một số ảnh dự đoán đúng, vùng kích hoạt cao tập trung trên bộ phận nổi bật của hoa; ở các trường hợp sai, mô hình vẫn có thể tập trung vào hoa nhưng đưa ra nhãn không chính xác hoặc phân bố kích hoạt sang những chi tiết khác. Grad-CAM giúp quan sát vùng ảnh ảnh hưởng đến điểm số dự đoán, nhưng chưa cung cấp thước đo định lượng về độ phù hợp với vùng hoa.",
+      "status": "repaired_live",
+      "target_p46": 1840
+    }
+  ],
+  "targets": [
+    {
+      "name": "Bang_1_2",
+      "p": 536,
+      "caption": "Bảng 1.2. So sánh các nghiên cứu liên quan và định hướng nghiên cứu của đề tài",
+      "bookmark_text": "1.2",
+      "id": 435
+    },
+    {
+      "name": "Bang_2_1",
+      "p": 676,
+      "caption": "Bảng 2.1. Ví dụ về các phép tăng cường dữ liệu",
+      "bookmark_text": "2.1",
+      "id": 436
+    },
+    {
+      "name": "Bang_2_2",
+      "p": 709,
+      "caption": "Bảng 2.2. Các stage của EfficientNet-B0",
+      "bookmark_text": "2.2",
+      "id": 437
+    },
+    {
+      "name": "Bang_3_2",
+      "p": 928,
+      "caption": "Bảng 3.2. Phân bố ảnh Oxford 102 Flowers theo tập dữ liệu.",
+      "bookmark_text": "3.2",
+      "id": 438
+    },
+    {
+      "name": "Bang_3_3",
+      "p": 960,
+      "caption": "Bảng 3.3. Quy định xử lý giá trị điểm ảnh theo mô hình.",
+      "bookmark_text": "3.3",
+      "id": 439
+    },
+    {
+      "name": "Bang_3_4",
+      "p": 977,
+      "caption": "Bảng 3.4. Chính sách tăng cường dữ liệu A1 trong TN2.",
+      "bookmark_text": "3.4",
+      "id": 440
+    },
+    {
+      "name": "Bang_3_5",
+      "p": 1010,
+      "caption": "Bảng 3.5. Kiến trúc CNN M0 và số tham số.",
+      "bookmark_text": "3.5",
+      "id": 441
+    },
+    {
+      "name": "Bang_3_7",
+      "p": 1086,
+      "caption": "Bảng 3.7. Cấu hình huấn luyện dùng trong TN1.",
+      "bookmark_text": "3.7",
+      "id": 442
+    },
+    {
+      "name": "Bang_3_9",
+      "p": 1187,
+      "caption": "Bảng 3.9. Các phạm vi fine-tuning đã đánh giá trong TN3.",
+      "bookmark_text": "3.9",
+      "id": 443
+    },
+    {
+      "name": "Bang_4_1",
+      "p": 1293,
+      "caption": "Bảng 4.1. Cấu hình phần cứng và phần mềm thực nghiệm",
+      "bookmark_text": "4.1",
+      "id": 444
+    },
+    {
+      "name": "Bang_4_10",
+      "p": 1642,
+      "caption": "Bảng 4.10. Kết quả so sánh các cấu hình Fine-tuning",
+      "bookmark_text": "4.10",
+      "id": 445
+    },
+    {
+      "name": "Bang_4_11",
+      "p": 1684,
+      "caption": "Bảng 4.11. Chỉ số macro của M2 trên tập kiểm thử qua ba seed",
+      "bookmark_text": "4.11",
+      "id": 446
+    },
+    {
+      "name": "Bang_4_12",
+      "p": 1701,
+      "caption": "Bảng 4.12. Mười lớp hoa có Recall thấp nhất của mô hình M2",
+      "bookmark_text": "4.12",
+      "id": 447
+    },
+    {
+      "name": "Bang_4_13",
+      "p": 1775,
+      "caption": "Bảng 4.13. Mười cặp lớp hoa có số lần nhầm lẫn cao nhất",
+      "bookmark_text": "4.13",
+      "id": 448
+    },
+    {
+      "name": "Bang_4_15",
+      "p": 1864,
+      "caption": "Bảng 4.15. Kết quả phát hiện ảnh ngoài danh mục bằng MSP và Energy",
+      "bookmark_text": "4.15",
+      "id": 449
+    },
+    {
+      "name": "Bang_4_4",
+      "p": 1403,
+      "caption": "Bảng 4.4. Kết quả đánh giá các mô hình trên tập kiểm thử Oxford 102 Flowers",
+      "bookmark_text": "4.4",
+      "id": 450
+    },
+    {
+      "name": "Bang_4_5",
+      "p": 1443,
+      "caption": "Bảng 4.5. Kết quả Accuracy của mô hình M2 theo từng seed",
+      "bookmark_text": "4.5",
+      "id": 451
+    },
+    {
+      "name": "Bang_4_6",
+      "p": 1473,
+      "caption": "Bảng 4.6. Khoảng tin cậy 95% của Accuracy và Macro-F1 bằng bootstrap theo ảnh",
+      "bookmark_text": "4.6",
+      "id": 452
+    },
+    {
+      "name": "Bang_4_8",
+      "p": 1593,
+      "caption": "Bảng 4.8. Số tham số, thời gian suy luận CPU và dung lượng tệp mô hình",
+      "bookmark_text": "4.8",
+      "id": 453
+    },
+    {
+      "name": "Hinh_1_1",
+      "p": 459,
+      "caption": "Hình 1.1. Minh họa sự đa dạng của ảnh hoa trong Oxford 102 Flowers. Nguồn: VGG Oxford [8].",
+      "bookmark_text": "1.1",
+      "id": 454
+    },
+    {
+      "name": "Hinh_1_2",
+      "p": 595,
+      "caption": "Hình 1.2. Quy trình thực nghiệm và triển khai ứng dụng.",
+      "bookmark_text": "1.2",
+      "id": 455
+    },
+    {
+      "name": "Hinh_2_4",
+      "p": 784,
+      "caption": "Hình 2.4. Luồng xử lý của EfficientNet-B0 với đầu phân loại 102 lớp. Tổng hợp từ [9].",
+      "bookmark_text": "2.4",
+      "id": 456
+    },
+    {
+      "name": "Hinh_4_10",
+      "p": 1822,
+      "caption": "Hình 4.10. Mười cặp lớp hoa có số lần nhầm lẫn cao nhất của M2 qua ba seed.",
+      "bookmark_text": "4.10",
+      "id": 457
+    },
+    {
+      "name": "Hinh_4_11",
+      "p": 1827,
+      "caption": "Hình 4.11. Chín ảnh M2 dự đoán sai trên tập kiểm thử (seed 42) kèm tên hoa thực tế và dự đoán theo Phụ lục A.",
+      "bookmark_text": "4.11",
+      "id": 458
+    },
+    {
+      "name": "Hinh_4_12",
+      "p": 1834,
+      "caption": "Hình 4.12. Grad-CAM của chín ảnh dự đoán đúng (M2, seed 42): ảnh đầu vào sau tiền xử lý, bản đồ nhiệt và ảnh chồng, kèm tên lớp theo Phụ lục A. (a) Ba ảnh đầu.",
+      "bookmark_text": "4.12",
+      "id": 459
+    },
+    {
+      "name": "Hinh_4_13",
+      "p": 1840,
+      "caption": "Hình 4.13. Grad-CAM của chín ảnh dự đoán sai (M2, seed 42): ảnh đầu vào sau tiền xử lý, bản đồ nhiệt và ảnh chồng, kèm tên lớp theo Phụ lục A. (a) Ba ảnh đầu.",
+      "bookmark_text": "4.13",
+      "id": 460
+    },
+    {
+      "name": "Hinh_4_16",
+      "p": 1893,
+      "caption": "Hình 4.16. Phân bố điểm MSP của ảnh ID, Near-OOD và Far-OOD trên mô hình M2 với seed 42.",
+      "bookmark_text": "4.16",
+      "id": 461
+    },
+    {
+      "name": "Hinh_4_19",
+      "p": 1899,
+      "caption": "Hình 4.19. Đường ROC của MSP và điểm Energy (−E) khi so sánh ID với Near-OOD trên mô hình M2 với seed 42.",
+      "bookmark_text": "4.19",
+      "id": 462
+    },
+    {
+      "name": "Hinh_4_3",
+      "p": 1461,
+      "caption": "Hình 4.3. Đường cong Loss và Accuracy của mô hình M1 với seed 42.",
+      "bookmark_text": "4.3",
+      "id": 463
+    },
+    {
+      "name": "Hinh_4_5",
+      "p": 1469,
+      "caption": "Hình 4.5. Đường cong Loss và Accuracy của mô hình M1 với seed 62.",
+      "bookmark_text": "4.5",
+      "id": 464
+    },
+    {
+      "name": "Hinh_4_6",
+      "p": 1639,
+      "caption": "Hình 4.6. So sánh các chỉ số Validation của cấu hình A0 và A1 (trung bình ± độ lệch chuẩn).",
+      "bookmark_text": "4.6",
+      "id": 465
+    },
+    {
+      "name": "Hinh_4_7",
+      "p": 1677,
+      "caption": "Hình 4.7. So sánh các chỉ số Validation của FT1, FT2 và FT3 (trung bình ± độ lệch chuẩn). Mốc FT0 được báo cáo ở Bảng 4.10.",
+      "bookmark_text": "4.7",
+      "id": 466
+    }
+  ],
+  "preservation": {
+    "all_visible_text_identical": true,
+    "all_table_xml_identical": true,
+    "all_math_xml_identical": true,
+    "all_field_instructions_identical": true,
+    "other_zip_parts_identical": true
+  }
+}

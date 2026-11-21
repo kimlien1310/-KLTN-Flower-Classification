@@ -1,0 +1,79 @@
+{
+  "message": "",
+  "model_id": "M2_A1_FT3_seed42",
+  "scores": {
+    "energy": 9.026949882507324,
+    "msp": 0.9999970197677612
+  },
+  "timings_ms": {
+    "decode": 8.177800104022026,
+    "inference": 62.633299734443426,
+    "postprocess": 2.584900241345167,
+    "preprocess": 13.260100036859512,
+    "receive": 1.3725999742746353,
+    "server_total": 88.05789984762669
+  },
+  "top1": {
+    "class_id": 95,
+    "display_name": "Tillandsia recurvata",
+    "english_name": "ball moss",
+    "oxford_id": 93,
+    "scientific_name": "Tillandsia recurvata",
+    "score": 0.9999970197677612,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể",
+    "vietnamese_name": null
+  },
+  "top5": [
+    {
+      "class_id": 95,
+      "display_name": "Tillandsia recurvata",
+      "english_name": "ball moss",
+      "oxford_id": 93,
+      "scientific_name": "Tillandsia recurvata",
+      "score": 0.9999970197677612,
+      "status": "Chưa chốt tên Việt · Taxon cụ thể",
+      "vietnamese_name": null
+    },
+    {
+      "class_id": 19,
+      "display_name": "Riềng tía; sẹ đỏ",
+      "english_name": "red ginger",
+      "oxford_id": 24,
+      "scientific_name": "Alpinia purpurata",
+      "score": 1.902620397231658e-06,
+      "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể",
+      "vietnamese_name": "Riềng tía; sẹ đỏ"
+    },
+    {
+      "class_id": 84,
+      "display_name": "Dâm bụt",
+      "english_name": "hibiscus",
+      "oxford_id": 83,
+      "scientific_name": "Hibiscus spp.",
+      "score": 7.088356142048724e-07,
+      "status": "Có tên Việt – mức chi/nhóm · Chi",
+      "vietnamese_name": "Dâm bụt"
+    },
+    {
+      "class_id": 47,
+      "display_name": "Cúc kim tiền; hoa xu xi",
+      "english_name": "english marigold",
+      "oxford_id": 5,
+      "scientific_name": "Calendula officinalis",
+      "score": 1.2544332150810078e-07,
+      "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể",
+      "vietnamese_name": "Cúc kim tiền; hoa xu xi"
+    },
+    {
+      "class_id": 12,
+      "display_name": "Thủy tiên (Alstroemeria)",
+      "english_name": "peruvian lily",
+      "oxford_id": 18,
+      "scientific_name": "Alstroemeria spp. / các giống lai",
+      "score": 1.133417697474215e-07,
+      "status": "Có tên Việt – mức chi/nhóm · Chi/nhóm lai",
+      "vietnamese_name": "Thủy tiên (Alstroemeria)"
+    }
+  ],
+  "warning": false
+}

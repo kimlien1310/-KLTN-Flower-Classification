@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-21",
+  "scope": "Additional primary-source access checks; not full validation of all taxa in Appendix A",
+  "results": [
+    {"reference":54,"finding":"Official PPD PDF opens; title matches Denmark import list, 5 pages.","status":"title_and_access_verified"},
+    {"reference":55,"finding":"Primary journal PDF opens; first page confirms authors, title, 16(4), 291-300, 2018; Lactuca sativa in abstract.","status":"metadata_verified"},
+    {"reference":56,"finding":"Direct fetch first returned HTTP403. Follow-up exact primary-site indexed result exposes the specific Calendula officinalis L. profile and Vietnamese names Hoa xu xi, Xu xi, tam tu cuc, cuc kim tien. Profile identity/name correspondence verified through indexed primary content; not all BotanyVN taxa.","url":"https://www.botanyvn.com/cnt.asp?list=species&param=edir&v=Calendula+officinalis","status":"verified_through_primary_indexed_content"},
+    {"reference":57,"finding":"Primary NParks profile opens with title Phalaenopsis amabilis; no claim to validate all NParks taxa cited.","status":"profile_title_verified"},
+    {"reference":58,"finding":"Primary AGI page opens with matching 2009 publication-list title; no independent validation of every individual listed paper.","status":"title_and_access_verified"},
+    {"reference":59,"finding":"Official PPD PDF opens; Japan import-list title matches, 9 pages.","status":"title_and_access_verified"},
+    {"reference":61,"finding":"Official PPD PDF opens; Korea import-list title matches, 5 pages.","status":"title_and_access_verified"}
+  ]
+}

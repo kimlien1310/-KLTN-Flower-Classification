@@ -1,0 +1,79 @@
+{
+  "message": "Ảnh có thể nằm ngoài danh mục hoặc kết quả chưa đủ tin cậy. Bạn có thể thử ảnh rõ bông hoa hơn.",
+  "model_id": "M2_A1_FT3_seed42",
+  "scores": {
+    "energy": 5.991135120391846,
+    "msp": 0.16764187812805176
+  },
+  "timings_ms": {
+    "decode": 0.932600349187851,
+    "inference": 39.1291999258101,
+    "postprocess": 1.4526997692883015,
+    "preprocess": 7.054300047457218,
+    "receive": 1.6675000078976154,
+    "server_total": 50.25859968736768
+  },
+  "top1": {
+    "class_id": 64,
+    "display_name": "Eschscholzia californica",
+    "english_name": "californian poppy",
+    "oxford_id": 65,
+    "scientific_name": "Eschscholzia californica",
+    "score": 0.16764187812805176,
+    "status": "Chưa chốt tên Việt · Taxon cụ thể",
+    "vietnamese_name": null
+  },
+  "top5": [
+    {
+      "class_id": 64,
+      "display_name": "Eschscholzia californica",
+      "english_name": "californian poppy",
+      "oxford_id": 65,
+      "scientific_name": "Eschscholzia californica",
+      "score": 0.16764187812805176,
+      "status": "Chưa chốt tên Việt · Taxon cụ thể",
+      "vietnamese_name": null
+    },
+    {
+      "class_id": 27,
+      "display_name": "Cẩm chướng (carnation)",
+      "english_name": "carnation",
+      "oxford_id": 31,
+      "scientific_name": "Dianthus caryophyllus",
+      "score": 0.1436653733253479,
+      "status": "Có tên Việt – taxon cụ thể · Taxon cụ thể",
+      "vietnamese_name": "Cẩm chướng (carnation)"
+    },
+    {
+      "class_id": 65,
+      "display_name": "Osteospermum spp.",
+      "english_name": "osteospermum",
+      "oxford_id": 66,
+      "scientific_name": "Osteospermum spp.",
+      "score": 0.07989417761564255,
+      "status": "Chưa chốt tên Việt · Chi",
+      "vietnamese_name": null
+    },
+    {
+      "class_id": 1,
+      "display_name": "Echinops spp.",
+      "english_name": "globe thistle",
+      "oxford_id": 10,
+      "scientific_name": "Echinops spp.",
+      "score": 0.06220126152038574,
+      "status": "Chưa chốt tên Việt · Chi",
+      "vietnamese_name": null
+    },
+    {
+      "class_id": 54,
+      "display_name": "Dahlia 'Bishop of Llandaff'",
+      "english_name": "bishop of llandaff",
+      "oxford_id": 56,
+      "scientific_name": "Dahlia 'Bishop of Llandaff'",
+      "score": 0.052103497087955475,
+      "status": "Chưa chốt tên Việt · Giống cây trồng",
+      "vietnamese_name": null
+    }
+  ],
+  "warning": true
+}

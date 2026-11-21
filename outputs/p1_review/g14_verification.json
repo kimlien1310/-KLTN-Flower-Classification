@@ -1,0 +1,25 @@
+{
+  "manifest_local_archive_match": true,
+  "split_npz_ids_match": true,
+  "original_split_counts": {
+    "train": 6551,
+    "validation": 819,
+    "test": 819
+  },
+  "original_test_n": 819,
+  "supplementary_test_n": 816,
+  "classes_remaining": 102,
+  "excluded_ids": [
+    1676,
+    4737,
+    5191
+  ],
+  "saved_confirmed_pairs": 6,
+  "saved_hash_distances_verified": true,
+  "word_class_ids": 102,
+  "class_count_mismatches": [],
+  "recomputed_saved_accuracy_matches": true,
+  "archive_manifest_member": "flower_experiment/manifest_seed42.csv",
+  "archive_split_member": "flower_experiment/split_seed42.npz",
+  "limitation": "Read-only supplementary evaluation; no deletion or alteration of the original Test split. Historical HF revision remains unconfirmed."
+}

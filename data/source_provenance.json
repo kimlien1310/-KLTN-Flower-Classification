@@ -1,0 +1,12 @@
+{
+  "source": "nkirschi/oxford-flowers",
+  "download_revision": "a37b1891609c0376fa81eced756e7863e1bd873b",
+  "historical_revision_confirmed": false,
+  "images": 8189,
+  "manifest_labels_matched": 8189,
+  "split_order": [
+    "train",
+    "test"
+  ],
+  "jpeg_quality": 95
+}

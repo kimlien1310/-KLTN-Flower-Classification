@@ -1,0 +1,28 @@
+{
+  "source": "C:\\Users\\dinhl\\Downloads\\40_BaoCaoKLTN_DinhThiKimLien_NguyenThiKieuAnh_GopY_GVHD.docx",
+  "source_sha256": "1466d476ca3edccca9caecc18a2b6494f07b13c032a8c909d1d53b3073628e62",
+  "output": "C:\\Users\\dinhl\\Downloads\\KHÓA LUẬN TỐT NGHIỆP\\41_BaoCaoKLTN_XuLy_G01_G10.docx",
+  "paragraphs": 1065,
+  "tables": 47,
+  "pictures": 40,
+  "word_fields_updated": false,
+  "layout_verified": false,
+  "render_engine": "Microsoft Word via UI; Poppler PNG rendering",
+  "render_pdf": "report_word_checked.pdf",
+  "visually_reviewed_sections": [
+    "Tóm tắt",
+    "Abstract",
+    "Chương 5",
+    "Kết luận"
+  ],
+  "chapter5_physical_pages": [
+    113,
+    126
+  ],
+  "conclusion_physical_pages": [
+    127,
+    129
+  ],
+  "full_report_pages": 159,
+  "pending": "Full report review and final field updates remain open under G04 and later feedback."
+}
